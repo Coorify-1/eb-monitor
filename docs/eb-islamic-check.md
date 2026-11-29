@@ -1,6 +1,6 @@
 # EB Islamic Investment — run check
 
-Run 2026-11-28T05:32:18+00:00 (market close 2026-11-27), 69 s
+Run 2026-11-29T05:32:06+00:00 (market close 2026-11-27), 62 s
 
 Screen: 830 companies, {'Halal': 432, 'Watch': 53, 'Not halal': 180, 'Excluded': 152, 'No data': 13}, halal share 59.4%
 
@@ -68,6 +68,7 @@ Top weights: AAPL 8.0%, MSFT 7.41%, NVDA 7.35%, GOOGL 6.85%, AMZN 5.57%, TSM 3.7
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 487 days, latest {'date': '2026-11-27', 'overnight': 2.76, '1_week': 2.84, '1_month': 3.03, '3_month': None}, OPR 2.75
 - News: 8 (fresh: True)
+  - [Markets] If Islamic Financing Is Build On Risk Sharing, Why Does The Customer Bear The Downside? (businesstoday.com.my)
   - [Takaful] Takaful Malaysia posts highest quarterly profit in five years, declares 20.5 sen dividend (malaymail.com)
   - [Banking] Dubai seals deal for $159 billion Islamic banking giant (economictimes.indiatimes.com)
   - [Takaful] HLIB Upgrades Syarikat Takaful To Buy After Strong Quarterly Showing (businesstoday.com.my)
@@ -75,7 +76,6 @@ Top weights: AAPL 8.0%, MSFT 7.41%, NVDA 7.35%, GOOGL 6.85%, AMZN 5.57%, TSM 3.7
   - [Banking] Deadly crash in Cairo, Trump's data centre tax threat and Dubai Islamic Bank's takeover (thenationalnews.com)
   - [Banking] Dubai Islamic Bank to acquire Emirates Islamic to form Dh585bn company (thenationalnews.com)
   - [Sukuk] Qatar Central Bank issues QR5 bn in Government ljarah Sukuk (qatar-tribune.com)
-  - [Banking] Merger of Dubai’s top Islamic banks comes a step closer (agbi.com)
 
 ## Debug AE_sample
 ```
