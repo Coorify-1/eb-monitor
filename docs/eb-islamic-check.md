@@ -1,8 +1,8 @@
 # EB Islamic Investment — run check
 
-Run 2026-11-29T05:32:06+00:00 (market close 2026-11-27), 62 s
+Run 2026-11-30T05:40:46+00:00 (market close 2026-11-27), 581 s
 
-Screen: 830 companies, {'Halal': 432, 'Watch': 53, 'Not halal': 180, 'Excluded': 152, 'No data': 13}, halal share 59.4%
+Screen: 836 companies, {'Halal': 437, 'Watch': 53, 'Not halal': 180, 'Excluded': 153, 'No data': 13}, halal share 59.5%
 
 | Ticker | Name | Sector | $bn | Debt % | Cash % | Income % | Status | Why |
 |---|---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Screen: 830 companies, {'Halal': 432, 'Watch': 53, 'Not halal': 180, 'Excluded':
 | ONC | BeOne Medicines Ltd. | Health care | 622.6 | 0.24 | 1.18 | 1.32 | Halal | All ratios within limits |
 | MA | Mastercard Inc | Financials | 581.0 | 5.01 | 2.13 | None | Halal | All ratios within limits |
 | ABBV | AbbVie Inc. | Health care | 515.9 | 19.09 | 2.55 | 0.43 | Halal | All ratios within limits |
-| ASML | ASML Holding NV | Technology | 511.0 | 0.82 | 2.5 | 0.68 | Halal | All ratios within limits |
+| ASML | ASML Holding NV | Technology | 511.0 | 0.82 | 2.49 | 0.68 | Halal | All ratios within limits |
 | COST | Costco Wholesale Corp | Consumer staples | 486.5 | 1.44 | 4.96 | 0.21 | Halal | All ratios within limits |
 | KO | Coca Cola Co | Consumer staples | 419.0 | 11.89 | 3.83 | 1.64 | Halal | All ratios within limits |
 | CVX | Chevron Corp | Energy | 417.6 | 13.61 | 3.74 | None | Halal | All ratios within limits |
