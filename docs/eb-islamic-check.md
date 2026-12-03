@@ -1,6 +1,6 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-03T05:23:26+00:00 (market close 2026-12-02), 340 s
+Run 2026-12-03T05:36:13+00:00 (market close 2026-12-02), 304 s
 
 Screen: 842 companies, {'Halal': 442, 'Watch': 53, 'Not halal': 182, 'Excluded': 152, 'No data': 13}, halal share 59.7%
 
@@ -68,14 +68,14 @@ Top weights: AAPL 8.0%, NVDA 7.24%, GOOGL 7.1%, MSFT 7.0%, AMZN 5.62%, TSM 3.8%,
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 490 days, latest {'date': '2026-12-02', 'overnight': 2.74, '1_week': 2.88, '1_month': None, '3_month': 3.9}, OPR 2.75
 - News: 8 (fresh: True)
+  - [Markets] South Africa niche Islamic finance market is regionally significant (tradearabia.com)
   - [Markets] Kuwait Finance House Wind-Down Expected Completion By 2H2027 (businesstoday.com.my)
+  - [Banking] Egypt Islamic banking market grows 28 . 4 % in September 2026 – IslamicFinance . de (islamicfinance.de)
+  - [Banking] Indonesia expects up to five new Islamic banks in 2027 – IslamicFinance . de (islamicfinance.de)
+  - [Sukuk] Rethinking private - sector finance : sukuk are not only for governments – IslamicFinance . de (islamicfinance.de)
   - [Banking] Dubai Islamic Bank to acquire Emirates Islamic in all - share deal (financeasia.com)
   - [Banking] Islamic finance in WAEMU : 1 . 7 % of bank assets , potential yet to be scaled up – IslamicFinance . de (islamicfinance.de)
   - [Markets] IslamicFinance . de – News , analysis and guidance on Islamic finance (islamicfinance.de)
-  - [Sukuk] ADIB raises $500m in perpetual sukuk – IslamicFinance . de (islamicfinance.de)
-  - [Markets] Introducing the Islamic Finance Chatbot : Financial Education in 100 Languages – IslamicFinance . de (islamicfinance.de)
-  - [Markets] If Islamic Financing Is Build On Risk Sharing, Why Does The Customer Bear The Downside? (businesstoday.com.my)
-  - [Takaful] Takaful Malaysia posts highest quarterly profit in five years, declares 20.5 sen dividend (malaymail.com)
 
 ## Debug AE_sample
 ```
