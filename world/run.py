@@ -1,0 +1,218 @@
+"""EB World Companies: every company and fund listed in the UK, Asia, the UAE, Russia and Australia.
+
+Read by the Market Data page ("All stocks" tabs and the search) and the stock card.
+One file per region, rebuilt every day:
+  docs/eb-companies-uk.json         London Stock Exchange (main market and AIM) and Aquis
+  docs/eb-companies-asia.json       Tokyo, Hong Kong, India (NSE, BSE), Shanghai, Shenzhen,
+                                    Korea, Taiwan (TWSE, TPEx), Singapore
+  docs/eb-companies-uae.json        Abu Dhabi (ADX), Dubai (DFM), Nasdaq Dubai
+  docs/eb-companies-russia.json     Moscow Exchange
+  docs/eb-companies-australia.json  ASX
+
+Source: the TradingView stock screener (scanner.tradingview.com), one request per market.
+Free and without key; it is not an official API, so the previous file is kept when a market
+fails or comes back much smaller.
+
+Format (small on purpose):
+  {"updated": "...", "region": "uk", "count": N,
+   "fields": ["t", "n", "x", "k", "y", "mc", "c"],
+   "data": [["LSE:BA.", "BAE Systems plc", "LSE", "s", "BA.L", 63000000000, "United Kingdom"], ...]}
+  t  = screener symbol (exchange:code), used for prices
+  n  = name, x = exchange, k = "s" share, "e" fund / ETF, "d" depositary receipt
+  y  = Yahoo Finance symbol, used for charts ("" when Yahoo has no data: Russia, ADX)
+  mc = market capitalisation in the local currency (0 when unknown), c = country
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+import time
+import urllib.request
+
+SCAN = "https://scanner.tradingview.com/{market}/scan"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; eb-monitor; +https://github.com/Coorify-1/eb-monitor)",
+    "Content-Type": "application/json",
+    "Origin": "https://www.tradingview.com",
+    "Referer": "https://www.tradingview.com/",
+}
+COLUMNS = ["name", "description", "exchange", "type", "market_cap_basic"]
+
+REGIONS = {
+    "uk": [("uk", "United Kingdom")],
+    "asia": [
+        ("japan", "Japan"),
+        ("hongkong", "Hong Kong"),
+        ("india", "India"),
+        ("china", "China"),
+        ("korea", "Korea"),
+        ("taiwan", "Taiwan"),
+        ("singapore", "Singapore"),
+    ],
+    "uae": [("uae", "UAE")],
+    "russia": [("russia", "Russia")],
+    "australia": [("australia", "Australia")],
+}
+# Exchanges kept per market, main one first (a company listed twice keeps the first).
+# LSIN (London international order book: foreign shares such as NVIDIA) is left out.
+EXCHANGES = {
+    "uk": ["LSE", "AQUIS"],
+    "japan": ["TSE", "NAG", "FSE", "SAPSE"],
+    "hongkong": ["HKEX"],
+    "india": ["NSE", "BSE"],
+    "china": ["SSE", "SZSE", "BJSE"],
+    "korea": ["KRX"],
+    "taiwan": ["TWSE", "TPEX"],
+    "singapore": ["SGX"],
+    "uae": ["ADX", "DFM", "NASDAQDUBAI"],
+    "russia": ["RUS"],
+    "australia": ["ASX"],
+}
+EX_LABEL = {
+    "LSE": "London",
+    "AQUIS": "Aquis",
+    "TSE": "Tokyo",
+    "NAG": "Nagoya",
+    "FSE": "Fukuoka",
+    "SAPSE": "Sapporo",
+    "HKEX": "Hong Kong",
+    "NSE": "NSE India",
+    "BSE": "BSE India",
+    "SSE": "Shanghai",
+    "SZSE": "Shenzhen",
+    "BJSE": "Beijing",
+    "KRX": "Korea",
+    "TWSE": "Taiwan",
+    "TPEX": "Taipei Exchange",
+    "SGX": "Singapore",
+    "ADX": "Abu Dhabi",
+    "DFM": "Dubai",
+    "NASDAQDUBAI": "Nasdaq Dubai",
+    "RUS": "Moscow",
+    "ASX": "ASX",
+}
+KIND = {"stock": "s", "fund": "e", "dr": "d"}
+
+
+def yahoo_symbol(exchange, code):
+    """Yahoo Finance symbol for the charts ('' when Yahoo has no current data)."""
+    c = str(code or "").strip()
+    if not c:
+        return ""
+    if exchange == "LSE":
+        return c.rstrip(".").replace(".", "-") + ".L"  # BA. -> BA.L, BT.A -> BT-A.L
+    if exchange == "TSE":
+        return c + ".T"
+    if exchange == "HKEX":
+        return c.zfill(4) + ".HK" if c.isdigit() else c + ".HK"
+    if exchange == "NSE":
+        return c + ".NS"
+    if exchange == "BSE":
+        return c + ".BO"
+    if exchange == "SSE":
+        return c + ".SS"
+    if exchange == "SZSE":
+        return c + ".SZ"
+    if exchange == "KRX":
+        return c + ".KS"  # KOSDAQ shares are .KQ: the World Worker tries both
+    if exchange == "TWSE":
+        return c + ".TW"
+    if exchange == "TPEX":
+        return c + ".TWO"
+    if exchange == "SGX":
+        return c + ".SI"
+    if exchange == "DFM":
+        return c + ".AE"
+    if exchange == "ASX":
+        return c + ".AX"
+    return ""  # Russia (Yahoo stopped in 2022), ADX, Nasdaq Dubai, Aquis, small Japanese exchanges
+
+
+def norm(s):
+    return " ".join("".join(ch.lower() if ch.isalnum() else " " for ch in str(s or "")).split())
+
+
+def scan(market, tries=3):
+    body = json.dumps({"columns": COLUMNS, "range": [0, 40000]}).encode()
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(SCAN.format(market=market), data=body, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read()).get("data") or []
+        except Exception as e:  # network or screener error: try again, then give up for this market
+            print(f"  {market}: attempt {i + 1} failed: {e}", file=sys.stderr)
+            time.sleep(5 * (i + 1))
+    return None
+
+
+def rows_for(market, country, data):
+    """Keep the main exchanges, one line per company (main exchange first)."""
+    order = EXCHANGES[market]
+    keep = [r for r in data if r.get("d") and r["d"][2] in order and r["d"][3] in KIND]
+    keep.sort(key=lambda r: order.index(r["d"][2]))
+    seen = set()
+    out = []
+    for r in keep:
+        code, name, ex, typ, mc = r["d"][:5]
+        name = str(name or code).strip()
+        k = (norm(name), KIND[typ]) if ex != order[0] else None
+        if k and k in seen:  # same company already listed on the main exchange
+            continue
+        seen.add((norm(name), KIND[typ]))
+        out.append([r["s"], name, EX_LABEL.get(ex, ex), KIND[typ], yahoo_symbol(ex, code),
+                    int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, country])
+    return out
+
+
+def build(region, scan_fn=scan):
+    rows, failed = [], []
+    for market, country in REGIONS[region]:
+        data = scan_fn(market)
+        if data is None:
+            failed.append(market)
+            continue
+        part = rows_for(market, country, data)
+        print(f"  {market}: {len(part)} rows")
+        rows += part
+    rows.sort(key=lambda r: (r[6], r[1].lower()))
+    return rows, failed
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out-dir", default="docs")
+    ap.add_argument("--regions", default=",".join(REGIONS))
+    a = ap.parse_args(argv)
+    bad = 0
+    for region in a.regions.split(","):
+        path = os.path.join(a.out_dir, f"eb-companies-{region}.json")
+        print(region)
+        rows, failed = build(region)
+        old = None
+        if os.path.exists(path):
+            try:
+                old = json.load(open(path, encoding="utf-8"))
+            except Exception:
+                old = None
+        # a market that failed, or a list much smaller than yesterday: keep yesterday's file
+        if failed or not rows or (old and rows and len(rows) < 0.8 * old.get("count", 0)):
+            print(f"  kept the previous file (failed: {failed}, rows: {len(rows)})", file=sys.stderr)
+            bad += 1
+            continue
+        out = {
+            "updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "region": region,
+            "source": "TradingView stock screener",
+            "count": len(rows),
+            "fields": ["t", "n", "x", "k", "y", "mc", "c"],
+            "data": rows,
+        }
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+        print(f"  wrote {path}: {len(rows)}")
+    return 0 if bad < len(a.regions.split(",")) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
