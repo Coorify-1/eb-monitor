@@ -52,3 +52,15 @@ Editorial corrections (CEO, chair, website, name, country, city) go in `data/ove
 **CEO photos.** Free portraits from Wikimedia Commons are added automatically, with credit. When none exists, `CHECK.md` links to the company's press / media page. The official portrait published there for the press can be added by hand in `data/overrides.json` (`ceo.photo`, `ceo.photoCredit`), after checking it is the right person and that editorial use is allowed. The engine resizes it, keeps it in `docs/ceo/` and credits it (for example "HSBC, press kit"). This is optional: without a photo the component shows the CEO's initials.
 
 *Educational content ranked by a published method, not investment advice.*
+
+## EB Companies (list of every listed company)
+
+Every day `companies-daily.yml` publishes `docs/eb-companies.json`: every company and fund listed in the
+United States, with its ticker, name and exchange (about 10,000 lines). Sources: SEC EDGAR
+`company_tickers_exchange.json` and the Nasdaq Trader symbol directories (`nasdaqlisted.txt`, `otherlisted.txt`).
+Warrants, rights, units, notes and preferred shares are left out. If a source is down, the old file is kept.
+
+The EB Article Markets component reads it to find any company written by name in an article ("Anthropic", "Rocket Lab").
+
+**Data URL for the Framer component:**
+`https://raw.githubusercontent.com/Coorify-1/eb-monitor/main/docs/eb-companies.json`
