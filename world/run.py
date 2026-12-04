@@ -180,8 +180,16 @@ def norm(s):
     return " ".join("".join(ch.lower() if ch.isalnum() else " " for ch in str(s or "")).split())
 
 
+# Markets too big for one answer (Germany lists every foreign share on ten exchanges):
+# only their home exchanges are asked for
+SCAN_FILTER = {"germany": ["XETR", "FWB"]}
+
+
 def scan(market, tries=3):
-    body = json.dumps({"columns": COLUMNS, "range": [0, 40000]}).encode()
+    q = {"columns": COLUMNS, "range": [0, 40000]}
+    if market in SCAN_FILTER:
+        q["filter"] = [{"left": "exchange", "operation": "in_range", "right": SCAN_FILTER[market]}]
+    body = json.dumps(q).encode()
     for i in range(tries):
         try:
             req = urllib.request.Request(SCAN.format(market=market), data=body, headers=HEADERS)
@@ -205,10 +213,15 @@ def eu_yahoo(market, exchange, code):
 def rows_for(market, country, data):
     """Keep the main exchanges, one line per company (main exchange first)."""
     if market in PRIMARY_ONLY:
+        # the screener marks one line per company as primary; its other share classes
+        # (Volvo B, BMW preferred…) have exactly the same market capitalisation
+        caps = {r["d"][4] for r in data if len(r.get("d") or []) >= 6 and r["d"][5] and r["d"][4]}
         out, seen = [], set()
         for r in data:
             d = r.get("d") or []
-            if len(d) < 6 or not d[5] or d[3] not in KIND:
+            if len(d) < 6 or d[3] not in KIND:
+                continue
+            if not d[5] and not (d[4] and d[4] in caps):
                 continue
             code, name, ex, typ, mc = d[:5]
             name = str(name or code).strip()
@@ -236,13 +249,14 @@ def rows_for(market, country, data):
 
 
 def build(region, scan_fn=scan):
-    rows, failed = [], []
+    rows, failed, seen = [], [], set()
     for market, country in REGIONS[region]:
         data = scan_fn(market)
         if data is None:
             failed.append(market)
             continue
-        part = rows_for(market, country, data)
+        part = [r for r in rows_for(market, country, data) if r[0] not in seen]  # Euronext: one country only
+        seen.update(r[0] for r in part)
         print(f"  {market}: {len(part)} rows")
         rows += part
     rows.sort(key=lambda r: (r[6], r[1].lower()))
