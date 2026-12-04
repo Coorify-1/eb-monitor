@@ -74,7 +74,9 @@ Rebuilt every day at 21:23 UTC by `.github/workflows/world-daily.yml` (`python -
 
 - Files: `docs/eb-companies-uk.json`, `-europe.json`, `-asia.json`, `-uae.json`, `-russia.json`, `-australia.json`
 - Fields: `t` screener symbol (prices), `n` name, `x` exchange, `k` s / e / d,
-  `y` Yahoo symbol (charts, empty for Russia and ADX), `mc` market cap (local currency), `c` country
+  `y` Yahoo symbol (charts, empty for Russia and ADX), `mc` market cap (local currency), `c` country,
+  `lg` logo id (`https://s3-symbol-logo.tradingview.com/<lg>.svg`)
+- `docs/eb-meta-us.json`: screener symbol, logo id, market cap and sector of every US-listed share and fund
 - Source: the TradingView stock screener (free, no key, not an official API). When a market
   fails or the list is 20 % smaller than the day before, the previous file is kept.
 - Read by the Market Data page: "All stocks" tabs, search and stock card.

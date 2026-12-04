@@ -1,4 +1,4 @@
-from world.run import build, rows_for, yahoo_symbol
+from world.run import build, build_us_meta, rows_for, yahoo_symbol
 
 
 def test_yahoo_symbols():
@@ -51,3 +51,15 @@ def test_primary_line_wins():
         {"s": "XETR:BMW", "d": ["BMW", "Bayerische Motoren Werke AG", "XETR", "stock", 5e10, True]},
     ]
     assert [r[0] for r in rows_for("germany", "Germany", data)] == ["XETR:BMW"]
+
+
+def test_logo_and_us_meta():
+    rows = rows_for("japan", "Japan", [{"s": "TSE:7203", "d": ["7203", "Toyota", "TSE", "stock", 1, True, "toyota"]}])
+    assert rows[0][7] == "toyota"
+    meta = build_us_meta(lambda m: [
+        {"s": "NYSE:BRK.B", "d": ["BRK.B", "NYSE", "stock", "berkshire-hathaway", 1e12, "Finance"]},
+        {"s": "NASDAQ:AAPL", "d": ["AAPL", "NASDAQ", "stock", "apple", 5e12, "Electronic Technology"]},
+        {"s": "NASDAQ:X1", "d": ["X1", "NASDAQ", "bond", "", 0, ""]},
+    ])
+    assert meta == [["BRK-B", "NYSE:BRK.B", "berkshire-hathaway", 1000000000000, "Finance"],
+                    ["AAPL", "NASDAQ:AAPL", "apple", 5000000000000, "Electronic Technology"]]

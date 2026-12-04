@@ -32,7 +32,7 @@ jobs:
 
       - name: Publish
         run: |
-          git add docs/eb-companies-*.json
+          git add docs/eb-*.json
           git diff --cached --quiet && { echo "Nothing new to publish."; exit 0; }
           git -c user.name="eb-companies-bot" -c user.email="eb-companies-bot@users.noreply.github.com" commit -qm "EB World Companies: $(date -u +%F)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done

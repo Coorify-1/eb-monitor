@@ -18,12 +18,18 @@ fails or comes back much smaller.
 
 Format (small on purpose):
   {"updated": "...", "region": "uk", "count": N,
-   "fields": ["t", "n", "x", "k", "y", "mc", "c"],
+   "fields": ["t", "n", "x", "k", "y", "mc", "c", "lg"],
    "data": [["LSE:BA.", "BAE Systems plc", "LSE", "s", "BA.L", 63000000000, "United Kingdom"], ...]}
   t  = screener symbol (exchange:code), used for prices
   n  = name, x = exchange, k = "s" share, "e" fund / ETF, "d" depositary receipt
   y  = Yahoo Finance symbol, used for charts ("" when Yahoo has no data: Russia, ADX)
   mc = market capitalisation in the local currency (0 when unknown), c = country
+  lg = logo id: https://s3-symbol-logo.tradingview.com/<lg>.svg ("" when none)
+
+Also docs/eb-meta-us.json, for the US-listed companies of eb-companies.json:
+  {"fields": ["t", "tv", "lg", "mc", "sec"], "data": [["AAPL", "NASDAQ:AAPL", "apple", 5.0e12, "Electronic Technology"], ...]}
+  t = ticker (dash form, as in eb-companies.json), tv = screener symbol (prices, key figures),
+  lg = logo id, mc = market cap in USD, sec = sector
 """
 import argparse
 import datetime as dt
@@ -40,7 +46,7 @@ HEADERS = {
     "Origin": "https://www.tradingview.com",
     "Referer": "https://www.tradingview.com/",
 }
-COLUMNS = ["name", "description", "exchange", "type", "market_cap_basic", "is_primary"]
+COLUMNS = ["name", "description", "exchange", "type", "market_cap_basic", "is_primary", "logoid"]
 
 REGIONS = {
     "uk": [("uk", "United Kingdom")],
@@ -176,6 +182,10 @@ def yahoo_symbol(exchange, code):
     return ""  # Russia (Yahoo stopped in 2022), ADX, Nasdaq Dubai, Aquis, small Japanese exchanges
 
 
+def logo(d):
+    return str(d[6]) if len(d) > 6 and d[6] else ""
+
+
 def norm(s):
     return " ".join("".join(ch.lower() if ch.isalnum() else " " for ch in str(s or "")).split())
 
@@ -230,7 +240,7 @@ def rows_for(market, country, data):
                 continue
             seen.add((norm(name), KIND[typ]))
             out.append([r["s"], name, EX_LABEL.get(ex, ex), KIND[typ], eu_yahoo(market, ex, code),
-                        int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, country])
+                        int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, country, logo(d)])
         return out
     order = EXCHANGES[market]
     keep = [r for r in data if r.get("d") and r["d"][2] in order and r["d"][3] in KIND]
@@ -245,7 +255,7 @@ def rows_for(market, country, data):
             continue
         seen.add((norm(name), KIND[typ]))
         out.append([r["s"], name, EX_LABEL.get(ex, ex), KIND[typ], yahoo_symbol(ex, code),
-                    int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, country])
+                    int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, country, logo(r["d"])])
     return out
 
 
@@ -262,6 +272,38 @@ def build(region, scan_fn=scan):
         rows += part
     rows.sort(key=lambda r: (r[6], r[1].lower()))
     return rows, failed
+
+
+def build_us_meta(scan_fn=None):
+    """Screener symbol, logo, market cap and sector of every US-listed share and fund."""
+    data = (scan_fn or (lambda m: scan_columns(m, ["name", "exchange", "type", "logoid", "market_cap_basic", "sector"])))("america")
+    if data is None:
+        return None
+    out, seen = [], set()
+    for r in data:
+        d = r.get("d") or []
+        if len(d) < 6 or d[2] not in KIND:
+            continue
+        t = str(d[0]).replace(".", "-").replace("/", "-").upper()
+        if t in seen:
+            continue
+        seen.add(t)
+        mc = d[4]
+        out.append([t, r["s"], d[3] or "", int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, d[5] or ""])
+    return out
+
+
+def scan_columns(market, columns, tries=3):
+    body = json.dumps({"columns": columns, "range": [0, 40000]}).encode()
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(SCAN.format(market=market), data=body, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.loads(r.read()).get("data") or []
+        except Exception as e:
+            print(f"  {market}: attempt {i + 1} failed: {e}", file=sys.stderr)
+            time.sleep(5 * (i + 1))
+    return None
 
 
 def main(argv=None):
@@ -290,12 +332,24 @@ def main(argv=None):
             "region": region,
             "source": "TradingView stock screener",
             "count": len(rows),
-            "fields": ["t", "n", "x", "k", "y", "mc", "c"],
+            "fields": ["t", "n", "x", "k", "y", "mc", "c", "lg"],
             "data": rows,
         }
         with open(path, "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
         print(f"  wrote {path}: {len(rows)}")
+    # US: logos, market cap and sector of the US-listed companies
+    path = os.path.join(a.out_dir, "eb-meta-us.json")
+    rows = build_us_meta()
+    old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
+    if rows and not (old and len(rows) < 0.8 * old.get("count", 0)):
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump({"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                       "source": "TradingView stock screener", "count": len(rows),
+                       "fields": ["t", "tv", "lg", "mc", "sec"], "data": rows}, f, ensure_ascii=False, separators=(",", ":"))
+        print(f"wrote {path}: {len(rows)}")
+    else:
+        print("kept the previous US meta file", file=sys.stderr)
     return 0 if bad < len(a.regions.split(",")) else 1
 
 
