@@ -1,0 +1,46 @@
+name: EB Companies daily
+
+on:
+  schedule:
+    # Every day at 06:47 UTC, after the SEC and Nasdaq lists are refreshed for the day.
+    # Minute 47, not 0: GitHub delays runs at the start of the hour the most.
+    - cron: "47 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["companies/**", ".github/workflows/companies-daily.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eb-companies
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Update the list of listed companies
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+        run: python -m companies.run --out docs/eb-companies.json
+
+      - name: Publish
+        run: |
+          git add docs/eb-companies.json
+          git diff --cached --quiet && { echo "Nothing new to publish."; exit 0; }
+          git -c user.name="eb-companies-bot" -c user.email="eb-companies-bot@users.noreply.github.com" commit -qm "EB Companies: $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1
