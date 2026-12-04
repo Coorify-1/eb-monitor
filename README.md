@@ -67,11 +67,12 @@ The EB Article Markets component reads it to find any company written by name in
 
 ## EB World Companies
 
-Every company and fund listed in the UK, Asia (Tokyo, Hong Kong, India, Shanghai, Shenzhen,
+Every company and fund listed in the UK, Europe (Germany, France, Netherlands, Belgium, Italy, Spain,
+Switzerland, Nordics, Austria, Portugal, Ireland, Poland), Asia (Tokyo, Hong Kong, India, Shanghai, Shenzhen,
 Korea, Taiwan, Singapore), the UAE (Abu Dhabi, Dubai), Russia (Moscow) and Australia.
 Rebuilt every day at 21:23 UTC by `.github/workflows/world-daily.yml` (`python -m world.run`).
 
-- Files: `docs/eb-companies-uk.json`, `-asia.json`, `-uae.json`, `-russia.json`, `-australia.json`
+- Files: `docs/eb-companies-uk.json`, `-europe.json`, `-asia.json`, `-uae.json`, `-russia.json`, `-australia.json`
 - Fields: `t` screener symbol (prices), `n` name, `x` exchange, `k` s / e / d,
   `y` Yahoo symbol (charts, empty for Russia and ADX), `mc` market cap (local currency), `c` country
 - Source: the TradingView stock screener (free, no key, not an official API). When a market
