@@ -3,6 +3,9 @@
 Read by the Market Data page ("All stocks" tabs and the search) and the stock card.
 One file per region, rebuilt every day:
   docs/eb-companies-uk.json         London Stock Exchange (main market and AIM) and Aquis
+  docs/eb-companies-europe.json     Germany, France, Netherlands, Belgium, Italy, Spain, Switzerland,
+                                    Sweden, Denmark, Finland, Norway, Austria, Portugal, Ireland, Poland
+                                    (each company on its main exchange only)
   docs/eb-companies-asia.json       Tokyo, Hong Kong, India (NSE, BSE), Shanghai, Shenzhen,
                                     Korea, Taiwan (TWSE, TPEx), Singapore
   docs/eb-companies-uae.json        Abu Dhabi (ADX), Dubai (DFM), Nasdaq Dubai
@@ -37,10 +40,27 @@ HEADERS = {
     "Origin": "https://www.tradingview.com",
     "Referer": "https://www.tradingview.com/",
 }
-COLUMNS = ["name", "description", "exchange", "type", "market_cap_basic"]
+COLUMNS = ["name", "description", "exchange", "type", "market_cap_basic", "is_primary"]
 
 REGIONS = {
     "uk": [("uk", "United Kingdom")],
+    "europe": [
+        ("germany", "Germany"),
+        ("france", "France"),
+        ("netherlands", "Netherlands"),
+        ("belgium", "Belgium"),
+        ("italy", "Italy"),
+        ("spain", "Spain"),
+        ("switzerland", "Switzerland"),
+        ("sweden", "Sweden"),
+        ("denmark", "Denmark"),
+        ("finland", "Finland"),
+        ("norway", "Norway"),
+        ("austria", "Austria"),
+        ("portugal", "Portugal"),
+        ("ireland", "Ireland"),
+        ("poland", "Poland"),
+    ],
     "asia": [
         ("japan", "Japan"),
         ("hongkong", "Hong Kong"),
@@ -69,6 +89,20 @@ EXCHANGES = {
     "russia": ["RUS"],
     "australia": ["ASX"],
 }
+# Europe: many exchanges also trade foreign shares (Apple in Frankfurt...): keep the main listing only
+PRIMARY_ONLY = {m for m, _ in [
+    ("germany", 0), ("france", 0), ("netherlands", 0), ("belgium", 0), ("italy", 0), ("spain", 0),
+    ("switzerland", 0), ("sweden", 0), ("denmark", 0), ("finland", 0), ("norway", 0), ("austria", 0),
+    ("portugal", 0), ("ireland", 0), ("poland", 0),
+]}
+# Yahoo suffix of each European market (Euronext symbols do not say the country)
+EU_SUFFIX = {
+    "germany": ".DE", "france": ".PA", "netherlands": ".AS", "belgium": ".BR", "italy": ".MI",
+    "spain": ".MC", "switzerland": ".SW", "sweden": ".ST", "denmark": ".CO", "finland": ".HE",
+    "norway": ".OL", "austria": ".VI", "portugal": ".LS", "ireland": ".IR", "poland": ".WA",
+}
+# Exchanges where the European suffix is right (others, e.g. a small German exchange, get no chart)
+EU_YAHOO_EX = {"XETR", "FWB", "EURONEXT", "MIL", "BME", "SIX", "OMXSTO", "OMXCOP", "OMXHEX", "OSL", "EURONEXTOSL", "VIE", "GPW"}
 EX_LABEL = {
     "LSE": "London",
     "AQUIS": "Aquis",
@@ -91,6 +125,19 @@ EX_LABEL = {
     "NASDAQDUBAI": "Nasdaq Dubai",
     "RUS": "Moscow",
     "ASX": "ASX",
+    "XETR": "Xetra",
+    "FWB": "Frankfurt",
+    "EURONEXT": "Euronext",
+    "MIL": "Milan",
+    "BME": "Madrid",
+    "SIX": "SIX Swiss",
+    "OMXSTO": "Stockholm",
+    "OMXCOP": "Copenhagen",
+    "OMXHEX": "Helsinki",
+    "OSL": "Oslo",
+    "EURONEXTOSL": "Oslo",
+    "VIE": "Vienna",
+    "GPW": "Warsaw",
 }
 KIND = {"stock": "s", "fund": "e", "dr": "d"}
 
@@ -146,8 +193,31 @@ def scan(market, tries=3):
     return None
 
 
+def eu_yahoo(market, exchange, code):
+    if exchange not in EU_YAHOO_EX or not code:
+        return ""
+    c = str(code).strip()
+    if market == "sweden" or market == "denmark" or market == "finland":
+        c = c.replace("_", "-").replace(".", "-")  # VOLV_B -> VOLV-B.ST
+    return c + EU_SUFFIX[market]
+
+
 def rows_for(market, country, data):
     """Keep the main exchanges, one line per company (main exchange first)."""
+    if market in PRIMARY_ONLY:
+        out, seen = [], set()
+        for r in data:
+            d = r.get("d") or []
+            if len(d) < 6 or not d[5] or d[3] not in KIND:
+                continue
+            code, name, ex, typ, mc = d[:5]
+            name = str(name or code).strip()
+            if (norm(name), KIND[typ]) in seen:
+                continue
+            seen.add((norm(name), KIND[typ]))
+            out.append([r["s"], name, EX_LABEL.get(ex, ex), KIND[typ], eu_yahoo(market, ex, code),
+                        int(mc) if isinstance(mc, (int, float)) and mc > 0 else 0, country])
+        return out
     order = EXCHANGES[market]
     keep = [r for r in data if r.get("d") and r["d"][2] in order and r["d"][3] in KIND]
     keep.sort(key=lambda r: order.index(r["d"][2]))

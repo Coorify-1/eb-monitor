@@ -30,3 +30,15 @@ def test_build_reports_failed_market():
     assert failed == ["korea"] and rows
     rows, failed = build("uk", lambda m: [{"s": "LSIN:0R1I", "d": ["0R1I", "NVIDIA", "LSIN", "stock", 1]}])
     assert rows == [] and failed == []
+
+
+def test_europe_main_listing_only():
+    data = [
+        {"s": "XETR:BMW", "d": ["BMW", "Bayerische Motoren Werke AG", "XETR", "stock", 5e10, True]},
+        {"s": "FWB:APC", "d": ["APC", "Apple Inc.", "FWB", "stock", 3e12, False]},
+        {"s": "XETR:P911", "d": ["P911", "Dr. Ing. h.c. F. Porsche AG", "XETR", "stock", 4e10, True]},
+    ]
+    rows = rows_for("germany", "Germany", data)
+    assert [r[0] for r in rows] == ["XETR:BMW", "XETR:P911"]
+    assert rows[0][4] == "BMW.DE" and rows[0][2] == "Xetra"
+    assert rows_for("sweden", "Sweden", [{"s": "OMXSTO:VOLV_B", "d": ["VOLV_B", "Volvo B", "OMXSTO", "stock", 1, True]}])[0][4] == "VOLV-B.ST"
