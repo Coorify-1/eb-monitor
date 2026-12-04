@@ -64,3 +64,16 @@ The EB Article Markets component reads it to find any company written by name in
 
 **Data URL for the Framer component:**
 `https://raw.githubusercontent.com/Coorify-1/eb-monitor/main/docs/eb-companies.json`
+
+## EB World Companies
+
+Every company and fund listed in the UK, Asia (Tokyo, Hong Kong, India, Shanghai, Shenzhen,
+Korea, Taiwan, Singapore), the UAE (Abu Dhabi, Dubai), Russia (Moscow) and Australia.
+Rebuilt every day at 21:23 UTC by `.github/workflows/world-daily.yml` (`python -m world.run`).
+
+- Files: `docs/eb-companies-uk.json`, `-asia.json`, `-uae.json`, `-russia.json`, `-australia.json`
+- Fields: `t` screener symbol (prices), `n` name, `x` exchange, `k` s / e / d,
+  `y` Yahoo symbol (charts, empty for Russia and ADX), `mc` market cap (local currency), `c` country
+- Source: the TradingView stock screener (free, no key, not an official API). When a market
+  fails or the list is 20 % smaller than the day before, the previous file is kept.
+- Read by the Market Data page: "All stocks" tabs, search and stock card.

@@ -1,0 +1,39 @@
+name: EB World Companies daily
+
+on:
+  schedule:
+    # Every day at 21:23 UTC, after the Asian, European and Moscow markets have closed.
+    - cron: "23 21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["world/**", ".github/workflows/world-daily.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eb-world-companies
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update the lists (UK, Asia, UAE, Russia, Australia)
+        run: python -m world.run --out-dir docs
+
+      - name: Publish
+        run: |
+          git add docs/eb-companies-*.json
+          git diff --cached --quiet && { echo "Nothing new to publish."; exit 0; }
+          git -c user.name="eb-companies-bot" -c user.email="eb-companies-bot@users.noreply.github.com" commit -qm "EB World Companies: $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1
