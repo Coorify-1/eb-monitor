@@ -30,6 +30,9 @@ Also docs/eb-meta-us.json, for the US-listed companies of eb-companies.json:
   {"fields": ["t", "tv", "lg", "mc", "sec"], "data": [["AAPL", "NASDAQ:AAPL", "apple", 5.0e12, "Electronic Technology"], ...]}
   t = ticker (dash form, as in eb-companies.json), tv = screener symbol (prices, key figures),
   lg = logo id, mc = market cap in USD, sec = sector
+
+And docs/eb-names-world.json: the 400 largest shares of each country outside the US
+  {"fields": ["n", "y", "x", "c", "mc"]}, so an article can name "BYD Company Limited" or "Toyota".
 """
 import argparse
 import datetime as dt
@@ -274,6 +277,54 @@ def build(region, scan_fn=scan):
     return rows, failed
 
 
+NAMES_PER_COUNTRY = 300
+
+
+def names_index(regions):
+    """The largest shares of each country, one line per company: [name, yahoo, exchange, country, market cap]."""
+    out = []
+    for region, rows in regions.items():
+        by_c = {}
+        for r in rows:
+            if r[3] != "s" or not r[5] or not r[4]:
+                continue
+            by_c.setdefault(r[6], []).append(r)
+        for c, lst in by_c.items():
+            lst.sort(key=lambda r: -r[5])
+            seen = set()
+            for r in lst:
+                key = norm(r[1].replace("Class A", "").replace("Class B", "").replace("Class H", ""))
+                if key in seen:
+                    continue
+                seen.add(key)
+                out.append([r[1], r[4], r[2], r[6], r[5]])
+                if len(seen) >= NAMES_PER_COUNTRY:
+                    break
+    out.sort(key=lambda r: r[0].lower())
+    return out
+
+
+def write_names(out_dir):
+    regions = {}
+    for region in REGIONS:
+        path = os.path.join(out_dir, f"eb-companies-{region}.json")
+        if os.path.exists(path):
+            try:
+                regions[region] = json.load(open(path, encoding="utf-8"))["data"]
+            except Exception:
+                pass
+    rows = names_index(regions)
+    if not rows:
+        return
+    path = os.path.join(out_dir, "eb-names-world.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                   "about": f"Largest {NAMES_PER_COUNTRY} shares of each country outside the US, to find a company by name",
+                   "count": len(rows), "fields": ["n", "y", "x", "c", "mc"], "data": rows},
+                  f, ensure_ascii=False, separators=(",", ":"))
+    print(f"wrote {path}: {len(rows)}")
+
+
 def build_us_meta(scan_fn=None):
     """Screener symbol, logo, market cap and sector of every US-listed share and fund."""
     data = (scan_fn or (lambda m: scan_columns(m, ["name", "exchange", "type", "logoid", "market_cap_basic", "sector"])))("america")
@@ -338,6 +389,9 @@ def main(argv=None):
         with open(path, "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
         print(f"  wrote {path}: {len(rows)}")
+    # Name index of the largest companies outside the US, small enough for an article page
+    write_names(a.out_dir)
+
     # US: logos, market cap and sector of the US-listed companies
     path = os.path.join(a.out_dir, "eb-meta-us.json")
     rows = build_us_meta()

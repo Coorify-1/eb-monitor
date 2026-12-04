@@ -63,3 +63,13 @@ def test_logo_and_us_meta():
     ])
     assert meta == [["BRK-B", "NYSE:BRK.B", "berkshire-hathaway", 1000000000000, "Finance"],
                     ["AAPL", "NASDAQ:AAPL", "apple", 5000000000000, "Electronic Technology"]]
+
+
+def test_names_index_keeps_largest_shares():
+    from world.run import names_index
+    rows = {"asia": [
+        ["HKEX:1211", "BYD Company Limited", "Hong Kong", "s", "1211.HK", 900, "Hong Kong", "byd"],
+        ["HKEX:9", "Tiny", "Hong Kong", "s", "0009.HK", 0, "Hong Kong", ""],
+        ["HKEX:2800", "Tracker Fund", "Hong Kong", "e", "2800.HK", 500, "Hong Kong", ""],
+    ]}
+    assert names_index(rows) == [["BYD Company Limited", "1211.HK", "Hong Kong", "Hong Kong", 900]]
