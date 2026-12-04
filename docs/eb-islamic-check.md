@@ -1,6 +1,6 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-04T05:27:31+00:00 (market close 2026-12-03), 345 s
+Run 2026-12-04T05:32:13+00:00 (market close 2026-12-03), 66 s
 
 Screen: 841 companies, {'Halal': 442, 'Watch': 53, 'Not halal': 181, 'Excluded': 152, 'No data': 13}, halal share 59.8%
 
