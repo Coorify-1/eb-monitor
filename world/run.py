@@ -288,6 +288,9 @@ def names_index(regions):
         for r in rows:
             if r[3] != "s" or not r[5] or not r[4]:
                 continue
+            # London international order book (0R1O = Amazon in London): not a company of that country
+            if r[0].startswith("LSE:0"):
+                continue
             by_c.setdefault(r[6], []).append(r)
         for c, lst in by_c.items():
             lst.sort(key=lambda r: -r[5])
