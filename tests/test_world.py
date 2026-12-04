@@ -43,3 +43,11 @@ def test_europe_main_listing_only():
     assert [r[0] for r in rows] == ["XETR:BMW", "XETR:P911", "XETR:BMW3"]
     assert rows[0][4] == "BMW.DE" and rows[0][2] == "Xetra"
     assert rows_for("sweden", "Sweden", [{"s": "OMXSTO:VOLV_B", "d": ["VOLV_B", "Volvo B", "OMXSTO", "stock", 1, True]}])[0][4] == "VOLV-B.ST"
+
+
+def test_primary_line_wins():
+    data = [
+        {"s": "FWB:BMW", "d": ["BMW", "Bayerische Motoren Werke AG", "FWB", "stock", 5e10, False]},
+        {"s": "XETR:BMW", "d": ["BMW", "Bayerische Motoren Werke AG", "XETR", "stock", 5e10, True]},
+    ]
+    assert [r[0] for r in rows_for("germany", "Germany", data)] == ["XETR:BMW"]

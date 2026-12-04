@@ -217,7 +217,8 @@ def rows_for(market, country, data):
         # (Volvo B, BMW preferred…) have exactly the same market capitalisation
         caps = {r["d"][4] for r in data if len(r.get("d") or []) >= 6 and r["d"][5] and r["d"][4]}
         out, seen = [], set()
-        for r in data:
+        # the primary line first (XETR:BMW before FWB:BMW), then the other classes
+        for r in sorted(data, key=lambda r: not ((r.get("d") or [0] * 6)[5:6] or [False])[0]):
             d = r.get("d") or []
             if len(d) < 6 or d[3] not in KIND:
                 continue
