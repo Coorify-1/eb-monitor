@@ -25,9 +25,10 @@ not bullion bought to resell), in the country where they are tax resident.
 Taxes on the **gain** (sale price minus purchase price) are never computed, because the
 calculator does not know the purchase price: the note explains the rule instead.
 
-## Monthly check (automatic)
+## Quarterly check (automatic)
 
-A scheduled task runs on the 2nd of every month. For each country in the file it:
+A scheduled task runs on the 8th of January, April, July and October (10:13, Paris time),
+after the year-end finance laws and the start of the UK tax year (6 April). For each country in the file it:
 
 1. Searches the official source again (and recent news of a finance law changing it).
 2. Changes a rule **only** when an official source confirms the change; otherwise keeps it.

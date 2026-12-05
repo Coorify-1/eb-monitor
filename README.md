@@ -84,5 +84,5 @@ Rebuilt every day at 21:23 UTC by `.github/workflows/world-daily.yml` (`python -
 ## EB Tax rules (gold calculator)
 
 `docs/eb-tax-rules.json` holds the tax rules of the gold calculator (Metals component, "Tax residence"),
-one entry per country with its official source. A scheduled task checks them again on the 2nd of every
-month and updates the `checked` dates. Details in `tax/README.md`.
+one entry per country with its official source. A scheduled task checks them again every quarter (8 January,
+April, July and October) and updates the `checked` dates. Details in `tax/README.md`.
