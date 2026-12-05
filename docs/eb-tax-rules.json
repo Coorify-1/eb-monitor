@@ -1,0 +1,104 @@
+{
+  "$schema": "EB gold calculator tax rules",
+  "about": "Rules for a private person selling their own gold jewellery, by country (ISO code). rate / scrapRate = share of the SALE PRICE deducted automatically; threshold = sale price (in thresholdCur) up to which no tax is due; noteAbove is shown above the threshold. Taxes on the GAIN are never computed (the purchase price is unknown): only a note. Every rule must come from an official source (src). checked = date of the last check.",
+  "updated": "2026-12-05",
+  "rules": {
+    "FR": {
+      "rate": 0.065,
+      "scrapRate": 0.115,
+      "threshold": 5000,
+      "thresholdCur": "EUR",
+      "note": {
+        "fr": "France : un bijou vendu 5 000 € ou moins est exonéré de taxe.",
+        "en": "France: jewellery sold for €5,000 or less is exempt from tax."
+      },
+      "noteAbove": {
+        "fr": "France : un bijou vendu plus de 5 000 € est taxé à 6,5 % du prix total (6 % + CRDS 0,5 %). La taxe est déduite ci-dessus.",
+        "en": "France: jewellery sold above €5,000 is taxed at 6.5% of the full price (6% + 0.5% CRDS). The tax is deducted above."
+      },
+      "noteScrap": {
+        "fr": "France : les débris d'or (métal précieux) sont taxés à 11,5 % du prix de vente dès le premier euro (11 % + CRDS 0,5 %). La taxe est déduite ci-dessus.",
+        "en": "France: scrap gold (precious metal) is taxed at 11.5% of the sale price from the first euro (11% + 0.5% CRDS). The tax is deducted above."
+      },
+      "src": "https://www.economie.gouv.fr/particuliers/vente-objet-precieux-fiscalite-taxe",
+      "checked": "2026-12-05"
+    },
+    "DE": {
+      "note": {
+        "fr": "Allemagne : le gain est exonéré si le bijou a été détenu plus d'un an. Vendu dans l'année, le gain est imposable si le total des gains privés de l'année atteint 1 000 €. Calcul sur le gain : aucune taxe déduite ici.",
+        "en": "Germany: the gain is tax-free if the item was held for more than a year. Sold within a year, the gain is taxable once the year's private gains reach €1,000. Based on the gain: no tax deducted here."
+      },
+      "src": "https://www.steuertipps.de/gesetze/estg/23-private-veraeusserungsgeschaefte",
+      "checked": "2026-12-05"
+    },
+    "BE": {
+      "note": {
+        "fr": "Belgique : vendre ses objets personnels relève de la gestion normale du patrimoine privé et n'est pas imposable. Seule une revente spéculative ou habituelle peut être taxée (33 % sur le gain). Aucune taxe déduite.",
+        "en": "Belgium: selling your own personal items is normal management of private wealth and is not taxed. Only speculative or habitual resale can be taxed (33% of the gain). No tax deducted."
+      },
+      "src": "https://fin.belgium.be/fr/particuliers/declaration-impot/revenus/vente",
+      "checked": "2026-12-05"
+    },
+    "CH": {
+      "note": {
+        "fr": "Suisse : le gain réalisé en vendant un bien de la fortune privée n'est pas imposable (art. 16 al. 3 LIFD), sauf activité commerciale. Aucune taxe déduite.",
+        "en": "Switzerland: gains on selling private assets are not taxable (art. 16 para. 3 DBG), unless it is a business activity. No tax deducted."
+      },
+      "src": "https://www.estv2.admin.ch/f/steuerverguenstigungen/33.htm",
+      "checked": "2026-12-05"
+    },
+    "LU": {
+      "note": {
+        "fr": "Luxembourg : la revente d'un bien meuble n'est imposable que comme bénéfice de spéculation, si elle a lieu dans les 6 mois après l'achat. Au-delà, pas d'impôt. Calcul sur le gain : aucune taxe déduite ici.",
+        "en": "Luxembourg: reselling a movable item is only taxed as a speculative gain if sold within 6 months of purchase. After that, no tax. Based on the gain: no tax deducted here."
+      },
+      "src": "https://data.legilux.public.lu/file/eli-etat-leg-memorial-1978-44-fr-pdf.pdf",
+      "checked": "2026-12-05"
+    },
+    "GB": {
+      "threshold": 6000,
+      "thresholdCur": "GBP",
+      "note": {
+        "fr": "Royaume-Uni : pas d'impôt sur les plus-values pour un bijou vendu 6 000 £ ou moins (par objet).",
+        "en": "United Kingdom: no Capital Gains Tax on a piece of jewellery sold for £6,000 or less (per item)."
+      },
+      "noteAbove": {
+        "fr": "Royaume-Uni : au-dessus de 6 000 £, le gain (prix de vente moins prix d'achat) peut être soumis à l'impôt sur les plus-values, 18 % ou 24 % selon le revenu, après l'abattement annuel. Il dépend du prix d'achat : aucune taxe déduite ici.",
+        "en": "United Kingdom: above £6,000, the gain (sale price minus purchase price) may be subject to Capital Gains Tax at 18% or 24% depending on income, after the annual allowance. It depends on the purchase price: no tax deducted here."
+      },
+      "src": "https://www.gov.uk/capital-gains-tax-personal-possessions",
+      "checked": "2026-12-05"
+    },
+    "US": {
+      "note": {
+        "fr": "États-Unis : le gain (prix de vente moins prix d'achat) sur l'or et les bijoux est imposé comme « collectible » : au taux marginal du vendeur, au maximum 28 % s'il a été détenu plus d'un an. Il dépend du prix d'achat : aucune taxe déduite ici.",
+        "en": "United States: the gain (sale price minus purchase price) on gold and jewellery is taxed as a collectible, at the seller's marginal rate, capped at 28% if held more than a year. It depends on the purchase price: no tax deducted here."
+      },
+      "src": "https://www.irs.gov/taxtopics/tc409",
+      "checked": "2026-12-05"
+    },
+    "TN": {
+      "note": {
+        "fr": "Tunisie : l'impôt sur les plus-values des particuliers vise l'immobilier et les titres. Nous n'avons pas trouvé de taxe sur la revente occasionnelle d'un bijou personnel. Aucune taxe déduite ; à confirmer auprès de l'administration fiscale.",
+        "en": "Tunisia: capital gains tax for individuals covers real estate and securities. We found no tax on the occasional resale of a personal piece of jewellery. No tax deducted; check with the tax office."
+      },
+      "src": "https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite",
+      "checked": "2026-12-05"
+    },
+    "MA": {
+      "note": {
+        "fr": "Maroc : nous n'avons pas trouvé de taxe sur la revente occasionnelle d'un bijou personnel par un particulier. Aucune taxe déduite ; à confirmer auprès de la Direction générale des impôts.",
+        "en": "Morocco: we found no tax on the occasional resale of a personal piece of jewellery by an individual. No tax deducted; check with the tax office (DGI)."
+      },
+      "src": "https://www.finances.gov.ma/fr/vous-orientez/Pages/vos-impots-en-bref.aspx",
+      "checked": "2026-12-05"
+    },
+    "DZ": {
+      "note": {
+        "fr": "Algérie : l'impôt sur les plus-values des particuliers vise l'immobilier et les titres. Nous n'avons pas trouvé de taxe sur la revente occasionnelle d'un bijou personnel. Aucune taxe déduite ; à confirmer auprès de l'administration fiscale.",
+        "en": "Algeria: capital gains tax for individuals covers real estate and securities. We found no tax on the occasional resale of a personal piece of jewellery. No tax deducted; check with the tax office."
+      },
+      "checked": "2026-12-05"
+    }
+  }
+}

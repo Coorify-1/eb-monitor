@@ -80,3 +80,9 @@ Rebuilt every day at 21:23 UTC by `.github/workflows/world-daily.yml` (`python -
 - Source: the TradingView stock screener (free, no key, not an official API). When a market
   fails or the list is 20 % smaller than the day before, the previous file is kept.
 - Read by the Market Data page: "All stocks" tabs, search and stock card.
+
+## EB Tax rules (gold calculator)
+
+`docs/eb-tax-rules.json` holds the tax rules of the gold calculator (Metals component, "Tax residence"),
+one entry per country with its official source. A scheduled task checks them again on the 2nd of every
+month and updates the `checked` dates. Details in `tax/README.md`.
