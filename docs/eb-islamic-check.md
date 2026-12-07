@@ -1,8 +1,8 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-06T05:34:28+00:00 (market close 2026-12-04), 204 s
+Run 2026-12-07T05:38:43+00:00 (market close 2026-12-04), 458 s
 
-Screen: 840 companies, {'Halal': 441, 'Watch': 53, 'Not halal': 181, 'Excluded': 152, 'No data': 13}, halal share 59.7%
+Screen: 842 companies, {'Halal': 441, 'Watch': 54, 'Not halal': 181, 'Excluded': 152, 'No data': 14}, halal share 59.8%
 
 | Ticker | Name | Sector | $bn | Debt % | Cash % | Income % | Status | Why |
 |---|---|---|---|---|---|---|---|---|
@@ -11,14 +11,14 @@ Screen: 840 companies, {'Halal': 441, 'Watch': 53, 'Not halal': 181, 'Excluded':
 | NVDA | Nvidia Corp | Technology | 3345.3 | 0.7 | 0.47 | 1.07 | Halal | All ratios within limits |
 | MSFT | Microsoft Corp | Technology | 3341.8 | 1.06 | 1.93 | None | Halal | All ratios within limits |
 | AMZN | Amazon Com Inc | Consumer discretionary | 2752.2 | 6.85 | 4.34 | 0.61 | Halal | All ratios within limits |
-| TSM | Taiwan Semiconductor Manufac | Technology | 1858.9 | 1.45 | 3.31 | 3.01 | Halal | All ratios within limits |
+| TSM | Taiwan Semiconductor Manufac | Technology | 1858.9 | 1.44 | 3.3 | 3.01 | Halal | All ratios within limits |
 | SPCX | Space Exploration Technologi | Technology | 1792.8 | 1.99 | 4.6 | None | Halal | All ratios within limits |
 | TSLA | Tesla, Inc. | Consumer discretionary | 1623.2 | 0.6 | 2.92 | 1.77 | Halal | All ratios within limits |
 | META | Meta Platforms, Inc. | Technology | 1599.4 | 5.17 | 5.09 | 1.06 | Halal | All ratios within limits |
 | AVGO | Broadcom Inc. | Technology | 1514.1 | 3.43 | 1.39 | 0.54 | Halal | All ratios within limits |
 | LLY | Eli Lilly & Co | Health care | 1339.7 | 4.71 | 0.47 | 0.27 | Halal | All ratios within limits |
 | BRK-B | Berkshire Hathaway Inc | Financials | 1236.4 | None | None | None | Excluded | Conventional insurance |
-| WMT | Walmart Inc. | Consumer staples | 1005.7 | 5.34 | 1.22 | 0.05 | Halal | All ratios within limits |
+| WMT | Walmart Inc. | Consumer staples | 1005.7 | 6.09 | 1.42 | 0.05 | Halal | All ratios within limits |
 | SKHY | SK hynix Inc. | Technology | 933.1 | None | None | None | No data |  |
 | JPM | Jpmorgan Chase & Co | Financials | 844.1 | None | None | None | Excluded | Conventional finance or insurance |
 | MU | Micron Technology Inc | Technology | 822.6 | 0.66 | 9.37 | None | Halal | All ratios within limits |
@@ -29,7 +29,7 @@ Screen: 840 companies, {'Halal': 441, 'Watch': 53, 'Not halal': 181, 'Excluded':
 | JNJ | Johnson & Johnson | Health care | 645.9 | 7.51 | 2.92 | 1.12 | Halal | All ratios within limits |
 | MA | Mastercard Inc | Financials | 582.0 | 4.99 | 2.12 | None | Halal | All ratios within limits |
 | ABBV | AbbVie Inc. | Health care | 511.8 | 19.0 | 2.54 | 0.43 | Halal | All ratios within limits |
-| ASML | ASML Holding NV | Technology | 510.0 | 0.82 | 2.48 | 0.68 | Halal | All ratios within limits |
+| ASML | ASML Holding NV | Technology | 510.0 | 0.81 | 2.44 | 0.68 | Halal | All ratios within limits |
 | COST | Costco Wholesale Corp | Consumer staples | 489.7 | 1.43 | 4.95 | 0.21 | Halal | All ratios within limits |
 | CSCO | Cisco Systems, Inc. | Technology | 430.7 | 7.71 | 4.1 | 1.77 | Halal | All ratios within limits |
 | PLTR | Palantir Technologies Inc. | Technology | 428.6 | 0.0 | 2.77 | 5.12 | Not halal | Interest income 5.1% (limit 5%) |
