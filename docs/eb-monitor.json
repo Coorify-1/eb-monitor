@@ -1,13 +1,13 @@
 {
- "week": "48",
- "asOf": "2026-11-27",
- "generated": "2026-12-01T00:25:26+00:00",
- "nextUpdate": "2026-12-07T12:00:00+00:00",
+ "week": "49",
+ "asOf": "2026-12-04",
+ "generated": "2026-12-08T00:52:33+00:00",
+ "nextUpdate": "2026-12-14T12:00:00+00:00",
  "sources": "SEC EDGAR, Massive, Wikidata, FRED, ECB",
  "regime": {
   "label": "Neutral",
-  "score": 52,
-  "note": "Credit spreads calm, yield curve positive"
+  "score": 53,
+  "note": "Credit spreads calm, volatility low"
  },
  "banking": [
   {
@@ -16,10 +16,9 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Pasadena",
-   "score": 71,
+   "score": 72,
    "why": "A strong capital buffer and high returns on equity.",
    "risks": [
-    "Priced above most peers, which leaves less room for disappointment.",
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/East_West_Bank_logo.svg/250px-East_West_Bank_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -75,7 +74,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "2.04"
+     "value": "1.93"
     }
    ],
    "rank": 1,
@@ -85,13 +84,13 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 40
+     "score": 42
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 70
+     "score": 68
     },
     {
      "key": "capital",
@@ -103,7 +102,7 @@
      "key": "quality",
      "label": "Asset quality",
      "weight": 15,
-     "score": 68
+     "score": 75
     },
     {
      "key": "profit",
@@ -119,8 +118,8 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Raleigh",
-   "score": 69,
-   "why": "Priced below peer banks and a strong share-price trend (shares +16% in 12 months).",
+   "score": 67,
+   "why": "Priced below peer banks and a strong share-price trend (shares +8% in 12 months).",
    "risks": [
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
    ],
@@ -176,7 +175,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.11"
+     "value": "1.06"
     }
    ],
    "rank": 2,
@@ -192,25 +191,25 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 81
+     "score": 74
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 73
+     "score": 69
     },
     {
      "key": "quality",
      "label": "Asset quality",
      "weight": 15,
-     "score": 42
+     "score": 45
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 42
+     "score": 43
     }
    ]
   },
@@ -221,7 +220,7 @@
    "country": "NL",
    "city": "Amsterdam",
    "score": 59,
-   "why": "Priced below peer banks and a strong share-price trend (shares +17% in 12 months).",
+   "why": "Priced below peer banks and a strong share-price trend (shares +13% in 12 months).",
    "risks": [
     "Capital buffer is thinner than at most peer banks.",
     "Results are reported in EUR: exchange-rate moves change returns in US dollars.",
@@ -285,19 +284,19 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 77
+     "score": 74
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 68
+     "score": 69
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 21
+     "score": 22
     },
     {
      "key": "profit",
@@ -313,8 +312,8 @@
    "exchange": "NYSE",
    "country": "CA",
    "city": "Toronto, Ontario",
-   "score": 55,
-   "why": "A strong share-price trend and high returns on equity (shares +42% in 12 months).",
+   "score": 56,
+   "why": "A strong share-price trend and high returns on equity (shares +33% in 12 months).",
    "risks": [
     "Priced above most peers, which leaves less room for disappointment.",
     "Capital buffer is thinner than at most peer banks.",
@@ -351,29 +350,29 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "2.67"
+     "value": "2.46"
     }
    ],
    "rank": 4,
-   "prevRank": 5,
+   "prevRank": 4,
    "pillars": [
     {
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 27
+     "score": 35
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 98
+     "score": 94
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 16
+     "score": 17
     },
     {
      "key": "profit",
@@ -390,7 +389,7 @@
    "country": "GB",
    "city": "London",
    "score": 53,
-   "why": "Priced below peer banks and a strong share-price trend (shares +20% in 12 months).",
+   "why": "Priced below peer banks and a strong share-price trend (shares +15% in 12 months).",
    "risks": [
     "Costs are high: 76 cents per dollar of income.",
     "Capital buffer is thinner than at most peer banks.",
@@ -445,35 +444,35 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.44"
+     "value": "1.43"
     }
    ],
    "rank": 5,
-   "prevRank": null,
+   "prevRank": 5,
    "pillars": [
     {
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 65
+     "score": 63
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 58
+     "score": 56
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 39
+     "score": 40
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 46
+     "score": 47
     }
    ]
   }
@@ -485,10 +484,10 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Houston",
-   "score": 89,
+   "score": 87,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
-    "After a 91% rise in 12 months, the share price could swing sharply.",
+    "After a 68% rise in 12 months, the share price could swing sharply.",
     "Profits move with oil and gas prices, which can fall quickly."
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Apache_Corporation_Logo.svg/250px-Apache_Corporation_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -500,8 +499,8 @@
    "sector": "Energy",
    "headline": {
     "label": "Market value",
-    "value": "$15.5bn",
-    "period": "Nov 27"
+    "value": "$15.2bn",
+    "period": "Dec 4"
    },
    "metrics": [
     {
@@ -532,11 +531,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "29.4%"
+     "value": "29.8%"
     },
     {
      "label": "EV / EBIT",
-     "value": "6.3x"
+     "value": "6.2x"
     },
     {
      "label": "Piotroski F-score",
@@ -557,7 +556,7 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 93
+     "score": 87
     },
     {
      "key": "quality",
@@ -582,7 +581,7 @@
    "score": 80,
    "why": "Attractively priced cash flows and a solid balance sheet.",
    "risks": [
-    "After a 188% rise in 12 months, the share price could swing sharply.",
+    "After a 211% rise in 12 months, the share price could swing sharply.",
     "Demand for chips and technology can swing sharply, and expectations are high."
    ],
    "employees": 48000,
@@ -591,6 +590,7 @@
    "ceo": {
     "name": "Sanjay Mehrotra",
     "title": "Chief Executive Officer",
+    "since": "2017",
     "bio": "Indian American business executive and CEO of Micron.",
     "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Sanjay_Mehrotra.png/250px-Sanjay_Mehrotra.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "photoCredit": "SanDisk Corporation, Attribution, via Wikimedia Commons"
@@ -598,8 +598,8 @@
    "sector": "Technology",
    "headline": {
     "label": "Market value",
-    "value": "$732bn",
-    "period": "Nov 27"
+    "value": "$823bn",
+    "period": "Dec 4"
    },
    "metrics": [
     {
@@ -637,11 +637,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "8.1%"
+     "value": "7.2%"
     },
     {
      "label": "EV / EBIT",
-     "value": "7.0x"
+     "value": "7.9x"
     },
     {
      "label": "Piotroski F-score",
@@ -662,7 +662,7 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 74
+     "score": 77
     },
     {
      "key": "quality",
@@ -674,7 +674,7 @@
      "key": "health",
      "label": "Health",
      "weight": 20,
-     "score": 79
+     "score": 80
     }
    ]
   },
@@ -695,14 +695,14 @@
    "sector": "Energy",
    "headline": {
     "label": "Market value",
-    "value": "$94.0bn",
-    "period": "Nov 27"
+    "value": "$95.9bn",
+    "period": "Dec 4"
    },
    "metrics": [
     {
      "label": "Revenue",
      "sub": "Latest fiscal year",
-     "value": "$27.1bn",
+     "value": "$27.3bn",
      "change": 8.7,
      "unit": "%"
     },
@@ -732,11 +732,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "11.3%"
+     "value": "11.1%"
     },
     {
      "label": "EV / EBIT",
-     "value": "10.5x"
+     "value": "10.7x"
     },
     {
      "label": "Piotroski F-score",
@@ -745,19 +745,19 @@
     }
    ],
    "rank": 3,
-   "prevRank": 4,
+   "prevRank": 3,
    "pillars": [
     {
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 67
+     "score": 69
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 74
+     "score": 73
     },
     {
      "key": "quality",
@@ -774,116 +774,12 @@
    ]
   },
   {
-   "name": "Novartis",
-   "ticker": "NVS",
-   "exchange": "NYSE",
-   "country": "CH",
-   "city": "Basel",
-   "score": 72,
-   "why": "Attractively priced cash flows and high returns on capital.",
-   "risks": [
-    "Patent expiries and drug-pricing rules can cut future revenue."
-   ],
-   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Novartis-Logo-2023.svg/250px-Novartis-Logo-2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "website": "http://www.novartis.com/",
-   "ceo": {
-    "name": "Vasant Narasimhan",
-    "title": "Chief Executive Officer",
-    "since": "2017",
-    "bio": "Indian American doctor and CEO.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Global_Investment_Game_Changers_Summit_I_2018_%2844788377434%29.jpg/250px-Global_Investment_Game_Changers_Summit_I_2018_%2844788377434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photoCredit": "UNCTAD, CC BY-SA 2.0, via Wikimedia Commons"
-   },
-   "sector": "Health care",
-   "headline": {
-    "label": "Market value",
-    "value": "$291bn",
-    "period": "Nov 27"
-   },
-   "metrics": [
-    {
-     "label": "Revenue",
-     "sub": "Latest fiscal year",
-     "value": "$54.5bn",
-     "change": 8.4,
-     "unit": "%"
-    },
-    {
-     "label": "Operating profit",
-     "sub": "Core business",
-     "value": "$17.6bn",
-     "change": 21.3,
-     "unit": "%"
-    },
-    {
-     "label": "Free cash flow",
-     "sub": "Cash after investment",
-     "value": "$17.6bn",
-     "change": 8.3,
-     "unit": "%"
-    },
-    {
-     "label": "Net debt / EBITDA",
-     "sub": "Debt burden",
-     "value": "-0.6x",
-     "change": 0.1,
-     "unit": "pt",
-     "good": "down"
-    },
-    {
-     "label": "ROIC",
-     "value": "39.4%"
-    },
-    {
-     "label": "FCF yield",
-     "value": "6.0%"
-    },
-    {
-     "label": "EV / EBIT",
-     "value": "15.9x"
-    },
-    {
-     "label": "Piotroski F-score",
-     "value": "8 / 9",
-     "note": "Nine yes/no tests of profit, cash and balance-sheet improvement. 7 or more is strong."
-    }
-   ],
-   "rank": 4,
-   "prevRank": null,
-   "pillars": [
-    {
-     "key": "valuation",
-     "label": "Valuation",
-     "weight": 30,
-     "score": 85
-    },
-    {
-     "key": "momentum",
-     "label": "Momentum",
-     "weight": 30,
-     "score": 56
-    },
-    {
-     "key": "quality",
-     "label": "Quality",
-     "weight": 20,
-     "score": 83
-    },
-    {
-     "key": "health",
-     "label": "Health",
-     "weight": 20,
-     "score": 67
-    }
-   ]
-  },
-  {
    "name": "Anheuser-Busch InBev",
    "ticker": "BUD",
    "exchange": "NYSE",
    "country": "BE",
    "city": "Leuven",
-   "score": 72,
+   "score": 74,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
     "Revenue fell 1% last year.",
@@ -902,7 +798,7 @@
    "headline": {
     "label": "Market value",
     "value": "$154bn",
-    "period": "Nov 27"
+    "period": "Dec 4"
    },
    "metrics": [
     {
@@ -944,7 +840,7 @@
     },
     {
      "label": "EV / EBIT",
-     "value": "9.3x"
+     "value": "9.2x"
     },
     {
      "label": "Piotroski F-score",
@@ -952,20 +848,20 @@
      "note": "Nine yes/no tests of profit, cash and balance-sheet improvement. 7 or more is strong."
     }
    ],
-   "rank": 5,
+   "rank": 4,
    "prevRank": 5,
    "pillars": [
     {
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 82
+     "score": 85
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 62
+     "score": 66
     },
     {
      "key": "quality",
@@ -978,6 +874,110 @@
      "label": "Health",
      "weight": 20,
      "score": 67
+    }
+   ]
+  },
+  {
+   "name": "Novartis",
+   "ticker": "NVS",
+   "exchange": "NYSE",
+   "country": "CH",
+   "city": "Basel",
+   "score": 73,
+   "why": "Attractively priced cash flows and high returns on capital.",
+   "risks": [
+    "Patent expiries and drug-pricing rules can cut future revenue."
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Novartis-Logo-2023.svg/250px-Novartis-Logo-2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "website": "http://www.novartis.com/",
+   "ceo": {
+    "name": "Vasant Narasimhan",
+    "title": "Chief Executive Officer",
+    "since": "2017",
+    "bio": "Indian American doctor and CEO.",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Global_Investment_Game_Changers_Summit_I_2018_%2844788377434%29.jpg/250px-Global_Investment_Game_Changers_Summit_I_2018_%2844788377434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photoCredit": "UNCTAD, CC BY-SA 2.0, via Wikimedia Commons"
+   },
+   "sector": "Health care",
+   "headline": {
+    "label": "Market value",
+    "value": "$295bn",
+    "period": "Dec 4"
+   },
+   "metrics": [
+    {
+     "label": "Revenue",
+     "sub": "Latest fiscal year",
+     "value": "$54.5bn",
+     "change": 8.4,
+     "unit": "%"
+    },
+    {
+     "label": "Operating profit",
+     "sub": "Core business",
+     "value": "$17.6bn",
+     "change": 21.3,
+     "unit": "%"
+    },
+    {
+     "label": "Free cash flow",
+     "sub": "Cash after investment",
+     "value": "$17.6bn",
+     "change": 8.3,
+     "unit": "%"
+    },
+    {
+     "label": "Net debt / EBITDA",
+     "sub": "Debt burden",
+     "value": "-0.6x",
+     "change": 0.1,
+     "unit": "pt",
+     "good": "down"
+    },
+    {
+     "label": "ROIC",
+     "value": "39.4%"
+    },
+    {
+     "label": "FCF yield",
+     "value": "6.0%"
+    },
+    {
+     "label": "EV / EBIT",
+     "value": "16.1x"
+    },
+    {
+     "label": "Piotroski F-score",
+     "value": "8 / 9",
+     "note": "Nine yes/no tests of profit, cash and balance-sheet improvement. 7 or more is strong."
+    }
+   ],
+   "rank": 5,
+   "prevRank": 4,
+   "pillars": [
+    {
+     "key": "valuation",
+     "label": "Valuation",
+     "weight": 30,
+     "score": 85
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum",
+     "weight": 30,
+     "score": 59
+    },
+    {
+     "key": "quality",
+     "label": "Quality",
+     "weight": 20,
+     "score": 83
+    },
+    {
+     "key": "health",
+     "label": "Health",
+     "weight": 20,
+     "score": 66
     }
    ]
   }
