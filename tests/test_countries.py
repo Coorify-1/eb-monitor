@@ -111,3 +111,23 @@ def test_comprehensive_beats_targeted():
     st_n = M.sanctions_status({"US": {}}, {}, "DK")
     pc, pt, pn = (M.sanctions_pillar(s, True) for s in (st_c, st_t, st_n))
     assert pn == 0 < pt < pc <= 100
+
+
+def test_world_bank_row_identity():
+    # the 2025 WGI had 'Taiwan, China' with countryiso3code SYR: the two-letter id must win
+    syria = {"country": {"id": "SY", "value": "Syrian Arab Republic"}, "countryiso3code": "SYR"}
+    taiwan = {"country": {"id": "", "value": "Taiwan, China"}, "countryiso3code": "SYR"}
+    region = {"country": {"id": "1A", "value": "Arab World"}, "countryiso3code": "ARB"}
+    assert S.wb_iso2(syria) == ("SY", True)
+    assert S.wb_iso2(taiwan) == ("TW", False)
+    assert S.wb_iso2(region)[0] == ""
+
+
+def test_uk_regime_names():
+    assert S.uk_regime_country("The Russia (Sanctions) (EU Exit) Regulations 2019") == "RU"
+    assert S.uk_regime_country("Iran (Nuclear)") == "IR"
+    assert S.uk_regime_country("Democratic People's Republic of Korea") == "KP"
+    assert S.uk_regime_country("Counter-Terrorism (International)") == ""
+    assert S.uk_regime_country("Global Human Rights") == ""
+    assert S.uk_regime_country("Republic of Guinea") == "GN"
+    assert S.uk_regime_country("Guinea-Bissau") == "GW"
