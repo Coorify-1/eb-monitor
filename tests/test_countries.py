@@ -181,3 +181,14 @@ def test_eu_and_uk_records():
     u = S.uk_records(uk)
     assert u["RU"][0]["name"] == "Ivan Petrov" and u["RU"][0]["date"] == "2022-03-15"
     assert u["RU"][0]["type"] == "person" and u["IR"][0]["type"] == "entity"
+
+
+def test_labels_and_reasons():
+    assert S.uk_regime_label("The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019") == "Iran (Nuclear)"
+    assert S.uk_regime_label("The Russia (Sanctions) (EU Exit) Regulations 2019") == "Russia"
+    assert S.eu_regime_label("UKR") == "Ukraine territorial integrity"
+    assert S.eu_regime_label("MLI") == "Mali"
+    assert S._reason("Gender: Male. As one of the main commanders") == "As one of the main commanders"
+    assert S._reason("(Date of UN designation: 2026-10-12)\n(Nikolai was a candidate)") == "Nikolai was a candidate"
+    assert S._reason("The Secretary of State considers that there are reasonable grounds to suspect that X is involved") == "X is involved"
+    assert S._text("MAÏGA".encode("utf-8")) == "MAÏGA"
