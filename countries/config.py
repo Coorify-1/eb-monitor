@@ -47,6 +47,9 @@ WDI = {
 # values older than this many years are not used (battle deaths older than this count as none)
 MAX_AGE_YEARS = 6
 BATTLE_MAX_AGE = 3
+# conflicts that UCDP records under another country: the battle deaths of that country are used too
+# (the Gaza war is coded under Israel, so the Palestinian territories show none of their own)
+CONFLICT_ALSO = {"PS": "IL"}
 
 # ------------------------------------------------------------------ IMF World Economic Outlook (no key)
 IMF_API = "https://www.imf.org/external/datamapper/api/v1/{code}"

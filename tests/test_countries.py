@@ -131,3 +131,8 @@ def test_uk_regime_names():
     assert S.uk_regime_country("Global Human Rights") == ""
     assert S.uk_regime_country("Republic of Guinea") == "GN"
     assert S.uk_regime_country("Guinea-Bissau") == "GW"
+
+
+def test_conflict_recorded_elsewhere():
+    d = {"battle": {"IL": [20000.0, 2024]}, "pop": {"PS": [5.4e6, 2025], "IL": [1.0e7, 2025]}}
+    assert M.security(d, "PS", 2026) == 100

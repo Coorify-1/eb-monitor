@@ -45,7 +45,10 @@ def security(d, iso, year):
     conflict = None
     pop = val(d, "pop", iso, year)
     if d.get("battle") and pop:
-        deaths = val(d, "battle", iso, year, C.BATTLE_MAX_AGE) or 0.0  # no recent record = no battle deaths
+        deaths = val(d, "battle", iso, year, C.BATTLE_MAX_AGE)
+        if deaths is None and iso in C.CONFLICT_ALSO:
+            deaths = val(d, "battle", C.CONFLICT_ALSO[iso], year, C.BATTLE_MAX_AGE)
+        deaths = deaths or 0.0  # no recent record = no battle deaths
         conflict = scale(math.log10(1 + deaths / pop * 1e6), "battle_log")
     return mean([conflict, hom_r, pv], [0.5, 0.3, 0.2])
 
