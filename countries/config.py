@@ -120,6 +120,17 @@ UK_REGIME_FIX = {
     "republic of guinea": "GN", "guinea": "GN", "guinea-bissau": "GW", "bosnia and herzegovina": "BA",
 }
 
+# detail published per country (docs/countries/sanctions/XX.json): most recent designations kept per authority
+SANC_DETAIL_KEEP = 50
+SANC_DETAIL_DIR = "docs/countries/sanctions"
+# official place to see every name and measure
+SANC_LINKS = {
+    "US": "https://sanctionssearch.ofac.treas.gov/",
+    "EU": "https://www.sanctionsmap.eu/",
+    "UN": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list",
+    "UK": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+}
+
 # status -> points of the sanctions pillar, before the listings bonus
 STATUS_POINTS = {"none": 0, "targeted": 35, "sectoral": 70, "comprehensive": 92}
 STATUS_ORDER = ["none", "targeted", "sectoral", "comprehensive"]

@@ -55,7 +55,7 @@ jobs:
       - name: Publish
         if: always()
         run: |
-          for p in docs/eb-countries.json countries/data; do if [ -e "$p" ]; then git add "$p"; fi; done
+          for p in docs/eb-countries.json docs/countries countries/data; do if [ -e "$p" ]; then git add "$p"; fi; done
           if git diff --cached --quiet; then echo "Nothing new to publish."; exit 0; fi
           git config user.name "eb-countries-bot"
           git config user.email "eb-countries-bot@users.noreply.github.com"

@@ -62,11 +62,17 @@ def refresh(cache: dict, today: dt.date) -> dict:
     for k, code in C.IMF.items():
         take(k, lambda code=code: S.imf(code, today))
     sanc = cache.setdefault("sanctions", {})
+    detail = cache.setdefault("sanctions_detail", {})
     for a in ("US", "EU", "UN", "UK"):
         try:
-            sanc[a] = S.sanctions(a)
+            recs = S.sanctions(a)
+            sanc[a] = {k: len(v) for k, v in recs.items()}
+            detail[a] = {k: S.digest(v, C.SANC_DETAIL_KEEP) for k, v in recs.items()}
             read["sanc_" + a] = today.isoformat()
             report["sanc_" + a] = f"ok, {len(sanc[a])} countries, {sum(sanc[a].values())} listings"
+            # one example, to check the reading in the log
+            ex = next((d["recent"][0] for d in detail[a].values() if d["recent"]), None)
+            log(f"  sanc {a:5s} example: {json.dumps(ex, ensure_ascii=False)[:300]}")
         except Exception as e:  # noqa: BLE001
             report["sanc_" + a] = f"FAILED ({str(e)[:140]}), using copy of {read.get('sanc_' + a, 'never')}"
         log(f"  sanc {a:5s} {report['sanc_' + a]}")
@@ -120,6 +126,28 @@ def build(cache: dict, regimes_file: dict, today: dt.date, prev_scores: dict, sa
     return countries
 
 
+def write_details(cache: dict, countries: dict, today: dt.date) -> None:
+    """docs/countries/sanctions/XX.json: what each authority has listed for the country."""
+    folder = pathlib.Path(C.SANC_DETAIL_DIR)
+    folder.mkdir(parents=True, exist_ok=True)
+    detail = cache.get("sanctions_detail", {})
+    read = cache.get("read", {})
+    for iso, rec in countries.items():
+        auths = {}
+        for a, r in rec["sanctions"]["regimes"].items():
+            d = (detail.get(a) or {}).get(iso)
+            auths[a] = {
+                "status": r["s"],
+                "url": C.SANC_LINKS[a],
+                "read": read.get("sanc_" + a),
+                **(d or {"n": 0}),
+            }
+        _save(folder / f"{iso}.json", {"country": iso, "checked": today.isoformat(), "authorities": auths})
+    for f in folder.glob("*.json"):  # countries no longer scored
+        if f.stem not in countries:
+            f.unlink()
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="docs/eb-countries.json")
@@ -171,6 +199,7 @@ def main(argv=None):
         "countries": countries,
     }
     _save(out, doc)
+    write_details(cache, countries, today)
     log(f"Published {len(countries)} countries to {out} ({doc['edition']}).")
     log("Report: " + json.dumps(report, indent=1))
     return 0
