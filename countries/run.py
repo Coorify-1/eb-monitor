@@ -56,9 +56,9 @@ def refresh(cache: dict, today: dt.date) -> dict:
         log(f"  {key:10s} {report[key]}")
 
     for k, codes in C.WGI.items():
-        take(k, lambda codes=codes: S.world_bank_any(codes, C.WGI_SOURCE))
+        take(k, lambda codes=codes: S.world_bank_any(codes, C.WGI_SOURCE, today))
     for k, code in C.WDI.items():
-        take(k, lambda code=code: S.world_bank(code))
+        take(k, lambda code=code: S.world_bank(code, None, today))
     for k, code in C.IMF.items():
         take(k, lambda code=code: S.imf(code, today))
     sanc = cache.setdefault("sanctions", {})

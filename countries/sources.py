@@ -73,12 +73,35 @@ def _get(url: str, **kw) -> requests.Response:
 
 
 # ------------------------------------------------------------------ World Bank
-def world_bank(code: str, source: int | None = None) -> dict[str, list]:
-    """{iso2: [value, year]}, most recent non-empty value of each country."""
-    out: dict[str, list] = {}
+ISO2_ALL = {c.alpha_2 for c in pycountry.countries} | {"XK"}
+WB_NAMES = {"taiwan, china": "TW", "kosovo": "XK", "west bank and gaza": "PS"}
+
+
+def wb_iso2(row: dict) -> tuple[str, bool]:
+    """(iso2, sure). The two-letter id is trusted first: the API has rows whose
+    countryiso3code is wrong (e.g. 'Taiwan, China' carried SYR in the 2025 WGI)."""
+    c = row.get("country") or {}
+    cid = str(c.get("id") or "").upper()
+    if cid in ISO2_ALL:
+        return cid, True
+    if cid:  # an aggregate (region, income group...)
+        return "", False
+    name = str(c.get("value") or "").strip().lower()
+    if name in WB_NAMES:
+        return WB_NAMES[name], False
+    by_name = iso2_of_name(name)
+    if by_name:
+        return by_name, False
+    return iso2_of_iso3(row.get("countryiso3code") or ""), False
+
+
+def world_bank(code: str, source: int | None = None, today: dt.date | None = None) -> dict[str, list]:
+    """{iso2: [value, year]}, most recent non-empty value of each country over the last 15 years."""
+    y = (today or dt.date.today()).year
+    best: dict[str, tuple] = {}  # iso2 -> (sure, year, value)
     page, pages = 1, 1
     while page <= pages:
-        params = {"format": "json", "mrnev": 1, "per_page": 1000, "page": page}
+        params = {"format": "json", "date": f"{y - 15}:{y}", "per_page": 20000, "page": page}
         if source:
             params["source"] = source
         j = _get(C.WB_API.format(code=code), params=params).json()
@@ -88,23 +111,31 @@ def world_bank(code: str, source: int | None = None) -> dict[str, list]:
         pages = int(j[0].get("pages") or 1)
         for row in j[1]:
             v = row.get("value")
-            iso2 = iso2_of_iso3(row.get("countryiso3code") or "")
-            if iso2 and v is not None:
-                try:
-                    out[iso2] = [float(v), int(str(row.get("date"))[:4])]
-                except (TypeError, ValueError):
-                    pass
+            if v is None:
+                continue
+            iso2, sure = wb_iso2(row)
+            if not iso2:
+                continue
+            try:
+                rec = (sure, int(str(row.get("date"))[:4]), float(v))
+            except (TypeError, ValueError):
+                continue
+            old = best.get(iso2)
+            # a row identified by its own id always beats one guessed from name or ISO3; then the newest year
+            if old is None or (rec[0], rec[1]) > (old[0], old[1]):
+                best[iso2] = rec
         page += 1
+    out = {k: [v[2], v[1]] for k, v in best.items()}
     if len(out) < 30:
         raise RuntimeError(f"World Bank {code}: only {len(out)} countries")
     return out
 
 
-def world_bank_any(codes: list[str], source: int | None) -> dict[str, list]:
+def world_bank_any(codes: list[str], source: int | None, today: dt.date | None = None) -> dict[str, list]:
     err = None
     for code in codes:
         try:
-            return world_bank(code, source)
+            return world_bank(code, source, today)
         except Exception as e:  # noqa: BLE001
             err = e
     raise RuntimeError(str(err))
@@ -200,14 +231,46 @@ def uk_counts(text: str) -> dict[str, int]:
     if not k_reg:
         raise RuntimeError("UK list: regime column not found " + str((rd.fieldnames or [])[:10]))
     seen: dict[str, set] = {}
+    regs: dict[str, int] = {}
     for i, row in enumerate(rd):
         reg = (row.get(k_reg) or "").strip()
-        low = reg.lower()
-        low = re.sub(r"\s*sanctions?\s*$", "", low).strip()
-        iso = C.UK_REGIME_FIX[low] if low in C.UK_REGIME_FIX else iso2_of_name(low)
+        regs[reg] = regs.get(reg, 0) + 1
+        iso = uk_regime_country(reg)
         if iso:
             seen.setdefault(iso, set()).add(row.get(k_id) if k_id else i)
+    if len(seen) < 3:
+        top = sorted(regs, key=lambda r: -regs[r])[:12]
+        raise RuntimeError(f"UK list: regimes not recognised, columns={list(keys)[:12]}, regimes={top}")
     return {k: len(v) for k, v in seen.items()}
+
+
+_NAMES: list[tuple[str, str]] = []
+
+
+def _country_names() -> list[tuple[str, str]]:
+    if not _NAMES:
+        for c in pycountry.countries:
+            for n in {c.name, getattr(c, "common_name", None), getattr(c, "official_name", None)} - {None}:
+                _NAMES.append((n.lower(), c.alpha_2))
+        _NAMES.extend(NAME_EXTRA.items())
+        _NAMES.sort(key=lambda t: -len(t[0]))
+    return _NAMES
+
+
+def uk_regime_country(reg: str) -> str:
+    """'Russia', 'The Russia (Sanctions) (EU Exit) Regulations 2019', 'Iran (Nuclear)'... -> ISO2."""
+    low = re.sub(r"\s+", " ", (reg or "").lower()).strip()
+    if not low:
+        return ""
+    for key, iso in C.UK_REGIME_FIX.items():
+        if low == key or low.startswith(key + " "):
+            return iso
+    if re.search(r"terror|isil|al-qaida|cyber|chemical|human rights|anti-corruption|irregular migration", low):
+        return ""
+    for name, iso in _country_names():
+        if len(name) > 3 and re.search(r"(?<![a-z])" + re.escape(name) + r"(?![a-z])", low):
+            return iso
+    return ""
 
 
 def sanctions(authority: str) -> dict[str, int]:
