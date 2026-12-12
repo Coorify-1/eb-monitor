@@ -1,0 +1,17 @@
+{
+  "_help": "Level of each sanctions regime when it is broader than listings of persons. Only 'sectoral' and 'comprehensive' are written here; 'targeted' and 'none' come from the official lists automatically (a country-named regime with listings = targeted). Edit this file when a regime changes, then set 'checked'. Keys: ISO 3166-1 alpha-2.",
+  "checked": "2026-12-12",
+  "regimes": {
+    "CU": { "US": "comprehensive" },
+    "IR": { "US": "comprehensive", "EU": "sectoral", "UK": "sectoral", "UN": "sectoral" },
+    "KP": { "US": "comprehensive", "EU": "sectoral", "UK": "sectoral", "UN": "sectoral" },
+    "RU": { "US": "sectoral", "EU": "sectoral", "UK": "sectoral" },
+    "BY": { "US": "sectoral", "EU": "sectoral", "UK": "sectoral" },
+    "VE": { "US": "sectoral" }
+  },
+  "notes": {
+    "SY": "US comprehensive program ended 1 July 2025, Caesar Act repealed 18 Dec 2025; EU and UK lifted economic sanctions in 2025. Remaining measures are targeted.",
+    "VE": "US: blocking of the Government of Venezuela and PdVSA still in force, oil sector eased by general licences since Jan 2026.",
+    "IR": "UN measures re-imposed (snapback) in Sept 2025."
+  }
+}
