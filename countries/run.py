@@ -106,8 +106,15 @@ def build(cache: dict, regimes_file: dict, today: dt.date, prev_scores: dict, sa
         status, summ = M.summary(st)
         sig = ",".join(f"{a}:{r['s']}" for a, r in st.items())
         old = sanc_state.get(iso)
-        if not old or old.get("sig") != sig:
-            sanc_state[iso] = {"sig": sig, "since": today.isoformat() if old else None}
+        if old and "date" not in old:  # first editions (12 Dec 2026, several runs that day): no change recorded
+            old = sanc_state[iso] = {"sig": old.get("sig"), "since": None, "date": today.isoformat()}
+        if not old:
+            sanc_state[iso] = {"sig": sig, "since": None, "date": today.isoformat()}
+        elif old.get("sig") != sig:
+            # a change counts only against an earlier edition (re-runs of the same day do not)
+            changed = old.get("date") != today.isoformat()
+            sanc_state[iso] = {"sig": sig, "since": today.isoformat() if changed else old.get("since"),
+                               "date": today.isoformat()}
         since = sanc_state[iso].get("since")
         rec = {
             "score": int(round(sc)),

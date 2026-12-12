@@ -99,6 +99,10 @@ def test_sanctions_change_is_dated():
     state = {}
     R.build(_cache(), regimes, TODAY, {}, state)
     assert state["YE"]["since"] is None  # first sight: no change recorded
+    cache0 = _cache()
+    cache0["sanctions"]["UK"]["YE"] = 3
+    R.build(cache0, regimes, TODAY, {}, state)  # same-day re-run: not a change
+    assert state["YE"]["since"] is None
     cache = _cache()
     cache["sanctions"]["EU"]["YE"] = 5
     c = R.build(cache, regimes, TODAY + dt.timedelta(days=7), {}, state)
@@ -190,5 +194,6 @@ def test_labels_and_reasons():
     assert S.eu_regime_label("MLI") == "Mali"
     assert S._reason("Gender: Male. As one of the main commanders") == "As one of the main commanders"
     assert S._reason("(Date of UN designation: 2026-10-12)\n(Nikolai was a candidate)") == "Nikolai was a candidate"
+    assert S._reason("(Date of UN designation: 2026-10-12)\\n(Nikolai was a candidate)") == "Nikolai was a candidate"
     assert S._reason("The Secretary of State considers that there are reasonable grounds to suspect that X is involved") == "X is involved"
     assert S._text("MAÏGA".encode("utf-8")) == "MAÏGA"
