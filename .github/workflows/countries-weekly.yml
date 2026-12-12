@@ -1,0 +1,64 @@
+name: EB Country Risk weekly
+
+on:
+  schedule:
+    # Monday morning (Paris), with a back-up run in case GitHub skips or delays the first one;
+    # the engine does nothing when today's edition is already out.
+    - cron: "35 7 * * 1"
+    - cron: "35 13 * * 1"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish a new edition now (even if today's is already out)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["countries/regimes.json", "countries/config.py", "countries/measure.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eb-countries
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Start from the latest published files
+        run: git pull -q --ff-only origin main || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install requests pycountry pytest
+
+      - name: Test the method on simulated data
+        run: python -m pytest -q tests/test_countries.py
+
+      - name: Weekly edition
+        env:
+          # a change to the method or to regimes.json republishes at once
+          FORCE: ${{ inputs.force || github.event_name == 'push' }}
+        run: |
+          if [ "$FORCE" = "true" ]; then python -m countries.run --out docs/eb-countries.json --force
+          else python -m countries.run --out docs/eb-countries.json; fi
+
+      - name: Publish
+        if: always()
+        run: |
+          for p in docs/eb-countries.json countries/data; do if [ -e "$p" ]; then git add "$p"; fi; done
+          if git diff --cached --quiet; then echo "Nothing new to publish."; exit 0; fi
+          git config user.name "eb-countries-bot"
+          git config user.email "eb-countries-bot@users.noreply.github.com"
+          git commit -q -m "EB Country Risk: edition $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1
