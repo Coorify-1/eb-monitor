@@ -179,7 +179,8 @@ BOILERPLATE = [
 
 
 def _reason(s, n=240) -> str:
-    t = re.sub(r"\s+", " ", str(s or "")).strip()
+    t = str(s or "").replace("\\n", " ").replace("\\r", " ")  # the EU list has literal \\n in remarks
+    t = re.sub(r"\s+", " ", t).strip()
     for _ in range(3):
         for b in BOILERPLATE:
             t = re.sub(b, "", t, flags=re.I).strip()
