@@ -136,3 +136,48 @@ def test_uk_regime_names():
 def test_conflict_recorded_elsewhere():
     d = {"battle": {"IL": [20000.0, 2024]}, "pop": {"PS": [5.4e6, 2025], "IL": [1.0e7, 2025]}}
     assert M.security(d, "PS", 2026) == 100
+
+
+def test_records_and_digest():
+    ofac = (
+        '100,"OLD CO","-0- ","IRAN","-0- "\n'
+        '900,"NEW SHIP","vessel","IRAN] [SDGT","-0- "\n'
+        '500,"DOE, John","individual","IRAN","-0- "\n'
+    )
+    r = S.ofac_records(ofac)["IR"]
+    d = S.digest(r, 2)
+    assert d["n"] == 3 and d["types"] == {"entity": 1, "vessel": 1, "person": 1}
+    assert [x["name"] for x in d["recent"]] == ["NEW SHIP", "DOE, John"]  # newest ent_num first
+    assert d["dated"] is False
+
+    un = (
+        "<INDIVIDUAL><DATAID>1</DATAID><FIRST_NAME>KIM</FIRST_NAME><SECOND_NAME>A</SECOND_NAME>"
+        "<UN_LIST_TYPE>DPRK</UN_LIST_TYPE><REFERENCE_NUMBER>KPi.001</REFERENCE_NUMBER>"
+        "<LISTED_ON>2016-11-30</LISTED_ON><COMMENTS1>Reason one</COMMENTS1></INDIVIDUAL>"
+        "<ENTITY><DATAID>2</DATAID><FIRST_NAME>BANK X</FIRST_NAME><UN_LIST_TYPE>DPRK</UN_LIST_TYPE>"
+        "<REFERENCE_NUMBER>KPe.002</REFERENCE_NUMBER><LISTED_ON>2017-08-05</LISTED_ON></ENTITY>"
+    )
+    d = S.digest(S.un_records(un)["KP"], 10)
+    assert d["recent"][0] == {"name": "BANK X", "type": "entity", "date": "2017-08-05", "regime": "DPRK"}
+    assert d["recent"][1]["reason"] == "Reason one" and d["recent"][1]["type"] == "person"
+
+
+def test_eu_and_uk_records():
+    eu = (
+        "Entity_LogicalId;Entity_DesignationDate;Entity_SubjectType;Entity_Regulation_Programme;NameAlias_WholeName\n"
+        "7;2022-02-25;person;RUS;Ivan Petrov\n7;2022-02-25;person;RUS;Ivan P.\n8;;enterprise;RUS;Some Bank\n"
+    )
+    r = {x["id"]: x for x in S.eu_records(eu)["RU"]}
+    assert r["7"]["name"] == "Ivan Petrov" and r["7"]["type"] == "person" and r["7"]["date"] == "2022-02-25"
+    assert r["8"]["type"] == "entity"
+    uk = (
+        "Report Date: 12-Dec-2026\n"
+        "Unique ID,Name type,Name 1,Name 6,Regime Name,Designation Type,Date Designated,UK Statement of Reasons\n"
+        "RUS1,Alias,,Petrov I,Russia,Individual,15/03/2022,Involved\n"
+        "RUS1,Primary name,Ivan,Petrov,Russia,Individual,15/03/2022,Involved\n"
+        "IRN1,Primary name,,Bank Y,Iran,Entity,01/02/2020,\n"
+        "MLI1,Primary name,,Z,Mali,Entity,01/02/2021,\n"
+    )
+    u = S.uk_records(uk)
+    assert u["RU"][0]["name"] == "Ivan Petrov" and u["RU"][0]["date"] == "2022-03-15"
+    assert u["RU"][0]["type"] == "person" and u["IR"][0]["type"] == "entity"

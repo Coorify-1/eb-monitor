@@ -164,84 +164,227 @@ def imf(code: str, today: dt.date) -> dict[str, list]:
 def _program_country(prog: str) -> str:
     p = prog.strip().upper()
     best = ""
-    for key, iso in C.OFAC_PROGRAMS.items():
+    for key in C.OFAC_PROGRAMS:
         if p.startswith(key) and len(key) > len(best):
             best = key
     return C.OFAC_PROGRAMS.get(best, "") if best else ""
 
 
-def ofac_counts(text: str) -> dict[str, int]:
-    """SDN.CSV (no header): ent_num, name, type, programs, ..."""
-    out: dict[str, int] = {}
+def _clip(s, n=240) -> str:
+    s = re.sub(r"\s+", " ", str(s or "")).strip()
+    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
+
+
+def _date(s) -> str:
+    """Any common date spelling -> YYYY-MM-DD, or ''."""
+    s = str(s or "").strip()
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
+    if m:
+        return m.group(0)
+    m = re.search(r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})", s)  # dd/mm/yyyy (UK, EU)
+    if m:
+        d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if 1 <= mo <= 12 and 1 <= d <= 31:
+            return f"{y:04d}-{mo:02d}-{d:02d}"
+    return ""
+
+
+def _type(s) -> str:
+    t = str(s or "").strip().lower()
+    if t.startswith(("ind", "person")) or t == "p":
+        return "person"
+    if t.startswith(("vessel", "ship")):
+        return "vessel"
+    if t.startswith("air"):
+        return "aircraft"
+    return "entity"
+
+
+# Each reader returns {iso2: [record, ...]}; record = {id, name, type, date, regime, reason, order}
+def ofac_records(text: str) -> dict[str, list]:
+    """SDN.CSV (no header): ent_num, name, type, programs, ... The SDN file has no dates:
+    ent_num grows with each new entry, so it gives the order of designation."""
+    out: dict[str, list] = {}
     for row in csv.reader(io.StringIO(text)):
         if len(row) < 4 or not row[0].strip().isdigit():
             continue
-        progs = [p for p in re.split(r"\]\s*\[|[\[\]]", row[3]) if p.strip() and p.strip() != "-0-"]
-        for iso in {_program_country(p) for p in progs} - {""}:
-            out[iso] = out.get(iso, 0) + 1
+        progs = [p.strip() for p in re.split(r"\]\s*\[|[\[\]]", row[3]) if p.strip() and p.strip() != "-0-"]
+        isos = {_program_country(p) for p in progs} - {""}
+        if not isos:
+            continue
+        t = row[2].strip()
+        rec = {
+            "id": row[0].strip(),
+            "name": _clip(row[1], 120),
+            "type": "entity" if t in ("-0-", "") else _type(t),
+            "date": "",
+            "regime": ", ".join(progs),
+            "reason": "",
+            "order": int(row[0]),
+        }
+        for iso in isos:
+            out.setdefault(iso, []).append(rec)
     return out
 
 
-def eu_counts(text: str) -> dict[str, int]:
-    """EU consolidated list CSV (';'): one row per name/address, Entity_LogicalId + Entity_Regulation_Programme."""
+def eu_records(text: str) -> dict[str, list]:
+    """EU consolidated list CSV (';'), one row per name/address/... of each entity."""
     rd = csv.DictReader(io.StringIO(text.lstrip("﻿")), delimiter=";")
     keys = {k.lower(): k for k in (rd.fieldnames or [])}
-    k_id = next((keys[k] for k in keys if k.endswith("entity_logicalid")), None)
-    k_pr = next((keys[k] for k in keys if "regulation_programme" in k), None)
+
+    def col(*parts, avoid=()):
+        for k in keys:
+            if all(p in k for p in parts) and not any(a in k for a in avoid):
+                return keys[k]
+        return None
+
+    k_id = col("entity_logicalid")
+    k_pr = col("regulation_programme")
     if not k_id or not k_pr:
         raise RuntimeError("EU list: columns not found " + str((rd.fieldnames or [])[:8]))
-    seen: dict[str, set] = {}
+    k_name = col("namealias_wholename")
+    k_type = col("subjecttype", avoid=("classification",)) or col("subjecttype")
+    k_ddate = col("entity_designationdate")
+    k_pdate = col("regulation_publicationdate")
+    k_rem = col("entity_remark")
+    k_title = col("regulation_numbertitle")
+    recs: dict[str, dict] = {}
     for row in rd:
         code = (row.get(k_pr) or "").strip().upper()
         iso = C.EU_PROGRAMME_FIX.get(code) or (iso2_of_iso3(code) if len(code) == 3 else "")
-        if iso:
-            seen.setdefault(iso, set()).add(row.get(k_id))
-    return {k: len(v) for k, v in seen.items()}
+        if not iso:
+            continue
+        lid = row.get(k_id)
+        r = recs.get(lid)
+        if r is None:
+            r = recs[lid] = {"iso": iso, "id": lid, "name": "", "type": "entity", "date": "",
+                             "regime": code, "reason": "", "order": 0}
+        if not r["name"] and k_name and row.get(k_name):
+            r["name"] = _clip(row[k_name], 120)
+        if k_type and row.get(k_type):
+            r["type"] = _type(row[k_type])
+        d = _date(row.get(k_ddate)) or _date(row.get(k_pdate))
+        if d and (not r["date"] or d < r["date"]):
+            r["date"] = d  # first designation
+        if not r["reason"] and k_rem and row.get(k_rem):
+            r["reason"] = _clip(row[k_rem])
+        if k_title and row.get(k_title) and r["regime"] == code:
+            r["regime"] = f"{code} · {_clip(row[k_title], 80)}"
+    out: dict[str, list] = {}
+    for r in recs.values():
+        out.setdefault(r.pop("iso"), []).append(r)
+    return out
 
 
 UN_REF = {"KP": "KP", "IR": "IR", "LY": "LY", "SO": "SO", "CD": "CD", "CF": "CF", "SD": "SD",
           "SS": "SS", "YE": "YE", "IQ": "IQ", "HT": "HT", "GB": "GW", "ML": "ML", "TA": "AF"}
 
 
-def un_counts(text: str) -> dict[str, int]:
-    out: dict[str, int] = {}
-    for block in re.findall(r"<(?:INDIVIDUAL|ENTITY)>([\s\S]*?)</(?:INDIVIDUAL|ENTITY)>", text):
-        lt = re.search(r"<UN_LIST_TYPE>\s*([^<]+?)\s*</UN_LIST_TYPE>", block)
-        iso = C.UN_LISTS.get(lt.group(1).upper(), "") if lt else ""
+def _x(block: str, tag: str) -> str:
+    m = re.search(rf"<{tag}>\s*([\s\S]*?)\s*</{tag}>", block)
+    return m.group(1).strip() if m else ""
+
+
+def un_records(text: str) -> dict[str, list]:
+    out: dict[str, list] = {}
+    for kind, block in re.findall(r"<(INDIVIDUAL|ENTITY)>([\s\S]*?)</\1>", text):
+        lt = _x(block, "UN_LIST_TYPE")
+        iso = C.UN_LISTS.get(lt.upper(), "")
+        ref = _x(block, "REFERENCE_NUMBER")
         if not iso:
-            ref = re.search(r"<REFERENCE_NUMBER>\s*([A-Z]{2})[ie]\.", block)
-            iso = UN_REF.get(ref.group(1), "") if ref else ""
-        if iso:
-            out[iso] = out.get(iso, 0) + 1
+            m = re.match(r"([A-Z]{2})[ie]\.", ref)
+            iso = UN_REF.get(m.group(1), "") if m else ""
+        if not iso:
+            continue
+        name = " ".join(x for x in (_x(block, t) for t in ("FIRST_NAME", "SECOND_NAME", "THIRD_NAME", "FOURTH_NAME")) if x)
+        out.setdefault(iso, []).append({
+            "id": ref or _x(block, "DATAID"),
+            "name": _clip(name, 120),
+            "type": "person" if kind == "INDIVIDUAL" else "entity",
+            "date": _date(_x(block, "LISTED_ON")),
+            "regime": lt,
+            "reason": _clip(_x(block, "COMMENTS1")),
+            "order": 0,
+        })
     return out
 
 
-def uk_counts(text: str) -> dict[str, int]:
-    """UK Sanctions List CSV: a title line or two, then a header with a regime column and a unique id."""
+def uk_records(text: str) -> dict[str, list]:
+    """UK Sanctions List CSV: a title line or two, then a header; one row per name of each designation."""
     lines = text.lstrip("﻿").splitlines()
     start = next((i for i, l in enumerate(lines[:20]) if "regime" in l.lower() and "," in l), None)
     if start is None:
         raise RuntimeError("UK list: header not found")
     rd = csv.DictReader(io.StringIO("\n".join(lines[start:])))
     keys = {k.lower().strip(): k for k in (rd.fieldnames or []) if k}
-    k_reg = next((keys[k] for k in keys if k in ("regime name", "regime")), None) or next(
-        (keys[k] for k in keys if "regime" in k), None)
-    k_id = next((keys[k] for k in keys if k in ("unique id", "uniqueid")), None) or next(
-        (keys[k] for k in keys if "unique" in k or k.endswith(" id")), None)
+
+    def col(*names, contains=None):
+        for n in names:
+            if n in keys:
+                return keys[n]
+        if contains:
+            return next((keys[k] for k in keys if contains in k), None)
+        return None
+
+    k_reg = col("regime name", "regime", contains="regime")
+    k_id = col("unique id", "uniqueid")
+    k_type = col("designation type", "entity type", "group type", "type", contains="type")
+    k_date = col("date designated", contains="designated")
+    k_why = col("uk statement of reasons", "statement of reasons", contains="reason")
+    k_ntype = col("name type", "alias type")
+    names = [keys[k] for k in (f"name {i}" for i in (1, 2, 3, 4, 5, 6)) if k in keys]
+    k_full = col("name", "full name", "primary name")
     if not k_reg:
         raise RuntimeError("UK list: regime column not found " + str((rd.fieldnames or [])[:10]))
-    seen: dict[str, set] = {}
+    recs: dict[str, dict] = {}
     regs: dict[str, int] = {}
     for i, row in enumerate(rd):
         reg = (row.get(k_reg) or "").strip()
         regs[reg] = regs.get(reg, 0) + 1
         iso = uk_regime_country(reg)
-        if iso:
-            seen.setdefault(iso, set()).add(row.get(k_id) if k_id else i)
-    if len(seen) < 3:
+        if not iso:
+            continue
+        uid = (row.get(k_id) if k_id else None) or f"row{i}"
+        if names:
+            nm = " ".join((row.get(c) or "").strip() for c in names if (row.get(c) or "").strip())
+        else:
+            nm = (row.get(k_full) or "").strip() if k_full else ""
+        primary = not k_ntype or "primary" in (row.get(k_ntype) or "").lower()
+        r = recs.get(uid)
+        if r is None:
+            r = recs[uid] = {"iso": iso, "id": uid, "name": "", "type": _type(row.get(k_type)) if k_type else "entity",
+                             "date": _date(row.get(k_date)) if k_date else "", "regime": reg,
+                             "reason": _clip(row.get(k_why)) if k_why else "", "order": 0, "_p": False}
+        if nm and (not r["name"] or (primary and not r["_p"])):
+            r["name"], r["_p"] = _clip(nm, 120), primary
+    if len({r["iso"] for r in recs.values()}) < 3:
         top = sorted(regs, key=lambda r: -regs[r])[:12]
         raise RuntimeError(f"UK list: regimes not recognised, columns={list(keys)[:12]}, regimes={top}")
-    return {k: len(v) for k, v in seen.items()}
+    out: dict[str, list] = {}
+    for r in recs.values():
+        r.pop("_p", None)
+        out.setdefault(r.pop("iso"), []).append(r)
+    return out
+
+
+def _counts(recs: dict[str, list]) -> dict[str, int]:
+    return {k: len(v) for k, v in recs.items()}
+
+
+def ofac_counts(text: str) -> dict[str, int]:
+    return _counts(ofac_records(text))
+
+
+def eu_counts(text: str) -> dict[str, int]:
+    return _counts(eu_records(text))
+
+
+def un_counts(text: str) -> dict[str, int]:
+    return _counts(un_records(text))
+
+
+def uk_counts(text: str) -> dict[str, int]:
+    return _counts(uk_records(text))
 
 
 _NAMES: list[tuple[str, str]] = []
@@ -273,12 +416,31 @@ def uk_regime_country(reg: str) -> str:
     return ""
 
 
-def sanctions(authority: str) -> dict[str, int]:
+def digest(recs: list, keep: int) -> dict:
+    """Per country and authority: count, count by type, regimes, and the most recent records."""
+    types: dict[str, int] = {}
+    regimes: dict[str, int] = {}
+    for r in recs:
+        types[r["type"]] = types.get(r["type"], 0) + 1
+        for g in [x.strip() for x in str(r["regime"]).split(",") if x.strip()][:3]:
+            regimes[g] = regimes.get(g, 0) + 1
+    recent = sorted(recs, key=lambda r: (r["date"] or "", r["order"], str(r["id"])), reverse=True)[:keep]
+    return {
+        "n": len(recs),
+        "types": dict(sorted(types.items(), key=lambda kv: -kv[1])),
+        "regimes": [k for k, _ in sorted(regimes.items(), key=lambda kv: -kv[1])][:4],
+        "dated": any(r["date"] for r in recs),
+        "recent": [{k: r[k] for k in ("name", "type", "date", "regime", "reason") if r.get(k)} for r in recent],
+    }
+
+
+def sanctions(authority: str) -> dict[str, list]:
+    """{iso2: [records]} of one authority's official list."""
     urls, parse = {
-        "US": (C.OFAC_SDN, ofac_counts),
-        "EU": (C.EU_LIST, eu_counts),
-        "UN": (C.UN_LIST, un_counts),
-        "UK": (C.UK_LIST, uk_counts),
+        "US": (C.OFAC_SDN, ofac_records),
+        "EU": (C.EU_LIST, eu_records),
+        "UN": (C.UN_LIST, un_records),
+        "UK": (C.UK_LIST, uk_records),
     }[authority]
     err = None
     for u in urls:
