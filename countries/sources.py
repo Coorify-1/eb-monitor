@@ -170,6 +170,31 @@ def _program_country(prog: str) -> str:
     return C.OFAC_PROGRAMS.get(best, "") if best else ""
 
 
+BOILERPLATE = [
+    r"^\(?date of un designation:?\s*[\d-]+\)?\s*",
+    r"^gender:\s*\w+\.?\s*",
+    r"^the secretary of state considers that there are reasonable grounds to suspect that\s*",
+    r"^\(?date of listing:?\s*[\d/.-]+\)?\s*",
+]
+
+
+def _reason(s, n=240) -> str:
+    t = re.sub(r"\s+", " ", str(s or "")).strip()
+    for _ in range(3):
+        for b in BOILERPLATE:
+            t = re.sub(b, "", t, flags=re.I).strip()
+    t = t.strip("() ")
+    return _clip(t[:1].upper() + t[1:], n) if t else ""
+
+
+def uk_regime_label(reg: str) -> str:
+    """'The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019' -> 'Iran (Nuclear)'."""
+    t = re.sub(r"^the\s+", "", str(reg or "").strip(), flags=re.I)
+    t = re.sub(r"\((sanctions|eu exit)\)", "", t, flags=re.I)
+    t = re.sub(r"\bregulations\s+\d{4}\b", "", t, flags=re.I)
+    return re.sub(r"\s+", " ", t).strip(" ,")
+
+
 def _clip(s, n=240) -> str:
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
@@ -245,9 +270,7 @@ def eu_records(text: str) -> dict[str, list]:
     k_name = col("namealias_wholename")
     k_type = col("subjecttype", avoid=("classification",)) or col("subjecttype")
     k_ddate = col("entity_designationdate")
-    k_pdate = col("regulation_publicationdate")
     k_rem = col("entity_remark")
-    k_title = col("regulation_numbertitle")
     recs: dict[str, dict] = {}
     for row in rd:
         code = (row.get(k_pr) or "").strip().upper()
@@ -258,22 +281,31 @@ def eu_records(text: str) -> dict[str, list]:
         r = recs.get(lid)
         if r is None:
             r = recs[lid] = {"iso": iso, "id": lid, "name": "", "type": "entity", "date": "",
-                             "regime": code, "reason": "", "order": 0}
+                             "regime": eu_regime_label(code), "reason": "", "order": 0}
         if not r["name"] and k_name and row.get(k_name):
             r["name"] = _clip(row[k_name], 120)
         if k_type and row.get(k_type):
             r["type"] = _type(row[k_type])
-        d = _date(row.get(k_ddate)) or _date(row.get(k_pdate))
+        d = _date(row.get(k_ddate))
         if d and (not r["date"] or d < r["date"]):
             r["date"] = d  # first designation
         if not r["reason"] and k_rem and row.get(k_rem):
-            r["reason"] = _clip(row[k_rem])
-        if k_title and row.get(k_title) and r["regime"] == code:
-            r["regime"] = f"{code} · {_clip(row[k_title], 80)}"
+            r["reason"] = _reason(row[k_rem])
     out: dict[str, list] = {}
     for r in recs.values():
         out.setdefault(r.pop("iso"), []).append(r)
     return out
+
+
+EU_PROGRAMMES = {"UKR": "Ukraine territorial integrity", "RUS": "Russia (economic)", "BLR": "Belarus",
+                 "IRN": "Iran", "PRK": "North Korea", "SYR": "Syria", "VEN": "Venezuela", "MMR": "Myanmar"}
+
+
+def eu_regime_label(code: str) -> str:
+    if code in EU_PROGRAMMES:
+        return EU_PROGRAMMES[code]
+    c = pycountry.countries.get(alpha_3=code)
+    return getattr(c, "common_name", None) or (c.name if c else code)
 
 
 UN_REF = {"KP": "KP", "IR": "IR", "LY": "LY", "SO": "SO", "CD": "CD", "CF": "CF", "SD": "SD",
@@ -303,7 +335,7 @@ def un_records(text: str) -> dict[str, list]:
             "type": "person" if kind == "INDIVIDUAL" else "entity",
             "date": _date(_x(block, "LISTED_ON")),
             "regime": lt,
-            "reason": _clip(_x(block, "COMMENTS1")),
+            "reason": _reason(_x(block, "COMMENTS1")),
             "order": 0,
         })
     return out
@@ -353,8 +385,8 @@ def uk_records(text: str) -> dict[str, list]:
         r = recs.get(uid)
         if r is None:
             r = recs[uid] = {"iso": iso, "id": uid, "name": "", "type": _type(row.get(k_type)) if k_type else "entity",
-                             "date": _date(row.get(k_date)) if k_date else "", "regime": reg,
-                             "reason": _clip(row.get(k_why)) if k_why else "", "order": 0, "_p": False}
+                             "date": _date(row.get(k_date)) if k_date else "", "regime": uk_regime_label(reg),
+                             "reason": _reason(row.get(k_why)) if k_why else "", "order": 0, "_p": False}
         if nm and (not r["name"] or (primary and not r["_p"])):
             r["name"], r["_p"] = _clip(nm, 120), primary
     if len({r["iso"] for r in recs.values()}) < 3:
@@ -434,6 +466,14 @@ def digest(recs: list, keep: int) -> dict:
     }
 
 
+def _text(raw: bytes) -> str:
+    """The lists are UTF-8 (the EU one is served without a charset, which made requests read it as Latin-1)."""
+    try:
+        return raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return raw.decode("cp1252", errors="replace")
+
+
 def sanctions(authority: str) -> dict[str, list]:
     """{iso2: [records]} of one authority's official list."""
     urls, parse = {
@@ -446,8 +486,7 @@ def sanctions(authority: str) -> dict[str, list]:
     for u in urls:
         try:
             r = _get(u, timeout=180)
-            r.encoding = r.encoding or "utf-8"
-            out = parse(r.text)
+            out = parse(_text(r.content))
             if len(out) < 3:
                 raise RuntimeError(f"{authority}: only {len(out)} countries found")
             return out
