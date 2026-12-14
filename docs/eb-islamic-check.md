@@ -1,19 +1,19 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-13T05:32:10+00:00 (market close 2026-12-11), 64 s
+Run 2026-12-14T05:35:46+00:00 (market close 2026-12-11), 277 s
 
-Screen: 828 companies, {'Halal': 432, 'Watch': 53, 'Not halal': 179, 'Excluded': 150, 'No data': 14}, halal share 59.6%
+Screen: 831 companies, {'Halal': 434, 'Watch': 53, 'Not halal': 179, 'Excluded': 151, 'No data': 14}, halal share 59.6%
 
 | Ticker | Name | Sector | $bn | Debt % | Cash % | Income % | Status | Why |
 |---|---|---|---|---|---|---|---|---|
 | AAPL | Apple Inc. | Technology | 4921.3 | 1.84 | 3.14 | None | Halal | All ratios within limits |
 | GOOGL | Alphabet Inc. | Technology | 3305.2 | 3.09 | 6.5 | 1.08 | Halal | All ratios within limits |
 | MSFT | Microsoft Corp | Technology | 3266.9 | 1.07 | 1.94 | None | Halal | All ratios within limits |
-| NVDA | Nvidia Corp | Technology | 3073.5 | 0.7 | 0.47 | 1.07 | Halal | All ratios within limits |
+| NVDA | Nvidia Corp | Technology | 3073.5 | 0.68 | 0.61 | 1.07 | Halal | All ratios within limits |
 | AMZN | Amazon Com Inc | Consumer discretionary | 2729.1 | 6.83 | 4.33 | 0.61 | Halal | All ratios within limits |
 | SPCX | Space Exploration Technologi | Technology | 1966.0 | 1.99 | 4.61 | None | Halal | All ratios within limits |
 | META | Meta Platforms, Inc. | Technology | 1757.0 | 5.17 | 5.09 | 1.06 | Halal | All ratios within limits |
-| TSM | Taiwan Semiconductor Manufac | Technology | 1716.6 | 1.44 | 3.29 | 3.01 | Halal | All ratios within limits |
+| TSM | Taiwan Semiconductor Manufac | Technology | 1716.6 | 1.44 | 3.3 | 3.01 | Halal | All ratios within limits |
 | AVGO | Broadcom Inc. | Technology | 1674.6 | 3.45 | 1.39 | 0.54 | Halal | All ratios within limits |
 | TSLA | Tesla, Inc. | Consumer discretionary | 1380.2 | 0.6 | 2.93 | 1.77 | Halal | All ratios within limits |
 | LLY | Eli Lilly & Co | Health care | 1293.4 | 4.68 | 0.46 | 0.27 | Halal | All ratios within limits |
@@ -29,7 +29,7 @@ Screen: 828 companies, {'Halal': 432, 'Watch': 53, 'Not halal': 179, 'Excluded':
 | JNJ | Johnson & Johnson | Health care | 622.2 | 7.47 | 2.9 | 1.12 | Halal | All ratios within limits |
 | MA | Mastercard Inc | Financials | 576.1 | 4.97 | 2.11 | None | Halal | All ratios within limits |
 | ABBV | AbbVie Inc. | Health care | 514.0 | 18.89 | 2.52 | 0.43 | Halal | All ratios within limits |
-| ASML | ASML Holding NV | Technology | 506.1 | 0.8 | 2.44 | 0.68 | Halal | All ratios within limits |
+| ASML | ASML Holding NV | Technology | 506.1 | 0.81 | 2.44 | 0.68 | Halal | All ratios within limits |
 | COST | Costco Wholesale Corp | Consumer staples | 464.8 | 1.43 | 4.93 | 0.21 | Halal | All ratios within limits |
 | CSCO | Cisco Systems, Inc. | Technology | 462.7 | 7.65 | 4.07 | 1.77 | Halal | All ratios within limits |
 | PLTR | Palantir Technologies Inc. | Technology | 433.2 | 0.0 | 2.77 | 5.12 | Not halal | Interest income 5.1% (limit 5%) |
@@ -67,15 +67,13 @@ Top weights: AAPL 8.0%, GOOGL 6.85%, MSFT 6.77%, NVDA 6.37%, AMZN 5.66%, SPCX 4.
 - List ID: 622 as of 2026-05-21, sectors [['Consumer discretionary', 110], ['Consumer staples', 91], ['Basic materials', 81], ['Energy', 63]], banks 6
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 497 days, latest {'date': '2026-12-11', 'overnight': 2.76, '1_week': 2.84, '1_month': 2.97, '3_month': 3.9}, OPR 2.75
-- News: 8 (fresh: False)
+- News: 6 (fresh: False)
   - [Rules] Cardoso Takes Over As Islamic Finance Standards Body Council Chairman In January (leadership.ng)
   - [Markets] South Africa niche Islamic finance market is regionally significant (tradearabia.com)
   - [Markets] Kuwait Finance House Wind-Down Expected Completion By 2H2027 (businesstoday.com.my)
   - [Banking] Egypt Islamic banking market grows 28 . 4 % in September 2026 – IslamicFinance . de (islamicfinance.de)
   - [Banking] Indonesia expects up to five new Islamic banks in 2027 – IslamicFinance . de (islamicfinance.de)
   - [Sukuk] Rethinking private - sector finance : sukuk are not only for governments – IslamicFinance . de (islamicfinance.de)
-  - [Banking] Dubai Islamic Bank to acquire Emirates Islamic in all - share deal (financeasia.com)
-  - [Banking] Islamic finance in WAEMU : 1 . 7 % of bank assets , potential yet to be scaled up – IslamicFinance . de (islamicfinance.de)
 
 ## Debug AE_sample
 ```
