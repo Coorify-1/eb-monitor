@@ -298,3 +298,8 @@ def test_press_page_finds_newsroom(monkeypatch):
     # no link on the home page: try the usual addresses
     monkeypatch.setattr(SRC._s, "get", lambda url, **k: Resp(url, "<html>ok</html>") if url.endswith("/media") or url.rstrip("/").endswith("acme.com") else Resp(url, "", 404))
     assert SRC.press_page("https://acme.com") == "https://acme.com/media"
+
+
+def test_week_close_is_the_friday_of_the_data_week():
+    assert R.week_close(dt.date(2026, 12, 14)) == dt.date(2026, 12, 11)  # Monday (run delayed to Tuesday)
+    assert R.week_close(dt.date(2026, 12, 11)) == dt.date(2026, 12, 11)  # Friday (normal Monday run)

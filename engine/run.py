@@ -41,6 +41,13 @@ def last_finished_day(now_ny: dt.datetime) -> dt.date:
     return d
 
 
+def week_close(d: dt.date) -> dt.date:
+    """Last Friday on or before d: the data date of a weekly edition."""
+    while d.weekday() != 4:
+        d -= dt.timedelta(days=1)
+    return d
+
+
 def next_update(as_of: dt.date, now_ny: dt.datetime) -> dt.datetime:
     """First Monday 7:00 am New York that will publish NEW data: the same rule
     the scheduled run uses to skip ("already published"). A ranking published by
@@ -500,9 +507,16 @@ def main():
     t0 = time.time()
     now = dt.datetime.now(NY)
     day = last_finished_day(now)
+    scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    if scheduled:
+        # a Monday run uses Friday's data; a run that GitHub delays to Tuesday must publish the same edition
+        day = week_close(day)
+    if os.environ.get("AS_OF"):
+        # manual run for a given data date (e.g. a missed week): YYYY-MM-DD
+        day = min(day, dt.date.fromisoformat(os.environ["AS_OF"]))
     _, published = load_prev(a.out)
     force = a.force or os.environ.get("FORCE") == "true"
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not force:
+    if scheduled and not force:
         # only Monday before 7:00 is too early; a run that GitHub delays to Tuesday must still publish
         if now.weekday() == 0 and now.hour < 7:
             log("Before 7:00 am New York: waiting for the next scheduled run.")

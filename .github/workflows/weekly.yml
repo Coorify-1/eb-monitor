@@ -13,6 +13,10 @@ on:
         description: "Recalculate even if this week is already published"
         type: boolean
         default: false
+      as_of:
+        description: "Data date YYYY-MM-DD (empty = latest finished day). Use a Friday to publish a missed week."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -49,6 +53,7 @@ jobs:
           MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
           FORCE: ${{ inputs.force }}
+          AS_OF: ${{ inputs.as_of }}
         run: python -m engine.run --out docs/eb-monitor.json --cache cache
 
       - name: Save data cache
