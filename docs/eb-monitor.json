@@ -1,13 +1,13 @@
 {
- "week": "49",
- "asOf": "2026-12-04",
- "generated": "2026-12-08T00:52:33+00:00",
- "nextUpdate": "2026-12-14T12:00:00+00:00",
+ "week": "50",
+ "asOf": "2026-12-11",
+ "generated": "2026-12-15T09:10:55+00:00",
+ "nextUpdate": "2026-12-21T12:00:00+00:00",
  "sources": "SEC EDGAR, Massive, Wikidata, FRED, ECB",
  "regime": {
   "label": "Neutral",
-  "score": 53,
-  "note": "Credit spreads calm, volatility low"
+  "score": 47,
+  "note": "Dollar strengthening, trend down"
  },
  "banking": [
   {
@@ -74,7 +74,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.93"
+     "value": "1.81"
     }
    ],
    "rank": 1,
@@ -84,13 +84,13 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 42
+     "score": 46
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 68
+     "score": 62
     },
     {
      "key": "capital",
@@ -118,8 +118,8 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Raleigh",
-   "score": 67,
-   "why": "Priced below peer banks and a strong share-price trend (shares +8% in 12 months).",
+   "score": 64,
+   "why": "Priced below peer banks and a strong capital buffer.",
    "risks": [
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
    ],
@@ -175,7 +175,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.06"
+     "value": "0.99"
     }
    ],
    "rank": 2,
@@ -185,25 +185,25 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 85
+     "score": 86
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 74
+     "score": 64
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 69
+     "score": 68
     },
     {
      "key": "quality",
      "label": "Asset quality",
      "weight": 15,
-     "score": 45
+     "score": 42
     },
     {
      "key": "profit",
@@ -219,8 +219,8 @@
    "exchange": "NYSE",
    "country": "NL",
    "city": "Amsterdam",
-   "score": 59,
-   "why": "Priced below peer banks and a strong share-price trend (shares +13% in 12 months).",
+   "score": 61,
+   "why": "A strong share-price trend and priced below peer banks (shares +6% in 12 months).",
    "risks": [
     "Capital buffer is thinner than at most peer banks.",
     "Results are reported in EUR: exchange-rate moves change returns in US dollars.",
@@ -244,14 +244,14 @@
    "sector": "Banking",
    "headline": {
     "label": "Total assets",
-    "value": "$1.2tn",
+    "value": "$1.1tn",
     "period": "FY 2025"
    },
    "metrics": [
     {
      "label": "Pre-tax profit",
      "sub": "Latest fiscal year",
-     "value": "$12.8bn",
+     "value": "$12.7bn",
      "change": 51.7,
      "unit": "%"
     },
@@ -274,7 +274,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.44"
+     "value": "1.40"
     }
    ],
    "rank": 3,
@@ -284,25 +284,25 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 74
+     "score": 72
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 69
+     "score": 75
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 22
+     "score": 24
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 66
+     "score": 67
     }
    ]
   },
@@ -313,7 +313,7 @@
    "country": "CA",
    "city": "Toronto, Ontario",
    "score": 56,
-   "why": "A strong share-price trend and high returns on equity (shares +33% in 12 months).",
+   "why": "A strong share-price trend and high returns on equity (shares +19% in 12 months).",
    "risks": [
     "Priced above most peers, which leaves less room for disappointment.",
     "Capital buffer is thinner than at most peer banks.",
@@ -331,7 +331,7 @@
     {
      "label": "Net profit",
      "sub": "Latest fiscal year",
-     "value": "$14.4bn",
+     "value": "$14.2bn",
      "change": 132.3,
      "unit": "%"
     },
@@ -350,7 +350,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "2.46"
+     "value": "2.41"
     }
    ],
    "rank": 4,
@@ -360,7 +360,7 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 35
+     "score": 33
     },
     {
      "key": "momentum",
@@ -372,13 +372,13 @@
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 17
+     "score": 19
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 80
+     "score": 81
     }
    ]
   },
@@ -389,17 +389,18 @@
    "country": "GB",
    "city": "London",
    "score": 53,
-   "why": "Priced below peer banks and a strong share-price trend (shares +15% in 12 months).",
+   "why": "Priced below peer banks and a strong share-price trend (shares +6% in 12 months).",
    "risks": [
     "Costs are high: 76 cents per dollar of income.",
-    "Capital buffer is thinner than at most peer banks.",
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/HSBC_logo_%282018%29.svg/250px-HSBC_logo_%282018%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "website": "https://hsbc.com/",
    "ceo": {
     "name": "Georges Elhedery",
-    "title": "Chief Executive Officer"
+    "title": "Chief Executive Officer",
+    "since": "2024",
+    "bio": "HSBC Group CEO."
    },
    "team": [
     {
@@ -444,7 +445,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.43"
+     "value": "1.35"
     }
    ],
    "rank": 5,
@@ -454,25 +455,25 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 63
+     "score": 60
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 56
+     "score": 57
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 40
+     "score": 41
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 47
+     "score": 48
     }
    ]
   }
@@ -484,10 +485,10 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Houston",
-   "score": 87,
+   "score": 85,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
-    "After a 68% rise in 12 months, the share price could swing sharply.",
+    "After a 52% rise in 12 months, the share price could swing sharply.",
     "Profits move with oil and gas prices, which can fall quickly."
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Apache_Corporation_Logo.svg/250px-Apache_Corporation_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -499,8 +500,8 @@
    "sector": "Energy",
    "headline": {
     "label": "Market value",
-    "value": "$15.2bn",
-    "period": "Dec 4"
+    "value": "$13.4bn",
+    "period": "Dec 11"
    },
    "metrics": [
     {
@@ -531,11 +532,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "29.8%"
+     "value": "33.9%"
     },
     {
      "label": "EV / EBIT",
-     "value": "6.2x"
+     "value": "5.6x"
     },
     {
      "label": "Piotroski F-score",
@@ -556,7 +557,7 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 87
+     "score": 81
     },
     {
      "key": "quality",
@@ -578,10 +579,10 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Boise",
-   "score": 80,
-   "why": "Attractively priced cash flows and a solid balance sheet.",
+   "score": 81,
+   "why": "Attractively priced cash flows and a strong share-price trend (shares +187% in 12 months).",
    "risks": [
-    "After a 211% rise in 12 months, the share price could swing sharply.",
+    "After a 187% rise in 12 months, the share price could swing sharply.",
     "Demand for chips and technology can swing sharply, and expectations are high."
    ],
    "employees": 48000,
@@ -598,8 +599,8 @@
    "sector": "Technology",
    "headline": {
     "label": "Market value",
-    "value": "$823bn",
-    "period": "Dec 4"
+    "value": "$856bn",
+    "period": "Dec 11"
    },
    "metrics": [
     {
@@ -637,11 +638,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "7.2%"
+     "value": "6.9%"
     },
     {
      "label": "EV / EBIT",
-     "value": "7.9x"
+     "value": "8.3x"
     },
     {
      "label": "Piotroski F-score",
@@ -656,13 +657,13 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 94
+     "score": 92
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 77
+     "score": 81
     },
     {
      "key": "quality",
@@ -684,7 +685,7 @@
    "exchange": "NYSE",
    "country": "CA",
    "city": "Calgary",
-   "score": 76,
+   "score": 74,
    "why": "High returns on capital and a solid balance sheet.",
    "risks": [
     "Results are reported in CAD: exchange-rate moves change returns in US dollars.",
@@ -695,27 +696,27 @@
    "sector": "Energy",
    "headline": {
     "label": "Market value",
-    "value": "$95.9bn",
-    "period": "Dec 4"
+    "value": "$90.1bn",
+    "period": "Dec 11"
    },
    "metrics": [
     {
      "label": "Revenue",
      "sub": "Latest fiscal year",
-     "value": "$27.3bn",
+     "value": "$26.9bn",
      "change": 8.7,
      "unit": "%"
     },
     {
      "label": "Operating profit",
      "sub": "Core business",
-     "value": "$10.0bn",
+     "value": "$9.9bn",
      "unit": "%"
     },
     {
      "label": "Free cash flow",
      "sub": "Cash after investment",
-     "value": "$10.6bn",
+     "value": "$10.5bn",
      "change": 12.8,
      "unit": "%"
     },
@@ -732,11 +733,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "11.1%"
+     "value": "11.6%"
     },
     {
      "label": "EV / EBIT",
-     "value": "10.7x"
+     "value": "10.2x"
     },
     {
      "label": "Piotroski F-score",
@@ -751,13 +752,13 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 69
+     "score": 67
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 73
+     "score": 70
     },
     {
      "key": "quality",
@@ -779,7 +780,7 @@
    "exchange": "NYSE",
    "country": "BE",
    "city": "Leuven",
-   "score": 74,
+   "score": 73,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
     "Revenue fell 1% last year.",
@@ -797,8 +798,8 @@
    "sector": "Consumer staples",
    "headline": {
     "label": "Market value",
-    "value": "$154bn",
-    "period": "Dec 4"
+    "value": "$150bn",
+    "period": "Dec 11"
    },
    "metrics": [
     {
@@ -836,11 +837,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "7.3%"
+     "value": "7.5%"
     },
     {
      "label": "EV / EBIT",
-     "value": "9.2x"
+     "value": "9.0x"
     },
     {
      "label": "Piotroski F-score",
@@ -849,13 +850,13 @@
     }
    ],
    "rank": 4,
-   "prevRank": 5,
+   "prevRank": 4,
    "pillars": [
     {
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 85
+     "score": 82
     },
     {
      "key": "momentum",
@@ -883,7 +884,7 @@
    "exchange": "NYSE",
    "country": "CH",
    "city": "Basel",
-   "score": 73,
+   "score": 72,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
     "Patent expiries and drug-pricing rules can cut future revenue."
@@ -901,8 +902,8 @@
    "sector": "Health care",
    "headline": {
     "label": "Market value",
-    "value": "$295bn",
-    "period": "Dec 4"
+    "value": "$287bn",
+    "period": "Dec 11"
    },
    "metrics": [
     {
@@ -940,11 +941,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "6.0%"
+     "value": "6.1%"
     },
     {
      "label": "EV / EBIT",
-     "value": "16.1x"
+     "value": "15.6x"
     },
     {
      "label": "Piotroski F-score",
@@ -953,25 +954,25 @@
     }
    ],
    "rank": 5,
-   "prevRank": 4,
+   "prevRank": 5,
    "pillars": [
     {
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 85
+     "score": 84
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 59
+     "score": 58
     },
     {
      "key": "quality",
      "label": "Quality",
      "weight": 20,
-     "score": 83
+     "score": 82
     },
     {
      "key": "health",
