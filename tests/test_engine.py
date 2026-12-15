@@ -146,6 +146,8 @@ def fake(monkeypatch, tmp_path):
     monkeypatch.setattr(SRC, "fx_per_usd", lambda: {"USD": 1.0, "EUR": 0.9})
     monkeypatch.setattr(R.time, "sleep", lambda *_: None)
     monkeypatch.setattr(R.C, "MIN_MARKET_CAP_USD", 1e9)
+    # the tests must not depend on the clock: on GitHub, a scheduled run sets this variable
+    monkeypatch.delenv("GITHUB_EVENT_NAME", raising=False)
     return tmp_path
 
 

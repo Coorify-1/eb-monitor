@@ -503,7 +503,8 @@ def main():
     _, published = load_prev(a.out)
     force = a.force or os.environ.get("FORCE") == "true"
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not force:
-        if now.hour < 7:
+        # only Monday before 7:00 is too early; a run that GitHub delays to Tuesday must still publish
+        if now.weekday() == 0 and now.hour < 7:
             log("Before 7:00 am New York: waiting for the next scheduled run.")
             return
         if published and published >= day.isoformat():
