@@ -1,6 +1,6 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-19T05:34:05+00:00 (market close 2026-12-18), 175 s
+Run 2026-12-20T05:33:53+00:00 (market close 2026-12-18), 157 s
 
 Screen: 835 companies, {'Halal': 440, 'Watch': 50, 'Not halal': 180, 'Excluded': 151, 'No data': 14}, halal share 59.7%
 
@@ -67,7 +67,8 @@ Top weights: AAPL 8.0%, GOOGL 6.87%, NVDA 6.74%, MSFT 6.65%, AMZN 5.66%, SPCX 4.
 - List ID: 622 as of 2026-05-21, sectors [['Consumer discretionary', 110], ['Consumer staples', 91], ['Basic materials', 81], ['Energy', 63]], banks 6
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 502 days, latest {'date': '2026-12-18', 'overnight': 2.74, '1_week': None, '1_month': None, '3_month': None}, OPR 2.75
-- News: 6 (fresh: True)
+- News: 7 (fresh: True)
+  - [Banking] Islamic Development Bank approves $92.7m grid loan (dawn.com)
   - [Takaful] Takaful Malaysia appoints Azim Mithani as group CEO, Nor Azman to step down after five years (malaymail.com)
   - [Markets] Türkiye, IsDB sign MoU on green industrialization, expanding co-op (dailysabah.com)
   - [Banking] JS Bank gets approval to begin Islamic banking operations (dawn.com)
