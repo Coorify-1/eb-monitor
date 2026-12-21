@@ -1,8 +1,8 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-20T05:33:53+00:00 (market close 2026-12-18), 157 s
+Run 2026-12-21T05:37:17+00:00 (market close 2026-12-18), 359 s
 
-Screen: 835 companies, {'Halal': 440, 'Watch': 50, 'Not halal': 180, 'Excluded': 151, 'No data': 14}, halal share 59.7%
+Screen: 837 companies, {'Halal': 441, 'Watch': 50, 'Not halal': 180, 'Excluded': 151, 'No data': 15}, halal share 59.7%
 
 | Ticker | Name | Sector | $bn | Debt % | Cash % | Income % | Status | Why |
 |---|---|---|---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Screen: 835 companies, {'Halal': 440, 'Watch': 50, 'Not halal': 180, 'Excluded':
 | MSFT | Microsoft Corp | Technology | 3357.8 | 1.07 | 1.94 | None | Halal | All ratios within limits |
 | AMZN | Amazon Com Inc | Consumer discretionary | 2858.8 | 6.81 | 4.32 | 0.61 | Halal | All ratios within limits |
 | SPCX | Space Exploration Technologi | Technology | 2091.5 | 1.99 | 4.6 | None | Halal | All ratios within limits |
-| AVGO | Broadcom Inc. | Technology | 1866.7 | 3.45 | 1.39 | 0.54 | Halal | All ratios within limits |
-| TSM | Taiwan Semiconductor Manufac | Technology | 1841.5 | 1.44 | 3.29 | 3.01 | Halal | All ratios within limits |
+| AVGO | Broadcom Inc. | Technology | 1870.8 | 3.31 | 1.66 | 0.54 | Halal | All ratios within limits |
+| TSM | Taiwan Semiconductor Manufac | Technology | 1841.5 | 1.44 | 3.28 | 3.01 | Halal | All ratios within limits |
 | META | Meta Platforms, Inc. | Technology | 1821.2 | 5.16 | 5.09 | 1.06 | Halal | All ratios within limits |
 | TSLA | Tesla, Inc. | Consumer discretionary | 1554.7 | 0.6 | 2.95 | 1.77 | Halal | All ratios within limits |
 | LLY | Eli Lilly & Co | Health care | 1237.1 | 4.66 | 0.46 | 0.27 | Halal | All ratios within limits |
@@ -28,7 +28,7 @@ Screen: 835 companies, {'Halal': 440, 'Watch': 50, 'Not halal': 180, 'Excluded':
 | XOM | ExxonMobil Holdings Corp | Energy | 629.5 | 5.48 | 1.94 | None | Halal | All ratios within limits |
 | JNJ | Johnson & Johnson | Health care | 611.7 | 7.44 | 2.89 | 1.12 | Halal | All ratios within limits |
 | MA | Mastercard Inc | Financials | 570.4 | 4.96 | 2.1 | None | Halal | All ratios within limits |
-| ASML | ASML Holding NV | Technology | 552.9 | 0.8 | 2.43 | 0.68 | Halal | All ratios within limits |
+| ASML | ASML Holding NV | Technology | 552.9 | 0.79 | 2.41 | 0.68 | Halal | All ratios within limits |
 | CSCO | Cisco Systems, Inc. | Technology | 515.4 | 7.58 | 4.03 | 1.77 | Halal | All ratios within limits |
 | ABBV | AbbVie Inc. | Health care | 504.1 | 18.8 | 2.51 | 0.43 | Halal | All ratios within limits |
 | PLTR | Palantir Technologies Inc. | Technology | 492.1 | 0.0 | 2.77 | 5.12 | Not halal | Interest income 5.1% (limit 5%) |
@@ -49,7 +49,7 @@ Screen: 835 companies, {'Halal': 440, 'Watch': 50, 'Not halal': 180, 'Excluded':
 
 Index: 301 days, returns {'1D': [1.38, 1.35], '1W': [4.37, 4.04], '1M': [0.55, -0.05], '3M': [-5.6, -6.16], '6M': [-4.73, -4.22], '1Y': [12.65, 10.08], 'YTD': [11.03, 8.46]}
 
-Top weights: AAPL 8.0%, GOOGL 6.87%, NVDA 6.74%, MSFT 6.65%, AMZN 5.66%, SPCX 4.14%, AVGO 3.7%, TSM 3.65%, META 3.61%, TSLA 3.08%
+Top weights: AAPL 8.0%, GOOGL 6.87%, NVDA 6.74%, MSFT 6.65%, AMZN 5.66%, SPCX 4.14%, AVGO 3.7%, TSM 3.65%, META 3.6%, TSLA 3.08%
 
 - Fund SPUS: $3135.9m as of 2026-08-31, 48 months, 219 holdings
 - Fund HLAL: $944.5m as of 2026-08-31, 48 months, 211 holdings
