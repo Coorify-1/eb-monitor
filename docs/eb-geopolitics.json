@@ -1,17 +1,17 @@
 {
  "version": 1,
- "generated": "2026-12-14T19:54:45+00:00",
+ "generated": "2026-12-21T20:01:47+00:00",
  "week": {
   "year": 2026,
-  "number": 51
+  "number": 52
  },
- "updated": "2026-12-14T11:15:00+00:00",
- "edition": "2026-12-14",
- "basedOn": "2026-12-07",
- "nextUpdate": "2026-12-21T11:15:00+00:00",
+ "updated": "2026-12-21T11:15:00+00:00",
+ "edition": "2026-12-21",
+ "basedOn": "2026-12-14",
+ "nextUpdate": "2026-12-28T11:15:00+00:00",
  "global": {
-  "value": 0.367,
-  "change": -0.04,
+  "value": 0.377,
+  "change": 0.01,
   "series": [
    [
     "2017-07-03",
@@ -1960,6 +1960,10 @@
    [
     "2026-12-07",
     0.367
+   ],
+   [
+    "2026-12-14",
+    0.377
    ]
   ],
   "events": [
@@ -2001,12 +2005,11 @@
   {
    "id": "middle_east",
    "label": "Middle East conflict",
-   "attention": 0.43,
-   "attentionChange": 0.18,
-   "reaction": 0.66,
+   "attention": 0.25,
+   "attentionChange": -0.03,
+   "reaction": -0.24,
    "levelAuto": "high",
    "trend": [
-    0.81,
     0.99,
     1.09,
     1.03,
@@ -2017,67 +2020,67 @@
     0.72,
     0.36,
     0.26,
-    0.43
+    0.28,
+    0.25
    ],
    "assets": [
     {
      "name": "Brent crude",
      "dir": 1,
-     "move": 3.61,
-     "text": "+3.6%",
-     "z": 0.16,
+     "move": -12.44,
+     "text": "−12.4%",
+     "z": 0.54,
      "page": "energy",
-     "asOf": "2026-12-08"
+     "asOf": "2026-12-15"
     },
     {
      "name": "VIX volatility",
      "dir": 1,
-     "move": 32.93,
-     "text": "+32.9%",
-     "z": 1.8,
+     "move": -29.19,
+     "text": "−29.2%",
+     "z": 1.59,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     },
     {
      "name": "US high-yield spread",
      "dir": 1,
-     "move": 50.0,
-     "text": "+50 bp",
-     "z": 2.04,
+     "move": 18.0,
+     "text": "+18 bp",
+     "z": 0.71,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "Iran claims attack on Kuwait base used by US forces",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kQ014N2p6a0RYbm10VXV5ZE5pWE9nLWtqdW9ZSXJ3N3o5NnI4X29aYnI2OE51cXR5RWZPbjVIMXMzR0dndW1LSHJKcm85dGhVMzQ1dnBfbFBHUUlLUEVnWXlIcUNJdjFzV1kxb3JCSko4Wm1OZGtpQzFTalJpUQ?oc=5",
-     "source": "The Hill"
+     "title": "Hundreds Of Billions Later: The Costs And Goals Of The Iran War",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG80d2hfYnVwZi03bEhFMXJqSS1XSGF1T05OR19CWVk4SGlhRGoxOUxrSXlUTVZvQTMzT0ZFSlRDN1NMUmo4X3gwRnQ2VXdZcGwtTFdxN09WVFFTRDNWYmJXQWNrNXBvNzJPNmZCbE1zNzJkRFV0TVlUcXFrOXZlanBMaXpQSHhUUUdfUzRtZ1NOSVdZbHZPMDdDVzhmRUhSLUpGMVQzbWNCaEJpTnVQQWdzb0g?oc=5",
+     "source": "Forbes"
     },
     {
-     "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85WEF2TW4wcE5WWnZCQkg4WW04eGJNaWtkZzd5Y3k4emdhbUJqbE9UTXBaNjEwSDYtSjJWYzhFZDZMUEdESUpucldFMWFBMUhhS19VNDBHRHdiUTgzUVZPSEdOT3IzRFgzeTc0emU5eWwwc3lpZkxj?oc=5",
-     "source": "Just Security"
+     "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
+     "source": "Axios"
     },
     {
-     "title": "Opinion | Iraq Surge Has Lessons for Iran War",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VdzJZNGtPeUgyb3MteThBcUNrU1dWcF9MYXpQalNuSEd0Sm1Tc3h6RGhYYjlKZVpNRlp4SlFONGhBYnN3TC1zSkVUWWtaSUdTUWwxVE44Q0syWFlvMENnRG5DWWpvdzJUakFYOXlsMl9JQ1NlUS04YkVSelY?oc=5",
-     "source": "WSJ"
+     "title": "Iran war clashes leave fate of massive defense bill uncertain heading into 2027",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHkyUmEzUVBGMlVNak5DWlB3UmZCbmRuSF9pU1ZsTUVfRkMyRE5ZTmpWbXJvcW56VDZwQ05ZWV9sUHgzem91SGhwSHRLUTlqNldpYXd3NHEtU2h1R3FEMEoxQjNoY29DbU04a3A2Y3VNbG50NzBKS1hmVm1pNVdCMFRzTU5YSVlmLWlDRnI4X1QtRjVtRF9KOHFvMWd5VHdGMjE3UFNUaldVNTlwRTJDWWFJbUI3OHc?oc=5",
+     "source": "NBC News"
     }
    ],
-   "view": "Reports of an attack on a Kuwaiti base and discussions regarding legislative restraints on US-Iran tensions have emerged. Markets are reacting with heightened concern as crude prices and volatility measures rise in line with these risks.",
-   "viewBase": "Reports of an attack on a Kuwaiti base and discussions regarding legislative restraints on US-Iran tensions have emerged. Markets are reacting with heightened concern as crude prices and volatility measures rise in line with these risks.",
+   "view": "The conflict involving Iran continues with ongoing attacks in the Strait of Hormuz and rising military costs. Markets appear to discount these tensions as oil prices and volatility measures show significant recent declines.",
+   "viewBase": "The conflict involving Iran continues with ongoing attacks in the Strait of Hormuz and rising military costs. Markets appear to discount these tensions as oil prices and volatility measures show significant recent declines.",
    "levelBase": "high"
   },
   {
    "id": "energy",
    "label": "Energy security",
-   "attention": 0.63,
-   "attentionChange": 0.22,
-   "reaction": -0.25,
+   "attention": 0.22,
+   "attentionChange": -0.1,
+   "reaction": -0.28,
    "levelAuto": "high",
    "trend": [
-    1.24,
     1.62,
     1.44,
     0.97,
@@ -2088,67 +2091,67 @@
     0.81,
     0.64,
     0.41,
-    0.63
+    0.32,
+    0.22
    ],
    "assets": [
     {
      "name": "US natural gas",
      "dir": 1,
-     "move": 18.85,
-     "text": "+18.8%",
-     "z": 0.58,
+     "move": 0.92,
+     "text": "+0.9%",
+     "z": 0.03,
      "page": "energy",
-     "asOf": "2026-12-08"
+     "asOf": "2026-12-15"
     },
     {
      "name": "Heating oil",
      "dir": 1,
-     "move": -22.18,
-     "text": "−22.2%",
-     "z": 0.98,
+     "move": -27.58,
+     "text": "−27.6%",
+     "z": 1.2,
      "page": "energy",
-     "asOf": "2026-12-08"
+     "asOf": "2026-12-15"
     },
     {
      "name": "US 10-year inflation expectations",
      "dir": 1,
-     "move": -11.0,
-     "text": "−11 bp",
-     "z": 1.11,
+     "move": -5.0,
+     "text": "−5 bp",
+     "z": 0.5,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "Russia almost certainly launched cyber-attack on UK energy sector in June, says PM",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vYXlfV0k1c0RfeXgxbGtqQzNKcFFJUUVVQ182OEtndVkzTWEya2h3U3NiSWFqc0g0LVdRbjdrcjVZNDNBdnNPOFpwVWpBeHIyQ3Z5QldfU2Fybnc?oc=5",
-     "source": "BBC"
+     "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+     "source": "EnergyNow.com"
     },
     {
-     "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5",
-     "source": "PBS"
+     "title": "Thousands of customers without power on Monday morning",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT0NtcC10QjRxVzhmUkIxck1pNXRuZ2pQRHc2NkNfa1ctaVNqMkJVNGJjbXJPRnJLS0tYU1NDb1ktcmdUYlp0cExmZlI1TVQySWxWUU5LUkZOUHFlTTBDMi1hSE5hMUxtZHpielpmTnY2dGJ3OWZUeUxHSnk4SnFMVXdKVFpndzJFNmFSRGhiZzkxdw?oc=5",
+     "source": "NBC Montana"
     },
     {
-     "title": "UK sanctions Russian spies behind cyber-attack on Britain",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPazF2Wm1jVHpfbTdlTGtJeDRnOFVjSHo4WU8teXJiR3RTYVhQRU04MGEza3p5RTRNOXF4dHJKUzllTmt3NFRWOUt0cVhBR1BFSkNwc201Y3JYOTBVejBkMTN1bDFjNmw1b2dGSnQxZERqV18yMW11VVF2NkNrTVFJUXRBell1UmlSb25ocnFuMDBHczMydjhN?oc=5",
-     "source": "GOV.UK"
+     "title": "Clarksville Gas and Water Department reports McAdoo Creek Road Water Outage",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHM0SWVIbk1HdF80RnIxcTAwUVJObkVnLUtiSlpRU1c4Mk1sQUVCb0xiOVgzRzF1bUd0eXJsR2dCamJOYmRMQ2V6MnhnWTc1cFpRby10RXpXdUlkUDJXcXJRSjBuZzlZeW9ZWTRwcVRxNU5aUDltV2hNZjZQRXZoamtWRzBINmQ5Rjd5aC1UdkJSTU9FSXRQS0tZNVJ6cEVBajM5dnhOc3F0QzhwdjBFc0syc1RURXU3dXFDMGpR?oc=5",
+     "source": "Clarksville Online"
     }
    ],
-   "view": "The British government has accused Russia of conducting cyber operations against the United Kingdom energy sector. Despite these allegations, energy markets and inflation expectations show no sign of reacting to the potential for supply disruptions.",
-   "viewBase": "The British government has accused Russia of conducting cyber operations against the United Kingdom energy sector. Despite these allegations, energy markets and inflation expectations show no sign of reacting to the potential for supply disruptions.",
+   "view": "Concerns over fuel shortages and infrastructure outages persist alongside scrutiny of oil trade through the Strait of Hormuz. Investors show little concern for supply security as heating oil prices and inflation expectations move lower.",
+   "viewBase": "Concerns over fuel shortages and infrastructure outages persist alongside scrutiny of oil trade through the Strait of Hormuz. Investors show little concern for supply security as heating oil prices and inflation expectations move lower.",
    "levelBase": "high"
   },
   {
    "id": "russia_nato",
    "label": "Russia–NATO",
-   "attention": -0.29,
-   "attentionChange": 0.53,
-   "reaction": 0.2,
+   "attention": -0.32,
+   "attentionChange": 0.32,
+   "reaction": 0.18,
    "levelAuto": "medium",
    "trend": [
-    -0.21,
     -0.14,
     -0.21,
     -0.35,
@@ -2159,67 +2162,67 @@
     -0.14,
     -0.23,
     -0.82,
-    -0.29
+    -0.64,
+    -0.32
    ],
    "assets": [
     {
      "name": "Brent crude",
      "dir": 1,
-     "move": 3.61,
-     "text": "+3.6%",
-     "z": 0.16,
+     "move": -12.44,
+     "text": "−12.4%",
+     "z": 0.54,
      "page": "energy",
-     "asOf": "2026-12-08"
+     "asOf": "2026-12-15"
     },
     {
      "name": "Euro vs. dollar",
      "dir": -1,
-     "move": -3.35,
-     "text": "−3.4%",
-     "z": 1.94,
+     "move": -3.25,
+     "text": "−3.3%",
+     "z": 1.85,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Gold",
      "dir": 1,
-     "move": -6.42,
-     "text": "−6.4%",
-     "z": 0.91,
+     "move": -1.71,
+     "text": "−1.7%",
+     "z": 0.24,
      "page": "metals",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
-     "source": "BBC"
-    },
-    {
-     "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDhtRGRCdHAzT3NnWm1hQmp0OGU2VGlTSUFOM1BGcmpyQzRaRGRzZ05YTXBYV2UtZWJXWUdBOFhyOTZEd3pZX0ZwTXNzWE5LMVduMThRUmFHSWVTOFdpLVo2ZE1YOWRON3hxNFhUeXJJUktMb2UwYTFVdXY4QzNnR0syMUVEbmZRUjhOYW5VQlpGZDBPNUJ3eGtaTWpZVWtyT0NnOUlKS0ZkNXF0YmF4ONIBtgFBVV95cUxPZm9RNm96UFptY09UYTJYM0V3RWc4VGREUXBOOHlhekNjTkMtR1dtXzZZa2ZWWWV4UXlkbTRuWENtX0trLWVZQkRBYTVpcE1XaTlnY3owcWlaRTZkal9XY0Y4Q1dVQWVEczZHZlo4S2RENWpMQjROUFpHWUdzWGRIWmxJT21aV0V6X1FXMzl3VUVXc0lOb2dTV25NanpKTW1ZdkVvMVVnQzVyb2syWmdPNTRhMDU1dw?oc=5",
+     "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFfaWxpZVF2WUdHYkNBTmFZblRlOFI3ODhzNlhOTUVqOVhVSzl0UHVCWjNqQm9vdVJuOXVBQ3FlUzY5NHAyeWdXbzgwZ0VEdGRhcndYZ0FpZm45Vk5GakI4ak5ORWxIT3JMYXZzVndIV09wZGRRU3VHT1R4X25udWIyMFZBRnc3bWl2dFlxSDJwUWVvWDFRcWQ0YUbSAaIBQVVfeXFMT0Q2ZVNPRDYzRmZfYVREV2YxbGxjZHBkbU9QRFdvOUFjV2FNWGpsNTZtMlM5eUw1Yi00enlNRVFhZE1pa0Z4N01lc1RDRTFsRVVIWG9wNDlYdWFCUFd6MktlRjNwZEM5RXc1a0pXWGFiS2sxV0VMMHVnZmZaejZFNmlzUWdzWDJOUmxSbHNyX0I1OEpta3JYSUlVNW1jMzVmMFFR?oc=5",
      "source": "Al Jazeera"
     },
     {
-     "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
-     "source": "The New York Times"
+     "title": "How Putin’s Phantom Victories Keep Peace out of Reach",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGdwUkpQMXE0YW9aYjJwQ1JZcklsUjA4MzJNczNqUGlURmZMZmdEdHI0QjVXTnZOUi1PWF9FQU1WaV96WnVjem5qWFhrNTF2d3ZORU0tdWQxN1RjeDZLNjA0SURUNWZnQVZRTG9aTkpZeFZDS3N0LV9xU2VxRThGOWVFZUY?oc=5",
+     "source": "Foreign Policy"
+    },
+    {
+     "title": "How Ukraine is increasingly relying on its F-16 pilots to counter Russia's jet-powered drones",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNXB2RDdQNngwMUZhVWg2RENnVmQzTS0xdnQwZk11ejFWdTUwY3o2azRPYk1JMlJ1OXN5MkREN3V1TnB2NFg2WDlqdXpEQklsazZWeTdCcTIwQWhMaXJ1Y3FxajBWOUU4RkNiNGtSaDdUdWp5OVRYWjBQUkYxZDltRmEwSUlUNDZkY1g5SzRTSi0yY2hLRkE?oc=5",
+     "source": "CBS News"
     }
    ],
-   "view": "Intelligence reports suggest Russia may escalate actions in the Russia-Ukraine conflict while attempting to avoid direct confrontation with NATO. Asset prices are moving slightly in a direction consistent with these heightened geopolitical tensions.",
-   "viewBase": "Intelligence reports suggest Russia may escalate actions in the Russia-Ukraine conflict while attempting to avoid direct confrontation with NATO. Asset prices are moving slightly in a direction consistent with these heightened geopolitical tensions.",
+   "view": "The Russia–Ukraine conflict remains intense with strikes on the Kerch Bridge and aerial engagements involving drones and jets. Financial markets show modest concern as the euro weakens against the dollar despite falling gold prices.",
+   "viewBase": "The Russia–Ukraine conflict remains intense with strikes on the Kerch Bridge and aerial engagements involving drones and jets. Financial markets show modest concern as the euro weakens against the dollar despite falling gold prices.",
    "levelBase": "medium"
   },
   {
    "id": "us_china",
    "label": "US–China rivalry",
-   "attention": 1.43,
-   "attentionChange": 0.12,
-   "reaction": 0.26,
-   "levelAuto": "high",
+   "attention": 0.61,
+   "attentionChange": -0.5,
+   "reaction": 0.09,
+   "levelAuto": "medium",
    "trend": [
-    0.19,
     0.02,
     0.64,
     0.41,
@@ -2230,67 +2233,67 @@
     1.4,
     1.3,
     1.31,
-    1.43
+    1.11,
+    0.61
    ],
    "assets": [
     {
      "name": "Chinese yuan",
      "dir": -1,
-     "move": 0.04,
-     "text": "+0.0%",
-     "z": 0.11,
+     "move": -0.16,
+     "text": "−0.2%",
+     "z": 0.38,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Taiwan dollar",
      "dir": -1,
-     "move": -0.61,
+     "move": -0.6,
      "text": "−0.6%",
      "z": 0.46,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Nasdaq Composite",
      "dir": -1,
-     "move": -7.38,
-     "text": "−7.4%",
-     "z": 1.22,
+     "move": 1.88,
+     "text": "+1.9%",
+     "z": 0.31,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-     "source": "Bloomberg"
+     "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
+     "source": "NPR"
     },
     {
-     "title": "Can Congress Stop Nvidia From Selling AI Chips to China?",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjd6cXdudjdvYTI0a3pKdlkxd1hVdFk4a2ZYRFgyMlRqeWZ3c0syZkpRSTA3cDJzTGh1OEJaQ2JXQmY0SWE2eXRMQnlPalhYdU1nblFBQzl5N0FVbldySG9iMWxLM1VyN05YT2JSVTZaX0FhNlA0R0lPZzZ4bk5DQnVoTnVFdnpFRUZwZzVYdHY2Zw?oc=5",
-     "source": "No Labels"
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+     "source": "BBC"
     },
     {
-     "title": "Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUm5TYUNnUjhXQUNLeHBXcWJDLVZtb2pwUUtRSUg4dnpYYUJuWHZ0aGZnTm5zN2tPVFVBQ1JCbmdmcUU3TTBMQ0NpOTV4bC1fc1dTNVd5M0ZxVE1KTkJHcGc4clBtbkFzd3A2bHZUZnBlOWVWaDhuenpaZjJyZ3ZUSTFWUFI?oc=5",
-     "source": "Just Security"
+     "title": "House Debates Bill Tightening AI Chips Export Controls to China in Wake of NVIDIA Scandal",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbGZzTVBTSU9sT090T19iMWZWcm9sejFGZHZLN1A1U2VuS0dqUXBuVDRfamYtdThuYXJveEFxSjRILVRiVmtqaHIyY2M1OElpUXJwS0dJYld4SlNYTUxlcHBLcWNlUDloa2REX2J4SnZxQnFPRllkV3lKdkQ4blRIYU10bFRUQjFPSVp1eVlGaExxdlctTlpjLTNyS1lnc050S2ROekZhWld0QUpSaDNJZm5FTy1JTzh6OWp4ZEk4STFoZ0dUT3Mxc1A3VDFvRUdFR2ZrTnBCOTlUN0xLUU5keDR6QnNSVUNS?oc=5",
+     "source": "C-SPAN"
     }
    ],
-   "view": "Tensions persist over semiconductor export controls and Chinese military displays, even as some sanctions on European suppliers are lifted. Exceptional news attention is matched by a moderate market reaction across technology stocks and regional currencies.",
-   "viewBase": "Tensions persist over semiconductor export controls and Chinese military displays, even as some sanctions on European suppliers are lifted. Exceptional news attention is matched by a moderate market reaction across technology stocks and regional currencies.",
-   "levelBase": "high"
+   "view": "Tensions rise over semiconductor export controls and political rhetoric regarding the status of Taiwan. Markets show a slight reaction to these developments as the yuan and Taiwan dollar weaken while technology stocks remain resilient.",
+   "viewBase": "Tensions rise over semiconductor export controls and political rhetoric regarding the status of Taiwan. Markets show a slight reaction to these developments as the yuan and Taiwan dollar weaken while technology stocks remain resilient.",
+   "levelBase": "medium"
   },
   {
    "id": "trade",
    "label": "Trade & tariffs",
-   "attention": 0.74,
-   "attentionChange": 0.29,
-   "reaction": 0.96,
+   "attention": 0.91,
+   "attentionChange": 0.41,
+   "reaction": 0.53,
    "levelAuto": "high",
    "trend": [
-    0.9,
     0.83,
     0.84,
     0.72,
@@ -2301,67 +2304,67 @@
     0.39,
     0.55,
     0.44,
-    0.74
+    0.5,
+    0.91
    ],
    "assets": [
     {
      "name": "Mexican peso",
      "dir": -1,
-     "move": -5.99,
-     "text": "−6.0%",
-     "z": 1.91,
+     "move": -5.93,
+     "text": "−5.9%",
+     "z": 1.83,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Copper",
      "dir": -1,
-     "move": -13.47,
-     "text": "−13.5%",
-     "z": 2.57,
+     "move": -6.93,
+     "text": "−6.9%",
+     "z": 1.28,
      "page": "metals",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     },
     {
      "name": "S&P 500",
      "dir": -1,
-     "move": -7.26,
-     "text": "−7.3%",
-     "z": 1.87,
+     "move": -0.3,
+     "text": "−0.3%",
+     "z": 0.08,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "Vietnam dropping tariffs on US industrial goods",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHJyTnA1Sk5jclhmZ0NacVRtMHV3dHh3RmNpRWxZcEppaExKYmpLQ3dZSGpPMWVyQzhPOEdHS1FvUFNTcm82VlZsdW1wemtCNUVram52YzJHX2ZUc3JScWduY0xsNXFramhra2hxUGxyWFZOT2JsMENIU0RYdEtpUEVMMnlMYjlERWNJQ3lFLU95YjQwTHh6clVR0gGfAUFVX3lxTE1VcDFub0lNamYtRjNzdTZsNHo2eDRZZTI1V21jeVNxek1BNk05cEgzYTZId3NlQ0o2TU9vOE1XV2lRSEthUHZIOFpTa0JUdlpnYi11RnNMQ01McG91d3pwcTN2eTNGMlNQRlA1SWJBbUpfbGpPZ1FLTXlSZGZYS1lNMm5sWkpOQy1DVm4yN3JMeEFoMlQ4WExvSlZJRndQWQ?oc=5",
-     "source": "The Hill"
+     "title": "What the Next Congress Can Do About Trump’s Tariffs",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
+     "source": "Council on Foreign Relations"
     },
     {
-     "title": "Has Trump Found His Legacy Tariff?",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
-     "source": "Forbes"
+     "title": "Sony defeats consumer lawsuit that sought share of Trump tariff refunds",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
+     "source": "Reuters"
     },
     {
-     "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlh5XzNsRlJYTGktWDJLOEFDemlSZnNQZFhpaFBVMDl1bnZxbGUwbTVrMG0xZFlvMWZWSkF4akpTbnJWQzlxMFJKTVIxWXphclE1UWt6ZnVEVXVXOHBER1A1VmlQY0l2dTB6WDI5YXdhZWxOWEdLMjZPU3QxSFQyYlhPVEFQbldfR3U0dEZR?oc=5",
-     "source": "AP News"
+     "title": "Costco cutting prices on steaks, baby wipes and more with tariff refund",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTdITE1yTnpxSHJDQkJEdWVwc3dSZ1VWM1k2emNfTkdrVVViT0NpU3JEbEhlTGVaa3RQYkhhcElURVB4TDhvVk84YWlsZ0lIcUpGVlVaYjVISEMyXzRHRlQ0NTBhSjF0bTMxR3NwR2s2TXRmeTJGUW5RZUlrVHJ1UDUwNlFUTXktVjViamFmbU01Z9IBlwFBVV95cUxNelA2aVplaWVXRDk4T1ZfZVBqOGFjaXFtYm1YN01fWlpsU2F6OXFDT1lVcGwtMlZhZk5ib19SZFN5dTNPa081ZUFVTFFVMVBYOGdLVjVPSUVNai0wMjhxOS1maTBFWUJRS3VYMHlDMG03cUFkMEZxVER6QVFLVGNiNzJaRDY4UVFNNXppUElEanFHUUxPTnY0?oc=5",
+     "source": "NewsNation"
     }
    ],
-   "view": "The United States and Mexico failed to reach a trade agreement during recent summit discussions. Markets are reacting strongly to this friction, with the Mexican peso and industrial commodities falling as the risk of tariffs appears to rise.",
-   "viewBase": "The United States and Mexico failed to reach a trade agreement during recent summit discussions. Markets are reacting strongly to this friction, with the Mexican peso and industrial commodities falling as the risk of tariffs appears to rise.",
+   "view": "Debates over potential tariff policies and their impact on the automotive and retail sectors are intensifying. Asset prices are reacting significantly to these risks as the Mexican peso and copper prices experience notable downward pressure.",
+   "viewBase": "Debates over potential tariff policies and their impact on the automotive and retail sectors are intensifying. Asset prices are reacting significantly to these risks as the Mexican peso and copper prices experience notable downward pressure.",
    "levelBase": "high"
   },
   {
    "id": "cyber",
    "label": "Cyber & terror attacks",
-   "attention": 0.75,
-   "attentionChange": 0.22,
-   "reaction": 0.97,
+   "attention": 0.68,
+   "attentionChange": 0.31,
+   "reaction": 0.09,
    "levelAuto": "high",
    "trend": [
-    -1.16,
     -0.11,
     0.29,
     0.54,
@@ -2372,67 +2375,67 @@
     0.71,
     0.43,
     0.53,
-    0.75
+    0.37,
+    0.68
    ],
    "assets": [
     {
      "name": "VIX volatility",
      "dir": 1,
-     "move": 32.93,
-     "text": "+32.9%",
-     "z": 1.8,
+     "move": -29.19,
+     "text": "−29.2%",
+     "z": 1.59,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     },
     {
      "name": "Bitcoin",
      "dir": -1,
-     "move": -30.0,
-     "text": "−30.0%",
-     "z": 2.02,
+     "move": -22.18,
+     "text": "−22.2%",
+     "z": 1.44,
      "page": "crypto",
-     "asOf": "2026-12-13"
+     "asOf": "2026-12-20"
     },
     {
      "name": "US high-yield spread",
      "dir": 1,
-     "move": 50.0,
-     "text": "+50 bp",
-     "z": 2.04,
+     "move": 18.0,
+     "text": "+18 bp",
+     "z": 0.71,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "Ransomware group ‘Akira’ targeted in global operation",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHViMGQwS3F0cHdTaTR4QVJYbWNSc2x0S0d5YjVFN0VSY1BJQUk5VG5JMUtpNjdZYXV6Qi1QZGduOE1ndVNLRW5DdHhUeHF4aC1tcThFRHQ5WlBic19lTzJxZ2NXRlF4TlpjTllidkU2eG9oV3hhelEtZnNkTU8yVG9SbWdvWEF0cHdDTGcySzJFbTc1MDh6M2FqcW9aeXVULTN3M1BNbWZRMjA?oc=5",
-     "source": "Europol"
+     "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1peG9JWUdWZXZVNnNLVXVlQVhBNjRNQW1aaHd4WVBJTmd3NnZfblNSNkVuWVlRMVZybzRIdWxhSHUyR2dlb1VBMXJsRUQ2MTkxVlVLWnpnUWphM1pkSTRwRDBNTmV4SVBycGRWV0NBcnVBZW5lM0ZZUzV5alIwNnB3RjlBd0cwLTdGcGtFN0VHSTI0QkpHdXktbS1ScXhTakE?oc=5",
+     "source": "Reuters"
     },
     {
-     "title": "Principal Financial cyberattack aftermath drags into second week",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDhuWmJlcHZEMnh3SzVBN3p3LXNxMXpiY2owMW1mSXNiNzljOHViMDNXczJYaExIWXNZWkIwZ2ljaFk2akREWDQzZ2o5dUZKZjBaSmFEdGlGOVd2UjZRaTBKSGQ3cVBuLWExRk5GRkdEdG12SnVsaDJiaVV5Y0trdEhoQ2lHN2FNeElScE5MVW8xSnpNbzZyeXZNQQ?oc=5",
-     "source": "Cybersecurity Dive"
+     "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS25kNjhCWm80eHhGa0gwdjlVa0FZVGpVOTE3SjVseFNRN0JiQUJEdlFQNk5ZRTlPeEx0QkhQNFU4V2k1TjFyUEUxdm1fX2paTldMRWR4ckphZG5sZ0lvekhNb2hlTzJTTEpOZVkwQllkZFpwRnNDc1I2ckdWNjhMb1hSeS1EcVBKZWdONFh4clRHVm5ZZVdYc3JFZDN4X1RhVk5PRHNibWM?oc=5",
+     "source": "The Guardian"
     },
     {
-     "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5",
-     "source": "PBS"
+     "title": "Cyberattack hits some Wyoming state government servers",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHN6dTNUaEE3RVRsazRlQ2w4djhsV3R5LW1wTEhOY09lZENpWHp5UmNIODNqODNCN1Y2czE5S0hLVXZwVTg0TjBJOUx6dEVBdm1ERUltVDR1SlY2Tzd4Wk1NWGp4c05VeHczMm1UZFliX1lYRFhMc2xRVldYQTNfV3NFVEdINl9UamxlWlZCS244OUI5cWplYkRBWllseUJvNFY3RHFiUEllYmhDR0NPWTdmWUxnQjJOQXdLYw?oc=5",
+     "source": "Wyoming Public Media"
     }
    ],
-   "view": "Global operations have targeted ransomware groups following a wave of hacking against various United States government agencies. Financial markets are reacting decisively, with volatility increasing and digital assets declining as these security risks intensify.",
-   "viewBase": "Global operations have targeted ransomware groups following a wave of hacking against various United States government agencies. Financial markets are reacting decisively, with volatility increasing and digital assets declining as these security risks intensify.",
+   "view": "Recent cyberattacks have targeted European financial institutions, transport services, and regional government servers in the United States. Market reaction remains limited as volatility and digital asset prices move contrary to typical risk expectations.",
+   "viewBase": "Recent cyberattacks have targeted European financial institutions, transport services, and regional government servers in the United States. Market reaction remains limited as volatility and digital asset prices move contrary to typical risk expectations.",
    "levelBase": "high"
   },
   {
    "id": "americas",
    "label": "Western Hemisphere",
-   "attention": 0.58,
-   "attentionChange": 0.01,
-   "reaction": 0.19,
+   "attention": 0.72,
+   "attentionChange": 0.38,
+   "reaction": 0.18,
    "levelAuto": "medium",
    "trend": [
-    0.78,
     0.7,
     1.07,
     0.87,
@@ -2443,67 +2446,67 @@
     0.93,
     0.65,
     0.57,
-    0.58
+    0.34,
+    0.72
    ],
    "assets": [
     {
      "name": "Mexican peso",
      "dir": -1,
-     "move": -5.99,
-     "text": "−6.0%",
-     "z": 1.91,
+     "move": -5.93,
+     "text": "−5.9%",
+     "z": 1.83,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Gold",
      "dir": 1,
-     "move": -6.42,
-     "text": "−6.4%",
-     "z": 0.91,
+     "move": -1.71,
+     "text": "−1.7%",
+     "z": 0.24,
      "page": "metals",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     },
     {
      "name": "Brent crude",
      "dir": 1,
-     "move": 3.61,
-     "text": "+3.6%",
-     "z": 0.16,
+     "move": -12.44,
+     "text": "−12.4%",
+     "z": 0.54,
      "page": "energy",
-     "asOf": "2026-12-08"
+     "asOf": "2026-12-15"
     }
    ],
    "headlines": [
     {
-     "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5",
+     "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR25STEJQaFVvd2kzc0J3V290b2xOdWdwRGZOQnhPRS1vNWF6SlZtczQ2Qm0xbHEzU0ZTZDlPZ3NVRVg0c3pPSS1lX1V2cEktOWoyVTM4STRwd3ZyMkdRSW50QXZ5bHA4U0c1bW9IY29rbkpNRjAwMXFsZ28zdFVxYXJ3MUJwY1IzclRyRWxhQ2IxZkdnZzBreFpWUmhjLXhR?oc=5",
+     "source": "CBS News"
+    },
+    {
+     "title": "Greenland's leader says he feared US military capture amid Trump interest",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVp1YVFmYW5pTmw4UHp6eDFBT1dPdXFvSTR4VUpSeVBXSnNEUEtYX2lPWnFaWGJONkdVQ2x0T3FTVE5MdGZ5NU9KVGlSZldYelRWUndzd2VWSzRvY0RkWkEtY1h2bTY1MUlrOURSY3gwTVpkdWtZTjlmZF9NSlVUdmtiLWpsNDM3VkFFTUR4RVlVTjhqX3QxTkQ1VWxsU2NFRjM2UnZyTFd5dVRCN2JhNjZueE1vek04ZnM2YWo4Y2M?oc=5",
      "source": "Reuters"
     },
     {
-     "title": "Trump plays down reports of possible US military action against Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0daeEhfTXpJUExZMGFRUEpXRG80TVRFTDRaSzg1M3NZY1RmWFEwX2JUaVVLcWZneVhGN2NJVTNSYTBFeUVFU3daV2p0Qkt2OWd5VGRRU3NPWWR6R1dRd2Q4dFltMzJkWndYSTg4RVZoWnB1RXhlcVp0RHlGZWdVY0tIU0pKM0Qzd2VGUUFmMmsyOEw3aXg1Q2dBbFk0b2toenlJ0gGjAUFVX3lxTFBzYjhCQmo4R1NHa3RpWmw5ZWJLbXJOZERSckw2T2o2VVhFSmloV2N3TVljZkozVldUaW9lZ2x5VHBRWDRqakpLNU55Vng5QURtLVJOLU1sTFBSU2x1M2ctcWZBYzkybnpLM0VJblYxZmdUUXNWNHMwcmFIVmkxZm9QQWxCelQ3VXFiUWhIVHNfTFR1V21wamVVNEUyeTZNazBJNG8?oc=5",
-     "source": "DW.com"
-    },
-    {
-     "title": "Colombia Went on a Rural Military Offensive. Then the War Came Downtown",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFNtR3otT3p4UEl2NVV5cnpXOE5ab0RtcFBvNTZaUGJ0NmJESERRQm03dnNncHVYWHNjZWdGa2gyNjdyWUJOTlAxcXkwQndCbVQwYjlVN3NZYU51SmxDVldMNldISVZ5c2l6RXB0azJkelhUU0xfd1p0dmNnODdnMkgyUGp6Q0RScW9MNGpWV1lVX3VYQjhSc1RTMGhvLUJNR01JU2RaV3dUZ2w0NHdzdWZ0WQ?oc=5",
-     "source": "LatinAmerican Post"
+     "title": "Escalating US threats against Cuba raise fears of surprise attack",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjZ093VE5MWWZsQ3pFa2ZoanlXMUJQcGpZenNwazd2Z0JBY2J3djJpRWZRTHBsN25aNllmbjRCU1FKenptZ2NMYWtJTVVhWENRZ3VfTjhPRVp2WUpZODVOTm1ac1NCR056bm9FRTBwWUcwaWJ4Z1NiWW1tSHZFMms?oc=5",
+     "source": "The Guardian"
     }
    ],
-   "view": "The United States is increasing pressure on Cuba while the European Union maintains sanctions on Venezuelan officials. Market participants are showing a mild reaction to these developments through movements in regional currencies and commodity prices.",
-   "viewBase": "The United States is increasing pressure on Cuba while the European Union maintains sanctions on Venezuelan officials. Market participants are showing a mild reaction to these developments through movements in regional currencies and commodity prices.",
+   "view": "Diplomatic friction increases over potential United States military action in Cuba and past interest in Greenland. Markets show some sensitivity to these regional tensions as the Mexican peso weakens and gold prices decline slightly.",
+   "viewBase": "Diplomatic friction increases over potential United States military action in Cuba and past interest in Greenland. Markets show some sensitivity to these regional tensions as the Mexican peso weakens and gold prices decline slightly.",
    "levelBase": "medium"
   },
   {
    "id": "korea",
    "label": "North Korea",
    "attention": 0.01,
-   "attentionChange": -0.11,
-   "reaction": 0.07,
+   "attentionChange": 0.19,
+   "reaction": -0.49,
    "levelAuto": "medium",
    "trend": [
-    -1.37,
     -1.09,
     -0.32,
     -0.15,
@@ -2514,67 +2517,67 @@
     -0.76,
     -0.14,
     0.12,
+    -0.18,
     0.01
    ],
    "assets": [
     {
      "name": "Japanese yen",
      "dir": 1,
-     "move": -1.31,
-     "text": "−1.3%",
-     "z": 0.74,
+     "move": -1.59,
+     "text": "−1.6%",
+     "z": 0.89,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Korean won",
      "dir": -1,
-     "move": 1.83,
-     "text": "+1.8%",
-     "z": 0.62,
+     "move": 1.4,
+     "text": "+1.4%",
+     "z": 0.47,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "VIX volatility",
      "dir": 1,
-     "move": 32.93,
-     "text": "+32.9%",
-     "z": 1.8,
+     "move": -29.19,
+     "text": "−29.2%",
+     "z": 1.59,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
    "headlines": [
     {
-     "title": "North Korea threatens to put Japanese missile sites in nuclear crosshairs",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlQ3cXpoTEEzWGJNTEdrYWFxLTQtVWhxamdhSDU4aUVzZEpBMFZtMWtJZkRMbW5xbEVFMmNaaDJ1X3IzaGRLWGc3X2l1cnQ2SXZDMFdPbEVYVGwtMm9HLTk5c1d1eTdQaWhzbkhRNFlrNUNENXpTaEFGWmE4b2Q5Wjg5TGhVMkJFQTNXSlFBVFNBRjZCV21IWVMtQW0zUlVVcHhlRzAyT1g?oc=5",
+     "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmZ0N3AtampMZV9UMzc1UTlJekZYX3o4ZWpmZ09qVVNZVEFvRDg2T3ZQQzFhWmpKaXhoVXZFUFlERV81VVk0WE1ITWRkQURKazJTSHMwT09mcExqQ2ZuZ0xxNHBTLXVvdjNKY2dYc1dfLWNYV2VDSThoQzNETUlqdkpEeWhobzZDVEY5Z3hXcl94aDFGLWhnTmMxQWozRFJpR0040gGoAUFVX3lxTE1GZHYxWG5oSEhXX1hncXNLMk5wZGdzUEY4bjNMQUZJYXFHOEF6aGlnclZwTGZraGtkbXgxU1NtVHZES19RZ013bjRUeURpOTgxdVZiU0djekkzeWo2S2N3RkY4aFN1c3BMQWdQV2ZRNVB6ajBFenFNWjBSQXM3bkZzR2tMMHZCcHRNeG81Qm9UUC1hRWNyM1ZON2RocUxVRkNVRm1PT004QQ?oc=5",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Japan accelerates military buildup as North Korea poses ‘even graver’ threat",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUFTN3lleEY5RzZVRGM2OFBkTEVTM0RJaG50QWpFMkxWNTlYME5fYzg4OVA4TEJsNEQtbjc0bXMtYml3Q1Q3bk8xSjdvLVVpbVZDNDREempaLXBnallsWFFpOVlUTkNpNWRmOFg5MGsxSFlvajByN1ZlRUczVV9xOVFrLTVtREVuUFpVSEZCNTRYT3ZCUjlfUFNTaDVrRk14dC1hWkFPdWlNdw?oc=5",
      "source": "NK News"
     },
     {
-     "title": "Video North Korea test fires ballistic missiles, South Korea says",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OS3B0c0JIenNMbk51Z01BQVFlUjc0YWY2NEJPeU83d0pRZTJFSWJqUlNuWmZfSy1hR2xDSzAzZkhsTEktR3pxR0VWSl8?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "North Korea says Japan's new long-range missile sites will be added to its strategic target lists",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEdOdW9uU001Zk1obkExajhjb0UwU2JjNHEzbEp5dVB1N2xWVDg0LTFETUJoMERneDdmUGJEYUFsSkpIM1hzTWdteVJBb2tUS0E0b2tNbTFRd3JRN1RrN0dtMTRpcWtmYVZhdFdBc1ZpMFFwWDFvdkNCekk2Zl8tczhibko?oc=5",
-     "source": "Latin Times"
+     "title": "Trump wants to meet Kim. But who needs whom?",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpRkxlZF9SdEVrZ1lOYVRhSThJR21GcFNja0NjOGpSR2c4NDMtYTN6TTloMUpqUldWWE9tZ1RFVkxoSy0tTlNZWS1mamk2U2RxSmlySmVaZw?oc=5",
+     "source": "The Korea Herald"
     }
    ],
-   "view": "North Korea has identified Japanese missile sites as strategic targets following recent ballistic tests. Despite these threats, there is no significant sign of market reaction as news attention remains at usual levels for the region.",
-   "viewBase": "North Korea has identified Japanese missile sites as strategic targets following recent ballistic tests. Despite these threats, there is no significant sign of market reaction as news attention remains at usual levels for the region.",
+   "view": "North Korea has declared its nuclear status irreversible while Japan accelerates its military buildup in response. Investors appear to ignore these developments as the Korean won strengthens and volatility measures continue to fall sharply.",
+   "viewBase": "North Korea has declared its nuclear status irreversible while Japan accelerates its military buildup in response. Investors appear to ignore these developments as the Korean won strengthens and volatility measures continue to fall sharply.",
    "levelBase": "medium"
   },
   {
    "id": "transatlantic",
    "label": "Transatlantic relations",
-   "attention": 0.72,
-   "attentionChange": 0.14,
-   "reaction": 0.48,
+   "attention": 0.46,
+   "attentionChange": -0.09,
+   "reaction": 0.28,
    "levelAuto": "medium",
    "trend": [
-    0.2,
     0.12,
     0.23,
     0.05,
@@ -2585,74 +2588,45 @@
     0.78,
     0.68,
     0.58,
-    0.72
+    0.55,
+    0.46
    ],
    "assets": [
     {
      "name": "Euro vs. dollar",
      "dir": -1,
-     "move": -3.35,
-     "text": "−3.4%",
-     "z": 1.94,
+     "move": -3.25,
+     "text": "−3.3%",
+     "z": 1.85,
      "page": "crypto",
-     "asOf": "2026-12-04"
+     "asOf": "2026-12-11"
     },
     {
      "name": "Gold",
      "dir": 1,
-     "move": -6.42,
-     "text": "−6.4%",
-     "z": 0.91,
+     "move": -1.71,
+     "text": "−1.7%",
+     "z": 0.24,
      "page": "metals",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     },
     {
      "name": "S&P 500",
      "dir": -1,
-     "move": -7.26,
-     "text": "−7.3%",
-     "z": 1.87,
+     "move": -0.3,
+     "text": "−0.3%",
+     "z": 0.08,
      "page": "markets",
-     "asOf": "2026-12-11"
+     "asOf": "2026-12-18"
     }
    ],
-   "headlines": [
-    {
-     "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMWlvaFlKWGFLS3hhVVpINnowMHdyc0tBS0NxUWVvUDltZ19QRjBLazl0VFZjdlpfdWF0aDlaekpVd2xqWE1FWXhvTzZXVV94MnlvRTd2T1FHbktyVE1Zb0lQWjdfRXRpQzhzaEg2V1Z2OTc0NnI0VVhOVWRmWkV6Z3dEOA?oc=5",
-     "source": "The New York Times"
-    },
-    {
-     "title": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZW0wcndQeEU5eENOUEVnSlZMdHUtcV9xSDlZRkJIdWxFTm9pYnQyUDlYQ1FaeTJYN0tORE14b0xmXzZqV1N1cXFSRDFDZlF4TjNabFQ3UGNWVWRtVktNaVlEb1Iyb2lZbndMZldTdDZuRGNiOVVHWm5yTElHUEpLTW95TkprdTdiWHdiSVEyOHQwT0VlNDRJ?oc=5",
-     "source": "CNN"
-    },
-    {
-     "title": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    }
-   ],
-   "view": "Economic tensions between the United States and its allies are overshadowing international summit meetings. Markets are reacting to this uncertainty, with the euro and equity indices moving in a manner consistent with weakening transatlantic cooperation.",
-   "viewBase": "Economic tensions between the United States and its allies are overshadowing international summit meetings. Markets are reacting to this uncertainty, with the euro and equity indices moving in a manner consistent with weakening transatlantic cooperation.",
+   "headlines": [],
+   "view": "Diplomatic relations across the Atlantic face scrutiny despite a lack of major new headlines this week. Markets are reacting as if risks are elevated with the euro and gold both losing ground against the dollar.",
+   "viewBase": "Diplomatic relations across the Atlantic face scrutiny despite a lack of major new headlines this week. Markets are reacting as if risks are elevated with the euro and gold both losing ground against the dollar.",
    "levelBase": "medium"
   }
  ],
  "calendar": [
-  {
-   "date": "2026-12-14",
-   "end": "2026-12-15",
-   "title": "G20 leaders’ summit",
-   "region": "Miami, United States",
-   "risk": "trade"
-  },
-  {
-   "date": "2026-12-17",
-   "end": "2026-12-18",
-   "title": "European Council summit",
-   "region": "Brussels",
-   "risk": "russia_nato"
-  },
   {
    "date": "2027-01-10",
    "title": "US–China trade truce expires",
