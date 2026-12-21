@@ -1,13 +1,13 @@
 {
- "week": "50",
- "asOf": "2026-12-11",
- "generated": "2026-12-15T09:10:55+00:00",
- "nextUpdate": "2026-12-21T12:00:00+00:00",
+ "week": "51",
+ "asOf": "2026-12-18",
+ "generated": "2026-12-21T20:37:45+00:00",
+ "nextUpdate": "2026-12-28T12:00:00+00:00",
  "sources": "SEC EDGAR, Massive, Wikidata, FRED, ECB",
  "regime": {
   "label": "Neutral",
-  "score": 47,
-  "note": "Dollar strengthening, trend down"
+  "score": 55,
+  "note": "Credit spreads calm, volatility low"
  },
  "banking": [
   {
@@ -16,7 +16,7 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Pasadena",
-   "score": 72,
+   "score": 73,
    "why": "A strong capital buffer and high returns on equity.",
    "risks": [
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
@@ -74,7 +74,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.81"
+     "value": "1.85"
     }
    ],
    "rank": 1,
@@ -90,7 +90,7 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 62
+     "score": 68
     },
     {
      "key": "capital",
@@ -118,7 +118,7 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Raleigh",
-   "score": 64,
+   "score": 65,
    "why": "Priced below peer banks and a strong capital buffer.",
    "risks": [
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
@@ -175,7 +175,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "0.99"
+     "value": "1.00"
     }
    ],
    "rank": 2,
@@ -185,13 +185,13 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 86
+     "score": 88
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 64
+     "score": 68
     },
     {
      "key": "capital",
@@ -219,8 +219,8 @@
    "exchange": "NYSE",
    "country": "NL",
    "city": "Amsterdam",
-   "score": 61,
-   "why": "A strong share-price trend and priced below peer banks (shares +6% in 12 months).",
+   "score": 59,
+   "why": "Priced below peer banks and a strong share-price trend (shares +2% in 12 months).",
    "risks": [
     "Capital buffer is thinner than at most peer banks.",
     "Results are reported in EUR: exchange-rate moves change returns in US dollars.",
@@ -251,7 +251,7 @@
     {
      "label": "Pre-tax profit",
      "sub": "Latest fiscal year",
-     "value": "$12.7bn",
+     "value": "$12.6bn",
      "change": 51.7,
      "unit": "%"
     },
@@ -274,7 +274,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.40"
+     "value": "1.38"
     }
    ],
    "rank": 3,
@@ -284,25 +284,25 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 72
+     "score": 76
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 75
+     "score": 68
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 24
+     "score": 22
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 67
+     "score": 66
     }
    ]
   },
@@ -312,8 +312,8 @@
    "exchange": "NYSE",
    "country": "CA",
    "city": "Toronto, Ontario",
-   "score": 56,
-   "why": "A strong share-price trend and high returns on equity (shares +19% in 12 months).",
+   "score": 54,
+   "why": "A strong share-price trend and high returns on equity (shares +18% in 12 months).",
    "risks": [
     "Priced above most peers, which leaves less room for disappointment.",
     "Capital buffer is thinner than at most peer banks.",
@@ -331,7 +331,7 @@
     {
      "label": "Net profit",
      "sub": "Latest fiscal year",
-     "value": "$14.2bn",
+     "value": "$14.3bn",
      "change": 132.3,
      "unit": "%"
     },
@@ -350,7 +350,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "2.41"
+     "value": "2.39"
     }
    ],
    "rank": 4,
@@ -360,25 +360,25 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 33
+     "score": 34
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 94
+     "score": 89
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 19
+     "score": 17
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 81
+     "score": 80
     }
    ]
   },
@@ -389,9 +389,10 @@
    "country": "GB",
    "city": "London",
    "score": 53,
-   "why": "Priced below peer banks and a strong share-price trend (shares +6% in 12 months).",
+   "why": "Priced below peer banks.",
    "risks": [
     "Costs are high: 76 cents per dollar of income.",
+    "Capital buffer is thinner than at most peer banks.",
     "Profits depend on interest rates and on borrowers repaying loans if the economy slows."
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/HSBC_logo_%282018%29.svg/250px-HSBC_logo_%282018%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -445,7 +446,7 @@
     },
     {
      "label": "Price / tangible book",
-     "value": "1.35"
+     "value": "1.31"
     }
    ],
    "rank": 5,
@@ -455,25 +456,25 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 25,
-     "score": 60
+     "score": 67
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 25,
-     "score": 57
+     "score": 53
     },
     {
      "key": "capital",
      "label": "Capital",
      "weight": 20,
-     "score": 41
+     "score": 40
     },
     {
      "key": "profit",
      "label": "Profitability",
      "weight": 15,
-     "score": 48
+     "score": 47
     }
    ]
   }
@@ -488,7 +489,7 @@
    "score": 85,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
-    "After a 52% rise in 12 months, the share price could swing sharply.",
+    "After a 64% rise in 12 months, the share price could swing sharply.",
     "Profits move with oil and gas prices, which can fall quickly."
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Apache_Corporation_Logo.svg/250px-Apache_Corporation_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -500,8 +501,8 @@
    "sector": "Energy",
    "headline": {
     "label": "Market value",
-    "value": "$13.4bn",
-    "period": "Dec 11"
+    "value": "$13.5bn",
+    "period": "Dec 18"
    },
    "metrics": [
     {
@@ -532,11 +533,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "33.9%"
+     "value": "33.6%"
     },
     {
      "label": "EV / EBIT",
-     "value": "5.6x"
+     "value": "5.7x"
     },
     {
      "label": "Piotroski F-score",
@@ -579,13 +580,13 @@
    "exchange": "Nasdaq",
    "country": "US",
    "city": "Boise",
-   "score": 81,
-   "why": "Attractively priced cash flows and a strong share-price trend (shares +187% in 12 months).",
+   "score": 82,
+   "why": "Attractively priced cash flows and a strong share-price trend (shares +258% in 12 months).",
    "risks": [
-    "After a 187% rise in 12 months, the share price could swing sharply.",
+    "After a 258% rise in 12 months, the share price could swing sharply.",
     "Demand for chips and technology can swing sharply, and expectations are high."
    ],
-   "employees": 48000,
+   "employees": 61000,
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Micron_Technology_logo_2024.svg/250px-Micron_Technology_logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "website": "https://www.micron.com/",
    "ceo": {
@@ -599,8 +600,8 @@
    "sector": "Technology",
    "headline": {
     "label": "Market value",
-    "value": "$856bn",
-    "period": "Dec 11"
+    "value": "$912bn",
+    "period": "Dec 18"
    },
    "metrics": [
     {
@@ -638,11 +639,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "6.9%"
+     "value": "6.5%"
     },
     {
      "label": "EV / EBIT",
-     "value": "8.3x"
+     "value": "8.8x"
     },
     {
      "label": "Piotroski F-score",
@@ -657,13 +658,13 @@
      "key": "valuation",
      "label": "Valuation",
      "weight": 30,
-     "score": 92
+     "score": 91
     },
     {
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 81
+     "score": 84
     },
     {
      "key": "quality",
@@ -675,7 +676,7 @@
      "key": "health",
      "label": "Health",
      "weight": 20,
-     "score": 80
+     "score": 79
     }
    ]
   },
@@ -696,8 +697,8 @@
    "sector": "Energy",
    "headline": {
     "label": "Market value",
-    "value": "$90.1bn",
-    "period": "Dec 11"
+    "value": "$90.4bn",
+    "period": "Dec 18"
    },
    "metrics": [
     {
@@ -758,7 +759,7 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 70
+     "score": 69
     },
     {
      "key": "quality",
@@ -775,12 +776,109 @@
    ]
   },
   {
+   "name": "TC Energy",
+   "ticker": "TRP",
+   "exchange": "NYSE",
+   "country": "CA",
+   "city": "Calgary Alberta",
+   "score": 73,
+   "why": "Attractively priced cash flows and high returns on capital.",
+   "risks": [
+    "Results are reported in CAD: exchange-rate moves change returns in US dollars.",
+    "Returns are set by regulators, and higher interest rates weigh on the share price."
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/TC_Energy_Logo_May_2019.svg/250px-TC_Energy_Logo_May_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "website": "https://www.tcenergy.com",
+   "sector": "Utilities",
+   "headline": {
+    "label": "Market value",
+    "value": "$69.4bn",
+    "period": "Dec 18"
+   },
+   "metrics": [
+    {
+     "label": "Revenue",
+     "sub": "Latest fiscal year",
+     "value": "$10.6bn",
+     "change": 10.7,
+     "unit": "%"
+    },
+    {
+     "label": "Operating profit",
+     "sub": "Core business",
+     "value": "$5.6bn",
+     "change": 0.9,
+     "unit": "%"
+    },
+    {
+     "label": "Free cash flow",
+     "sub": "Cash after investment",
+     "value": "$5.1bn",
+     "change": 3631.7,
+     "unit": "%"
+    },
+    {
+     "label": "Net debt / EBITDA",
+     "sub": "Debt burden",
+     "value": "0.1x",
+     "change": -0.3,
+     "unit": "pt",
+     "good": "down"
+    },
+    {
+     "label": "ROIC",
+     "value": "22.1%"
+    },
+    {
+     "label": "FCF yield",
+     "value": "7.3%"
+    },
+    {
+     "label": "EV / EBIT",
+     "value": "12.6x"
+    },
+    {
+     "label": "Piotroski F-score",
+     "value": "8 / 9",
+     "note": "Nine yes/no tests of profit, cash and balance-sheet improvement. 7 or more is strong."
+    }
+   ],
+   "rank": 4,
+   "prevRank": null,
+   "pillars": [
+    {
+     "key": "valuation",
+     "label": "Valuation",
+     "weight": 30,
+     "score": 89
+    },
+    {
+     "key": "momentum",
+     "label": "Momentum",
+     "weight": 30,
+     "score": 60
+    },
+    {
+     "key": "quality",
+     "label": "Quality",
+     "weight": 20,
+     "score": 70
+    },
+    {
+     "key": "health",
+     "label": "Health",
+     "weight": 20,
+     "score": 70
+    }
+   ]
+  },
+  {
    "name": "Anheuser-Busch InBev",
    "ticker": "BUD",
    "exchange": "NYSE",
    "country": "BE",
    "city": "Leuven",
-   "score": 73,
+   "score": 72,
    "why": "Attractively priced cash flows and high returns on capital.",
    "risks": [
     "Revenue fell 1% last year.",
@@ -798,8 +896,8 @@
    "sector": "Consumer staples",
    "headline": {
     "label": "Market value",
-    "value": "$150bn",
-    "period": "Dec 11"
+    "value": "$147bn",
+    "period": "Dec 18"
    },
    "metrics": [
     {
@@ -837,11 +935,11 @@
     },
     {
      "label": "FCF yield",
-     "value": "7.5%"
+     "value": "7.6%"
     },
     {
      "label": "EV / EBIT",
-     "value": "9.0x"
+     "value": "8.8x"
     },
     {
      "label": "Piotroski F-score",
@@ -849,7 +947,7 @@
      "note": "Nine yes/no tests of profit, cash and balance-sheet improvement. 7 or more is strong."
     }
    ],
-   "rank": 4,
+   "rank": 5,
    "prevRank": 4,
    "pillars": [
     {
@@ -862,7 +960,7 @@
      "key": "momentum",
      "label": "Momentum",
      "weight": 30,
-     "score": 66
+     "score": 61
     },
     {
      "key": "quality",
@@ -875,110 +973,6 @@
      "label": "Health",
      "weight": 20,
      "score": 67
-    }
-   ]
-  },
-  {
-   "name": "Novartis",
-   "ticker": "NVS",
-   "exchange": "NYSE",
-   "country": "CH",
-   "city": "Basel",
-   "score": 72,
-   "why": "Attractively priced cash flows and high returns on capital.",
-   "risks": [
-    "Patent expiries and drug-pricing rules can cut future revenue."
-   ],
-   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Novartis-Logo-2023.svg/250px-Novartis-Logo-2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "website": "http://www.novartis.com/",
-   "ceo": {
-    "name": "Vasant Narasimhan",
-    "title": "Chief Executive Officer",
-    "since": "2017",
-    "bio": "Indian American doctor and CEO.",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Global_Investment_Game_Changers_Summit_I_2018_%2844788377434%29.jpg/250px-Global_Investment_Game_Changers_Summit_I_2018_%2844788377434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photoCredit": "UNCTAD, CC BY-SA 2.0, via Wikimedia Commons"
-   },
-   "sector": "Health care",
-   "headline": {
-    "label": "Market value",
-    "value": "$287bn",
-    "period": "Dec 11"
-   },
-   "metrics": [
-    {
-     "label": "Revenue",
-     "sub": "Latest fiscal year",
-     "value": "$54.5bn",
-     "change": 8.4,
-     "unit": "%"
-    },
-    {
-     "label": "Operating profit",
-     "sub": "Core business",
-     "value": "$17.6bn",
-     "change": 21.3,
-     "unit": "%"
-    },
-    {
-     "label": "Free cash flow",
-     "sub": "Cash after investment",
-     "value": "$17.6bn",
-     "change": 8.3,
-     "unit": "%"
-    },
-    {
-     "label": "Net debt / EBITDA",
-     "sub": "Debt burden",
-     "value": "-0.6x",
-     "change": 0.1,
-     "unit": "pt",
-     "good": "down"
-    },
-    {
-     "label": "ROIC",
-     "value": "39.4%"
-    },
-    {
-     "label": "FCF yield",
-     "value": "6.1%"
-    },
-    {
-     "label": "EV / EBIT",
-     "value": "15.6x"
-    },
-    {
-     "label": "Piotroski F-score",
-     "value": "8 / 9",
-     "note": "Nine yes/no tests of profit, cash and balance-sheet improvement. 7 or more is strong."
-    }
-   ],
-   "rank": 5,
-   "prevRank": 5,
-   "pillars": [
-    {
-     "key": "valuation",
-     "label": "Valuation",
-     "weight": 30,
-     "score": 84
-    },
-    {
-     "key": "momentum",
-     "label": "Momentum",
-     "weight": 30,
-     "score": 58
-    },
-    {
-     "key": "quality",
-     "label": "Quality",
-     "weight": 20,
-     "score": 82
-    },
-    {
-     "key": "health",
-     "label": "Health",
-     "weight": 20,
-     "score": 66
     }
    ]
   }
