@@ -1,6 +1,6 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-25T05:33:19+00:00 (market close 2026-12-24), 122 s
+Run 2026-12-26T05:32:31+00:00 (market close 2026-12-24), 82 s
 
 Screen: 840 companies, {'Halal': 440, 'Watch': 51, 'Not halal': 183, 'Excluded': 151, 'No data': 15}, halal share 59.5%
 
@@ -68,6 +68,7 @@ Top weights: AAPL 8.0%, GOOGL 7.02%, MSFT 6.76%, NVDA 6.67%, AMZN 5.78%, SPCX 4.
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 506 days, latest {'date': '2026-12-24', 'overnight': 2.74, '1_week': 2.85, '1_month': None, '3_month': 3.98}, OPR 2.75
 - News: 8 (fresh: True)
+  - [Markets] Arab News | IsDB 2026 : Big - ticket infrastructure , new partnerships and a Baku milestone (arabnews.com)
   - [Markets] Historically red states develop federal partnership to combat Sharia law (foxnews.com)
   - [Markets] BB sets Murabahah rules , bars deal renewal on same goods (thedailystar.net)
   - [Takaful] DWIC 2026 : Wakalah fees can pose danger to takaful participants as model is subject to greed – IslamicFinance . de (islamicfinance.de)
@@ -75,7 +76,6 @@ Top weights: AAPL 8.0%, GOOGL 7.02%, MSFT 6.76%, NVDA 6.67%, AMZN 5.78%, SPCX 4.
   - [Takaful] Takaful Malaysia appoints Azim Mithani as group CEO, Nor Azman to step down after five years (malaymail.com)
   - [Markets] Türkiye, IsDB sign MoU on green industrialization, expanding co-op (dailysabah.com)
   - [Banking] JS Bank gets approval to begin Islamic banking operations (dawn.com)
-  - [Markets] Karachi to Host Shariah - Compliant Instalment Expo Next Week (pakobserver.net)
 
 ## Debug AE_sample
 ```
