@@ -1,6 +1,6 @@
 # Contrôle automatique — semaine 52 (données au 2026-12-24)
 
-Généré le 2026-12-28 21:48 UTC. Aucune action manuelle n'est nécessaire : toute information qui n'est pas confirmée par un document officiel est masquée automatiquement.
+Généré le 2026-12-28 23:04 UTC. Aucune action manuelle n'est nécessaire : toute information qui n'est pas confirmée par un document officiel est masquée automatiquement.
 
 **EB Market Regime :** Risk-on 60/100 — Credit spreads calm, volatility low
 

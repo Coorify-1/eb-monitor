@@ -369,7 +369,7 @@
    "valuation": 84,
    "momentum": 90,
    "quality": 70,
-   "health": 88
+   "health": 87
   },
   {
    "place": 3,
@@ -637,17 +637,6 @@
   },
   {
    "place": 27,
-   "ticker": "TRP",
-   "country": "CA",
-   "sector": "Utilities",
-   "score": 71,
-   "valuation": 88,
-   "momentum": 57,
-   "quality": 70,
-   "health": 69
-  },
-  {
-   "place": 28,
    "ticker": "MAS",
    "country": "US",
    "sector": "Industrials",
@@ -656,6 +645,17 @@
    "momentum": 76,
    "quality": 87,
    "health": 44
+  },
+  {
+   "place": 28,
+   "ticker": "TRP",
+   "country": "CA",
+   "sector": "Utilities",
+   "score": 71,
+   "valuation": 88,
+   "momentum": 57,
+   "quality": 70,
+   "health": 69
   },
   {
    "place": 29,
@@ -675,7 +675,7 @@
    "sector": "Health care",
    "score": 70,
    "valuation": 85,
-   "momentum": 51,
+   "momentum": 52,
    "quality": 83,
    "health": 65
   }
