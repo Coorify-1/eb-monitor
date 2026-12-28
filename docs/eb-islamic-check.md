@@ -1,8 +1,8 @@
 # EB Islamic Investment — run check
 
-Run 2026-12-27T05:36:51+00:00 (market close 2026-12-24), 338 s
+Run 2026-12-28T05:34:47+00:00 (market close 2026-12-24), 213 s
 
-Screen: 840 companies, {'Halal': 440, 'Watch': 51, 'Not halal': 183, 'Excluded': 151, 'No data': 15}, halal share 59.5%
+Screen: 841 companies, {'Halal': 440, 'Watch': 52, 'Not halal': 184, 'Excluded': 150, 'No data': 15}, halal share 59.6%
 
 | Ticker | Name | Sector | $bn | Debt % | Cash % | Income % | Status | Why |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Screen: 840 companies, {'Halal': 440, 'Watch': 51, 'Not halal': 183, 'Excluded':
 | SPCX | Space Exploration Technologi | Technology | 2107.1 | 1.99 | 4.59 | None | Halal | All ratios within limits |
 | AVGO | Broadcom Inc. | Technology | 1905.8 | 3.3 | 1.65 | 0.54 | Halal | All ratios within limits |
 | META | Meta Platforms, Inc. | Technology | 1883.7 | 5.15 | 5.08 | 1.06 | Halal | All ratios within limits |
-| TSM | Taiwan Semiconductor Manufac | Technology | 1805.5 | 1.43 | 3.27 | 3.01 | Halal | All ratios within limits |
+| TSM | Taiwan Semiconductor Manufac | Technology | 1805.5 | 1.44 | 3.28 | 3.01 | Halal | All ratios within limits |
 | TSLA | Tesla, Inc. | Consumer discretionary | 1555.5 | 0.6 | 2.96 | 1.77 | Halal | All ratios within limits |
 | LLY | Eli Lilly & Co | Health care | 1269.8 | 4.64 | 0.46 | 0.27 | Halal | All ratios within limits |
 | BRK-B | Berkshire Hathaway Inc | Financials | 1248.9 | None | None | None | Excluded | Conventional insurance |
@@ -68,14 +68,14 @@ Top weights: AAPL 8.0%, GOOGL 7.02%, MSFT 6.76%, NVDA 6.67%, AMZN 5.78%, SPCX 4.
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 506 days, latest {'date': '2026-12-24', 'overnight': 2.74, '1_week': 2.85, '1_month': None, '3_month': 3.98}, OPR 2.75
 - News: 8 (fresh: True)
+  - [Sukuk] Anan Investment plans AED 935mln convertible sukuk issuance (zawya.com)
+  - [Banking] The Horn Of Africa States : The Quiet Rise Of Islamic Banking In The Region – OpEd (eurasiareview.com)
   - [Markets] Arab News | IsDB 2026 : Big - ticket infrastructure , new partnerships and a Baku milestone (arabnews.com)
   - [Markets] Historically red states develop federal partnership to combat Sharia law (foxnews.com)
   - [Markets] BB sets Murabahah rules , bars deal renewal on same goods (thedailystar.net)
   - [Takaful] DWIC 2026 : Wakalah fees can pose danger to takaful participants as model is subject to greed – IslamicFinance . de (islamicfinance.de)
   - [Banking] Islamic Development Bank approves $92.7m grid loan (dawn.com)
   - [Takaful] Takaful Malaysia appoints Azim Mithani as group CEO, Nor Azman to step down after five years (malaymail.com)
-  - [Markets] Türkiye, IsDB sign MoU on green industrialization, expanding co-op (dailysabah.com)
-  - [Banking] JS Bank gets approval to begin Islamic banking operations (dawn.com)
 
 ## Debug AE_sample
 ```
