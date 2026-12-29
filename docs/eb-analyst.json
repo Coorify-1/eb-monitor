@@ -1,53 +1,53 @@
 {
  "version": 1,
  "edition": {
-  "date": "2026-12-28",
-  "weekday": "Monday",
-  "mode": "weekahead",
-  "basedOn": "Friday's close (2026-12-25)"
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "mode": "daily",
+  "basedOn": "Monday's close (2026-12-28)"
  },
- "generated": "2026-12-28T11:46:38+00:00",
- "nextEdition": "2026-12-29T11:30:00+00:00",
- "writtenBy": "Gemini · gemini-flash-latest",
+ "generated": "2026-12-29T11:48:40+00:00",
+ "nextEdition": "2026-12-30T11:30:00+00:00",
+ "writtenBy": "Gemini · gemini-3-flash-preview",
  "override": false,
  "regime": {
   "id": "quiet",
   "label": "Quiet session",
-  "score": 0.17,
+  "score": 0.35,
   "members": []
  },
  "lead": {
   "type": "mover",
-  "id": "usdcny",
-  "label": "USD/CNY",
+  "id": "platinum",
+  "label": "Platinum",
   "assets": [
-   "usdcny",
-   "vix",
-   "eth"
+   "platinum",
+   "usdjpy",
+   "copper"
   ]
  },
  "text": {
-  "headline": "Dollar drops against yuan amid lull",
-  "tone": "Cross-asset markets steady as currency shifts lead reopening trade.",
+  "headline": "Platinum surges as industrial metals rally",
+  "tone": "Hard assets advanced while equities and digital currencies retreated.",
   "lead": [
-   "USD/CNY fell 0.4% to 6.6791 on the [[crypto|Crypto & Currencies]] board in the latest data, posting a sharp statistical break from quiet peers. Meanwhile, the [[islamic|EB Shariah US 100]] rose 0.6% in the latest session, alongside muted adjustments in the yen and franc.",
-   "Muted trading volume and thin macro participation governed positioning heading into the year-end reopen. Digital assets faced selective selling, pulling Bitcoin down 2.0% to $48,298 as broader asset classes preserved earlier equity gains.",
-   "USD/CNY holds a 0.4% decline over one week, leaving cross-asset desks tracking copper on the [[metals|Hard Assets Terminal]] for early growth cues. Unresponsive markets now face rising geopolitical headlines across the Taiwan Strait and Middle East diplomatic channels."
+   "Platinum surged 4.0% to $1,419 on the [[metals|Hard Assets Terminal]], marking its strongest session in a month. The [[islamic|EB Shariah US 100]] and US large caps both slipped 0.2% as the dollar gained against the yen.",
+   "Rising inflation expectations drove the rotation into industrial and precious metals. While Middle East tensions increased news volume, the 89% probability of a January Fed rate hike remains the primary catalyst. Silver gained 1.5% and copper rose 0.9%, tracking the broader move in hard assets.",
+   "Platinum has gained 8.0% over the last month, outperforming gold. Traders are monitoring the [[outlook|Market Outlook]] for a directional break as US 10-year yields hold at 5.04% in the latest data."
   ],
   "briefs": {
-   "markets": "US large caps rose 0.6% to 112.68 in the latest data on [[markets|Financial Markets]], while the VIX sank 9.6% to 15.68.",
-   "energy": "Brent crude settled at $93.05 after gaining 11.7% over the week on the [[energy|Energy Terminal]], while US natural gas dropped 9.7% to $2.70.",
-   "crypto": "Bitcoin slid 2.0% to $48,298 and Ether fell 2.7% to $1,536 on [[crypto|Crypto & Currencies]], while USD/CNY marked a sharp move to 6.6791.",
-   "metals": "Gold paused at $3,647 and copper held at $11,843/t on the [[metals|Hard Assets Terminal]], leaving the gold-silver ratio at 85.3.",
-   "estate": "The [[estate|Estate Index]] shows 61 of 69 housing markets rising, led by Moldova at +33.7%, while China's market contracted 6.3%.",
-   "corporate": "The [[corporate|Corporate Monitor]] indicates a neutral credit regime, with East West Bank achieving a top bank score of 73.",
-   "outlook": "The [[outlook|Market Outlook]] flags a risk-off regime for Q4 2026, even as cybersecurity gained 19.1% and semiconductors shed 23.7%.",
-   "islamic": "The [[islamic|EB Shariah US 100]] advanced 0.6% to 115.50 in the latest data, maintaining a 12.8% year-to-date gain over conventional equities."
+   "markets": "US large caps fell 0.2% to 112.40 on the [[markets|Financial Markets]] page as the VIX volatility index dropped 5.5% in the latest data.",
+   "energy": "US natural gas plunged 9.7% to $2.70 on the [[energy|Energy Terminal]] in the latest data, while Brent crude reached $93.05.",
+   "crypto": "Bitcoin fell 2.0% to $48,275 on the [[crypto|Crypto & Currencies]] board, while the dollar gained 0.4% against the yen to 162.57.",
+   "metals": "Platinum led the [[metals|Hard Assets Terminal]] with a 4.0% gain to $1,419, supported by a 1.5% rise in silver prices.",
+   "estate": "The [[estate|Estate Index]] shows global divergence, with Moldova rising 33.7% while China house prices fell 6.3% in the latest period.",
+   "corporate": "The [[corporate|Corporate Monitor]] identifies APA Corporation as a top performer with an EB Score of 86 amid low credit volatility.",
+   "outlook": "The [[outlook|Market Outlook]] notes a risk-off regime as semiconductors fell 25.1% this quarter despite a 2.9% monthly gain in world stocks.",
+   "islamic": "The [[islamic|EB Shariah US 100]] slipped 0.2% to 115.27, though its year-to-date return of 12.5% continues to outperform the broader market."
   },
   "watch": [
-   "Taiwan Strait news volume rose 3.17 times normal, but cross-asset pricing has yet to register regional semiconductor supply disruption risks.",
-   "Middle East diplomatic discussions between US and Iranian officials saw news volume climb 2.37 times normal without triggering fresh oil market moves.",
-   "European debt debates and ECB transition headlines accelerated to 2.09 times normal volume, positioning EUR/USD at 1.0695 ahead of upcoming policy tests."
+   "Middle East tensions following US attacks on Cuba have increased news volume 3.23x normal, though price action in safe havens remains contained for now.",
+   "The 89% probability of a January Fed rate hike continues to pressure equity valuations and drive volatility in the US Treasury curve.",
+   "US-China trade relations face fresh tests as tougher chip export controls and 2027 tariff adjustments enter the legislative pipeline."
   ]
  },
  "kpis": [
@@ -58,17 +58,17 @@
    "class": "equities",
    "page": "markets",
    "kind": "price",
-   "last": 112.6769,
-   "lastText": "112.68",
-   "d1": 0.56,
-   "d1Text": "+0.6%",
-   "w1Text": "+3.0%",
-   "m1Text": "+4.2%",
-   "z": 0.33,
+   "last": 112.4039,
+   "lastText": "112.40",
+   "d1": -0.242,
+   "d1Text": "−0.2%",
+   "w1Text": "+1.3%",
+   "m1Text": "+4.6%",
+   "z": -0.14,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   {
    "id": "us10y",
@@ -77,17 +77,17 @@
    "class": "rates",
    "page": "markets",
    "kind": "yield",
-   "last": 5.02,
-   "lastText": "5.02%",
-   "d1": 4.0,
-   "d1Text": "+4 bp",
-   "w1Text": "+16 bp",
-   "m1Text": "−10 bp",
-   "z": 0.69,
+   "last": 5.04,
+   "lastText": "5.04%",
+   "d1": 1.0,
+   "d1Text": "+1 bp",
+   "w1Text": "+14 bp",
+   "m1Text": "−3 bp",
+   "z": 0.17,
    "size": "quiet",
-   "asOf": "2026-12-21",
-   "stale": true,
-   "lagNote": "latest data: Dec 21"
+   "asOf": "2026-12-24",
+   "stale": false,
+   "lagNote": "latest data: Dec 24"
   },
   {
    "id": "brent",
@@ -115,15 +115,15 @@
    "class": "metals",
    "page": "metals",
    "kind": "price",
-   "last": 3646.7,
-   "lastText": "$3,647",
-   "d1": 0.0,
-   "d1Text": "0.00%",
-   "w1Text": "−1.8%",
-   "m1Text": "+2.2%",
-   "z": 0.0,
+   "last": 3602.5,
+   "lastText": "$3,602",
+   "d1": -0.017,
+   "d1Text": "−0.02%",
+   "w1Text": "−0.9%",
+   "m1Text": "−1.0%",
+   "z": -0.01,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   },
@@ -134,17 +134,17 @@
    "class": "fx",
    "page": "crypto",
    "kind": "price",
-   "last": 1.0695,
-   "lastText": "1.0695",
-   "d1": 0.158,
-   "d1Text": "+0.2%",
-   "w1Text": "−0.1%",
-   "m1Text": "−2.2%",
-   "z": 0.48,
+   "last": 1.0677,
+   "lastText": "1.0677",
+   "d1": -0.168,
+   "d1Text": "−0.2%",
+   "w1Text": "−0.3%",
+   "m1Text": "−2.7%",
+   "z": -0.51,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   {
    "id": "btc",
@@ -153,15 +153,15 @@
    "class": "crypto",
    "page": "crypto",
    "kind": "price",
-   "last": 48297.65,
-   "lastText": "$48,298",
-   "d1": -2.039,
+   "last": 48275.3151,
+   "lastText": "$48,275",
+   "d1": -1.954,
    "d1Text": "−2.0%",
-   "w1Text": "+0.6%",
-   "m1Text": "+4.1%",
-   "z": -0.54,
+   "w1Text": "+2.7%",
+   "m1Text": "+1.8%",
+   "z": -0.52,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   }
@@ -171,8 +171,8 @@
    "id": "us_eq",
    "name": "US large caps (EB US 100)",
    "class": "equities",
-   "z": 0.33,
-   "text": "+0.6%",
+   "z": -0.14,
+   "text": "−0.2%",
    "page": "markets",
    "stale": false
   },
@@ -180,8 +180,8 @@
    "id": "vix",
    "name": "VIX volatility index",
    "class": "equities",
-   "z": -0.75,
-   "text": "−9.6%",
+   "z": -0.43,
+   "text": "−5.5%",
    "page": "markets",
    "stale": false
   },
@@ -192,25 +192,25 @@
    "z": -0.16,
    "text": "−1 bp",
    "page": "markets",
-   "stale": true
+   "stale": false
   },
   {
    "id": "us10y",
    "name": "US 10-year yield",
    "class": "rates",
-   "z": 0.69,
-   "text": "+4 bp",
+   "z": 0.17,
+   "text": "+1 bp",
    "page": "markets",
-   "stale": true
+   "stale": false
   },
   {
    "id": "us30y",
    "name": "US 30-year yield",
    "class": "rates",
-   "z": 0.77,
-   "text": "+4 bp",
+   "z": 0.2,
+   "text": "+1 bp",
    "page": "markets",
-   "stale": true
+   "stale": false
   },
   {
    "id": "brent",
@@ -234,8 +234,8 @@
    "id": "gold",
    "name": "Gold",
    "class": "metals",
-   "z": 0.0,
-   "text": "0.00%",
+   "z": -0.01,
+   "text": "−0.02%",
    "page": "metals",
    "stale": false
   },
@@ -243,8 +243,8 @@
    "id": "silver",
    "name": "Silver",
    "class": "metals",
-   "z": 0.0,
-   "text": "0.00%",
+   "z": 0.5,
+   "text": "+1.5%",
    "page": "metals",
    "stale": false
   },
@@ -252,8 +252,8 @@
    "id": "copper",
    "name": "Copper",
    "class": "metals",
-   "z": -0.1,
-   "text": "−0.1%",
+   "z": 0.7,
+   "text": "+0.9%",
    "page": "metals",
    "stale": false
   },
@@ -261,8 +261,8 @@
    "id": "eurusd",
    "name": "EUR/USD",
    "class": "fx",
-   "z": 0.48,
-   "text": "+0.2%",
+   "z": -0.51,
+   "text": "−0.2%",
    "page": "crypto",
    "stale": false
   },
@@ -270,8 +270,8 @@
    "id": "usdjpy",
    "name": "USD/JPY",
    "class": "fx",
-   "z": 0.39,
-   "text": "+0.1%",
+   "z": 1.27,
+   "text": "+0.4%",
    "page": "crypto",
    "stale": false
   },
@@ -279,7 +279,7 @@
    "id": "btc",
    "name": "Bitcoin",
    "class": "crypto",
-   "z": -0.54,
+   "z": -0.52,
    "text": "−2.0%",
    "page": "crypto",
    "stale": false
@@ -288,8 +288,8 @@
    "id": "eth",
    "name": "Ether",
    "class": "crypto",
-   "z": -0.7,
-   "text": "−2.7%",
+   "z": -0.49,
+   "text": "−1.8%",
    "page": "crypto",
    "stale": false
   }
@@ -298,202 +298,202 @@
   "title": "One month in context",
   "series": [
    {
-    "id": "usdcny",
-    "name": "USD/CNY",
+    "id": "platinum",
+    "name": "Platinum",
     "unit": "%",
-    "page": "crypto",
+    "page": "metals",
     "points": [
      [
-      "2026-11-24",
-      0.0
-     ],
-     [
       "2026-11-25",
-      0.17
-     ],
-     [
-      "2026-11-26",
-      -0.06
+      0.0
      ],
      [
       "2026-11-27",
-      -0.15
+      5.84
      ],
      [
       "2026-11-30",
-      -0.18
+      4.73
      ],
      [
       "2026-12-01",
-      0.0
+      4.3
      ],
      [
       "2026-12-02",
-      -0.06
+      6.53
      ],
      [
       "2026-12-03",
-      -0.09
+      9.13
      ],
      [
       "2026-12-04",
-      0.09
+      8.84
      ],
      [
       "2026-12-07",
-      0.02
+      8.35
      ],
      [
       "2026-12-08",
-      0.14
+      7.09
      ],
      [
       "2026-12-09",
-      0.15
+      9.2
      ],
      [
       "2026-12-10",
-      0.12
+      4.98
      ],
      [
       "2026-12-11",
-      0.24
+      3.77
      ],
      [
       "2026-12-14",
-      0.41
+      1.88
      ],
      [
       "2026-12-15",
-      0.51
+      5.17
      ],
      [
       "2026-12-16",
-      0.71
+      1.4
      ],
      [
       "2026-12-17",
-      0.61
+      6.32
      ],
      [
       "2026-12-18",
-      0.59
+      6.42
      ],
      [
       "2026-12-21",
-      0.6
+      6.03
      ],
      [
       "2026-12-22",
-      0.63
+      5.04
      ],
      [
       "2026-12-23",
-      0.58
+      8.26
      ],
      [
       "2026-12-24",
-      0.22
+      11.08
+     ],
+     [
+      "2026-12-28",
+      10.16
+     ],
+     [
+      "2026-12-29",
+      14.26
      ]
     ]
    },
    {
-    "id": "vix",
-    "name": "VIX volatility index",
+    "id": "usdjpy",
+    "name": "USD/JPY",
     "unit": "%",
-    "page": "markets",
+    "page": "crypto",
     "points": [
      [
-      "2026-11-23",
+      "2026-11-25",
       0.0
      ],
      [
-      "2026-11-24",
-      -0.98
-     ],
-     [
-      "2026-11-25",
-      6.27
-     ],
-     [
       "2026-11-26",
-      0.68
+      -0.04
      ],
      [
       "2026-11-27",
-      -10.74
+      0.14
      ],
      [
       "2026-11-30",
-      -17.92
+      0.2
      ],
      [
       "2026-12-01",
-      -28.32
+      0.35
      ],
      [
       "2026-12-02",
-      -31.59
+      1.28
      ],
      [
       "2026-12-03",
-      -30.65
+      0.65
      ],
      [
       "2026-12-04",
-      -18.6
+      1.09
      ],
      [
       "2026-12-07",
-      -12.62
+      0.7
      ],
      [
       "2026-12-08",
-      -17.99
+      0.84
      ],
      [
       "2026-12-09",
-      -22.13
+      1.17
      ],
      [
       "2026-12-10",
-      -1.47
+      1.18
      ],
      [
       "2026-12-11",
-      -12.66
+      1.18
      ],
      [
       "2026-12-14",
-      -7.55
+      1.6
      ],
      [
       "2026-12-15",
-      -4.58
+      1.71
      ],
      [
       "2026-12-16",
-      -10.71
+      1.69
      ],
      [
       "2026-12-17",
-      -23.44
+      1.17
      ],
      [
       "2026-12-18",
-      -34.67
+      1.37
      ],
      [
       "2026-12-21",
-      -36.14
+      1.44
      ],
      [
       "2026-12-22",
-      -34.82
+      1.48
      ],
      [
       "2026-12-23",
-      -41.1
+      1.53
+     ],
+     [
+      "2026-12-24",
+      1.65
+     ],
+     [
+      "2026-12-28",
+      2.04
      ]
     ]
    }
@@ -505,34 +505,36 @@
    "id": "middle_east",
    "label": "Middle East tensions",
    "status": "news_only",
-   "spike": 2.37,
+   "spike": 3.23,
    "direction": null,
    "consistent": [],
-   "against": [],
+   "against": [
+    "usdjpy"
+   ],
    "headlines": [
     {
-     "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wRDFZaXFaUVhmODB3NHFGZ0RjS0FsY3padTBtTUpkQ1pfRE9TM3Z1dzlOejBXSDl1RW4xNXFqLUVpX2hma055cGM2c2VEMktyajdSaXFfaEUyV0FWZ3R3RDE4WEdzZkxNTFdpUkZ4b0ZMQQ?oc=5",
-     "source": "Axios",
-     "date": "2026-12-27"
+     "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1c?oc=5",
+     "source": "Al Jazeera",
+     "date": "2026-12-29"
     },
     {
-     "title": "IDF at Odds With Defense Minister Lieberman Over Push for Israel Missile Force",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWHcwSFMwbnVORkVkMF80TU5CMV9FdWhKUFR3MHA1bGxHVVQtNHJpRUdweS01a0ozWk1nbXhRNk5xNXNLRTd3b0J6S1JVblFtOExKbUl0VEZSOHlnam9QRl94T2dOY2xYNGg1VENBcU1fNU9GQmx4WWJORzRheTNrV3l0T2xMWVdWV2p5cU94RW92ZGVnNUczVjRRbEZvX3JtRDE0UlhwOU51ZTkxMy10T21XV2FiYjV0MGJnY19lci1jNjA1YkU0WnVMYVgtQ1J3UXJfUktBTFRwcjRtZTVHSkwyQnMzNEcyaWZNQnJ2enZIUE81WllvSzJSaTNRbU9OM0pFTnF6VldRVWxwZ0VOUEFzYzJNV1dnb05ZZ2lnTE5zWXFV?oc=5",
+     "title": "Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU0tjTVBuWXdxTGE4eGxyaGcwWEQ3MjFDaXRGSG5pWEtiWk85YzMzZ2EyaVJoN1ZGZDl1djRVUHpfcmRkVlUtVlRkSVFnQnc5NTh1U2JBVWpUS3N5dEVCUDllaEJNSFhFNUpqZDdrNVFZU1UtT2FBbnBuUTQ0eWZ1WUgtOHJ2OUIweFdWUlBjZTItbVBFRGdqeXZoTXBZTHplOG1JdmRpQmpCeGt3NzRTdzEySDJsVzRLaVFvRkQ0QXljT2NkaUVaOE03V2VPQ2pnNG9ZdFhZeEpEOWpicXdNUkxOZFVyS1FqeXhIbEJsREtocnAtOFAwWW5pRkdYekUxblVBMS16bngtSWZt?oc=5",
      "source": "Haaretz",
-     "date": "2026-12-28"
+     "date": "2026-12-29"
     },
     {
-     "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-28"
+     "title": "Iran Update, December 28, 2026",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3RPV00waTVMY1NtLS1IYzNWWmtrR1BMWExqX2JjUTRRSmhtQWwwSFdibHBTcTdBOU42czA1RG4xaHRSQ3NXQ3ZERDhsdG5ldnZoX25tRzdDS2Q4MTdNSENGVVppMF9sNzNBOTVMNzYyc245NHg3T0NTS0NJMGFhaERsT0xtQQ?oc=5",
+     "source": "Institute for the Study of War",
+     "date": "2026-12-29"
     },
     {
-     "title": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JTjdLSE1rMlNfV29rUTh0bmZ3WklMTmFsVmVaeGtoM2c0QjdmTDYwbVJNdFVkd1JlWmhOWm9KaU1CRXVxaTVmcFBGOW9OYm1kazRKdFBVNWtFdm81cFhjZ0JXQ1NhTWZRalR2UmlUNDN6S2ltZmtOb9IBfkFVX3lxTE9iUGlSbl9fLVFCeEdnSUNyY01uX3RzdV9lekEzY25WTnkxWVNxRUl3bFFaZXl3Rm1TMHNvaGpKbWxQVERPR1F6OUdpVjNGam1nUGwtbkYtQjFFT0xZTENJckx2cER6a3BWejBhV0J4Znl0WHRRWmhrYkdzbXVodw?oc=5",
-     "source": "CNBC",
-     "date": "2026-12-28"
+     "title": "Will Washington Strike Iran Again?",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wQ0xxUURqUlRwanp0VkYyY2pybTZMVVhGbEd5ay1QWkNRNVozZjBTOVlTYVo5ZHBrRV9qUFlRd0RNZmFaaTcyamNVOUFPdklFMXVKbDEwSlNDUzNremY5dTNfZFk1d3VGVTg2amlfMEhPQV9ITWdV?oc=5",
+     "source": "Middle East Forum",
+     "date": "2026-12-29"
     }
    ],
    "newsSource": "GDELT"
@@ -541,7 +543,7 @@
    "id": "russia_ukraine",
    "label": "Russia–Ukraine war",
    "status": "news_only",
-   "spike": 1.81,
+   "spike": 2.53,
    "direction": null,
    "consistent": [],
    "against": [],
@@ -553,22 +555,22 @@
      "date": "2026-12-28"
     },
     {
+     "title": "Russian Offensive Campaign Assessment, December 28, 2026",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRXJFRndSaVdzeWFHRUJlLTFVeDZHWVVPMENHaDgzaHZFNjRqdktaU3YxSU9BN2h4MUU0V3Y0Ny1KcGdpR3A5dHBBUnBHSHRQY3BRV3FNRTRFN21JZmFnMW80dlljM2lQdXZiRGQ0VGw4aFVra1Z6S1hOdGNheHNyei15TlR2eWZTd1R1c0c5LUhuNzVlcU5nNlIzWQ?oc=5",
+     "source": "Critical Threats",
+     "date": "2026-12-28"
+    },
+    {
      "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
      "source": "Reuters",
      "date": "2026-12-28"
     },
     {
-     "title": "Russian attacks kill at least 13 across Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "Russia rejects permanent ceasefire in Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ELUVyZy1oUjIyWXhKOW1LUU9XS1J0WWNTeEcyZVdvNXJzWnBneFZxV3pyS1Bvbk96TFRMT1NTMEJEY2lJQW43OVFVdXROTlZCLVg4N1FPVkw?oc=5",
-     "source": "chinadailyhk",
-     "date": "2026-12-28"
+     "title": "Steel under attack: how russia is trying to break Ukraine’s economy – The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXVtZGZDVnpXck12TjV3Y2toV0M3NW1GYXJlekFaWVppRF9VUjI5TXZKc2t1Ymh6bUtTcWZMeXUwQnBHR2l4SmNja0J5aHlfeXFzLU1WLU14dE9ia1pTOXBhbmxKWndUTXppUldRWDNxQkM1a3ZVZmlxSVBpSjNKTVo3eTF0U1hHeHU2VkJVUG5ST08zT29uaFFid3ZublVJLUpfN0tzSkZteEkzVnMwR1NYUXFaWTNjRnFzbXpFM3hfMDNUUlFr?oc=5",
+     "source": "Metinvest Holding",
+     "date": "2026-12-29"
     }
    ],
    "newsSource": "GDELT"
@@ -576,62 +578,50 @@
   {
    "id": "us_china",
    "label": "US–China trade and tariffs",
-   "status": "quiet",
-   "spike": null,
-   "direction": null,
-   "consistent": [],
-   "against": [
-    "usdcny"
-   ],
-   "headlines": [
-    {
-     "title": "The Real Story Behind the Nvidia Chip Scandal",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlNVaS1PTEp3djdPa1lna3VkS19iR0RQMElWb21WTDZldEtmQ2NlQ3N6eDlXbkRGN2FXQUNZVm8ycGZ0SW5mTmUzZzFWMkFPNERvcW1OUC0yUVZ6XzdxbmNLckRvbFFtdTBsSTVWQmJTRmVCTmp4cG9vRl95T3dtSHduSHJsTFV3eWlj?oc=5",
-     "source": "Washington Monthly",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-     "source": "BBC",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Donald Trump says China export controls bill will become law without his signature",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5",
-     "source": "Financial Times",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "Trump calls Taiwan part of China, refuses to sign chip export controls bill",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjU2XzlrQUdyTkF6Nnh1eW5fdDRWSDBKajQtejlxM2dwWTRGa202eU5CVzM2SVB4ajMzdW8yWGxuRmVralZCbHFueThkSE5QOVJ1UVViUV9TR0FGSy1KM0VKcVVvdjVXc18tdmNBbEVRSFZmMjd5V255aHN5aVBRUEluOHQ2ZnFoQk8tUUp0WWxVa0JPeEpMYUZKQnZtc0ZpSUZGbENnLWxMcFV6OF80Q1cxZm5PRktK?oc=5",
-     "source": "Türkiye Today",
-     "date": "2026-12-28"
-    }
-   ],
-   "newsSource": null
-  },
-  {
-   "id": "taiwan",
-   "label": "Taiwan Strait",
    "status": "news_only",
-   "spike": 3.17,
+   "spike": 1.97,
    "direction": null,
    "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "Trump calls Taiwan part of China in social media post",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-28"
+     "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdm40YnU2UlJCcGhDRTRJTm5MX2JmRlVsT1BPdElRd1BRR0V4NEZmXzJiaS0wSmEzQ1ZHOHJYUlMwdkVDQm1MaDB6ak1VRVZSNFpmVUx3TUlKbkxyTk1GamZ4OXJsRjMwckJqeGljaG5TRTRVa3R6TUxsNTVqazFhTkVRUQ?oc=5",
+     "source": "NPR",
+     "date": "2026-12-29"
     },
     {
-     "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-     "source": "WSJ",
-     "date": "2026-12-28"
+     "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+     "source": "CNBC",
+     "date": "2026-12-29"
     },
+    {
+     "title": "China 2027 Tariff Adjustments and What They Mean for Inudustry",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdjhNQ0p2TE1WRG9OcXZ0Nl9DYzBMVktEbmpUZ3B3TnF3Y1AzeUFheFZyY3dvNlBuazhBWXNqRUVhX0p2NUtFVWo0ZW9wTl9WSG5LYlVYN2NzbDN0X3ZvSTNvYV9DSXdRU0VzcC1URGR0QmYybDBicmlJSDN0OFEwNnV4Qnd6MW44cV92UHpFZ1pKeklPSXRvbjUwOGppWUVKbjBNcVJjc3Y5ME9KMmNHVGY0SGRxaDRWR0JCVVhWWEZqZ0c1Y3c?oc=5",
+     "source": "China Briefing",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Trump, Xi Jinping, and the Fight over U.S. Chip Export Controls",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkVfTng0Tk0yZjRUZ2tMd0cxMzIzdlNfcTBLMmI1QXJiNm41eDluRHBhNS1lZVhzXzJvcFNnbkVOdEd2NDFULXN6cVo4cE5KS0ZZM2RwV3RjT21jNHEyZ1hMa083ZVRIV1FwZ3lEYXVRYVhhQkl6eXl0dDVsOXdMRUJIdDg5TWc3QURuWFhxYVEwb00?oc=5",
+     "source": "National Review",
+     "date": "2026-12-29"
+    }
+   ],
+   "newsSource": "GDELT"
+  },
+  {
+   "id": "taiwan",
+   "label": "Taiwan Strait",
+   "status": "quiet",
+   "spike": null,
+   "direction": null,
+   "consistent": [],
+   "against": [
+    "usdjpy"
+   ],
+   "headlines": [
     {
      "title": "Taiwan Rejects Trump’s Claim That Island Is Part of China",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
@@ -639,13 +629,25 @@
      "date": "2026-12-28"
     },
     {
-     "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1FQNGtFOXpFaFQ3ZWFQTjNFM0lKd1RrMVdCcVdpdWtUU3A2dWFCWmV4M0RJNUk5cWlnZzBkekRRU1hYSTBmcVFFSEtVNzA4WTNBSGRpbkJ1WHdSMmVXMk9PZUlSclFXOXJ1R0RCZl9yUGVTbkFzeWlLTXRXOHFUNFdDeE5ULW9ybzN2U01zTFlUa3NVWWJWM19QWWk2aFNWSzhURkpvTjJUUEVwaFZXSVV3Q0bSAboBQVVfeXFMTUZhZDcyZmcyMC0wZTZvMXY4bE9CR05IMUpvTTRZTkswcHc3YkhOVmRmaXVGNXYzel9RWTdEZ1RFbk9EMVhVQ2swWEFrQWxuWnA4VWM3MTNxaEhwQ2xoNkJ0TjczMWZzYVRSQXFlZGJVamw3X1ZVOUdZS2doLWxhM0J0Qmw5MGxkaE56cl9KRmM3S3hLenlZQVh5Z040M1NOaks3em1NeGstb29tOE01UXdsblR2aXF5aU13?oc=5",
-     "source": "Al Jazeera",
+     "title": "Trump calls Taiwan part of China and is met with pushback by the island",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVN0UjE5aGptX3lmV1JlU0dkSW5pWVZQNGQtMXp5UVR1ei0yY1pub0d3NzlobnJUMmV0VFR6cVE4VU91VkVQYVNObFl2Um9tNHl0eFp6QWFXZWZRd29KejdHMDlZWUIwTFJ4cGtkeVJ3OWl3YTNXcGExd3RvVjBXZUI1b3RyM0hadlI4a0c1ZWlDVDVkTjdydG9UNWpSVTZVeXc?oc=5",
+     "source": "NBC News",
      "date": "2026-12-28"
+    },
+    {
+     "title": "Analysis: Do Trump’s Cuba strikes send a message to China on Taiwan?",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
+     "source": "CNN",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Taiwan admonishes Trump for reference to island as part of China",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmNfSzBzbHM4TnB1WHdpdHFyYkFqSzNlRFVRdy1UdWpfdVdjVFgxVXdHeE9OMmxXYVktUnQwT0kyQ0dlcWJ5RWx1NFpnOHBQQ0pUOVlXejhQOHh6b3NzWlJ2ZDlxVlNwQXlIYk5DZlJXYllWMm5qWm5MVXZZWnZuNVBVTS00czZwV1lYaWVNOHgwRUVUWkpNckNiT0Fqbm1Fb0I1M0twUWd3QmlsR2RJOHFhVUE?oc=5",
+     "source": "The Washington Post",
+     "date": "2026-12-29"
     }
    ],
-   "newsSource": "GDELT"
+   "newsSource": null
   },
   {
    "id": "opec",
@@ -657,27 +659,27 @@
    "against": [],
    "headlines": [
     {
-     "title": "OPEC Monthly Oil Market Report, December 2026",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
-     "source": "Seeking Alpha",
+     "title": "UAE’s Post‑OPEC Expansion Push to Lift Oil Output Above 5 million Bpd Next year, IEA Says",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVhWV0dBMjNucnZ6RkhPZWhhZnNBZWVpZXN4WGdoUkFGYkEwODRnYUNqRlZ5LUxqcGp3VnBlelBFLXVhMTY4YlNBZVRvY1JPMERKeTEyazZqTkpnLXhxbVRfOHgtWnptakdkcmpaN2FYd2I5WGhxMnhBclp1VzVGTWxjOU1oSVdiU3hnWGQ5RjZEMHdMZy1qaUVRamN6bEVralBYLU9NUGFnVlBhZk4zaDB6TXA3dmtRTXc?oc=5",
+     "source": "EnergyNow.com",
      "date": "2026-12-28"
     },
     {
-     "title": "Saudi Leads Jump in OPEC+ Oil Output in September, Despite Iran War Disruption",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYTJNZmREVk1FT3ZFQUI2eVA2ek9QREx4OTRhZmIwWlZHMEE3Sk9haUJLeFhkZDgwSUNBOWU3ek9ud3RMck5pSjlFMHNHR0JuRW1jYkItMEpKU05SN3V2aDkxdjdNMG1jU0dEcWZvQlNkVlliUndIbTBSaFZlQmNCZkt3Q0NMVld5QzV0X0NPV3k3c0x0b2JzMGxwZllmQ3FLanUwT1hxX1JqaGs?oc=5",
-     "source": "EnergyNow.com",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXgwMURDMkU1QjZFZWtSWHJiT3VlWkV0Y2VzUlppOTZtRFJkSHpkalVMVlZ1d1lISGJSM1M4ZXRmMVJqdkJraUR0LXM4VHNoY1JwSXU4cVNYSXBGZDhtczBuSmZ5M05NUzRxS0I0M2xGQ3pHOEtUUjdsZFEyTW1wd0ozVm1HNW5mcnF6SUVEVHFycGZKY19HZnl5ajFienJiay1DQ2szS19HQUlfSlZZatIBtgFBVV95cUxQTmpuckt2Qk5Ua1hEeFlhQ3BYdElCblVJQ3hHT3RUblBGT0lCSVJZSHJ1OWE1Q2FpNHQ4eUE0NXFfMlpzQThsXzJpNUQ0Ujg2WVZDSW9uU3c4RHBLamJGX2JKRVFNTF92ZUZ2SDZTTDZxRVc0TmEwSWpWRUZZMWVkSEtiYVFOWWo1YjR4c0NjT0wwNHZOeUtTRWhnTFU3dTFWbWQxaHRQaEdnSEVaOG1hUWlBVG5SUQ?oc=5",
+     "title": "Why Iraq Won't Leave OPEC in 2027",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcnR5LVp1c0ZRUTJseUp0TlJ2UVpIMDU4S1RocExyQi10MkpHTEtwVHBTT1VYSHo4Y2lsWllLZ1FBS01Vb3d1eS12eVZ1WnUyelhXMGtKNmx1VGo5OVhaU1FmV1N2Q2lhWDU4NTlTdjJyRldKX1FIWE9WZlVHLUpnWNIBhgFBVV95cUxPbE9PRk5RZEZScmljc1Q5REExbXVLdEFsRGJRRldQd3lTenItUkFsTGk5dXdoVGRQdk1OeFNIMFBpMFppWlhUcWVhOHBTN2RsWkFRWXFvOTYzSFMxVU15ZzRYdkVmRnFWd1NEODEzT0pUZVlnVFExZGVmZUZwSjNoUG9SYnZYZw?oc=5",
      "source": "Crude Oil Prices Today | OilPrice.com",
      "date": "2026-12-28"
     },
     {
-     "title": "OPEC chief to attend Baghdad Energy Investment Forum",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN09fZEY0V3FLTVJsalB4VXc1RXAzRFFXSUlCbUxBT0cxWkVpRHZzRzNPT3lDMDByMEI1aTVoSjUtckhON1NQa2JtaElmSEJ5b3YzdjdCSUo2QlI1ekhnMGVraG9PRHRTYlFXUE16cVpRUlhQYzdPMHhSZHc3ZTJxcGZQaDh3NklfelBJSw?oc=5",
-     "source": "IraqiNews",
+     "title": "Iraq’s OPEC Exit Threat Runs Into a $28 Billion Budget Gap",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNhaWRFQkJxN2dDeDJUSEpibDhCeFZkWWg2QUcyRUVTR3hyLTFGVnZqbERJTW1XT3p6RlZYLWducF9NRmtHR0t2Wk9heXlKMnFnLWc0c3E3eElTc29fTURsMWk3UHFpMTNhcDdEdEt1bWtqZVJrQ0RKT0VPd1pvaEl4THI3YXg3cHQ4?oc=5",
+     "source": "PrimeXBT",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "OPEC Monthly Oil Market Report, December 2026",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
+     "source": "Seeking Alpha",
      "date": "2026-12-28"
     }
    ],
@@ -687,109 +689,109 @@
    "id": "fed",
    "label": "Federal Reserve policy",
    "status": "quiet",
-   "spike": null,
-   "direction": "a more dovish Fed",
+   "spike": 0.73,
+   "direction": "a more hawkish Fed",
    "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "Firm dollar, Fed rate hike bets keep gold under pressure",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-     "source": "CNBC",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSV9UZGE4ZW85T2pKVmFld1lIcTVJSGNJakc4azUxZzB4WHdMUVlsVVJuS0E1XzdNUG5HekZZYkhlNV90Mi1LZXVzdG15aUF3U3NKcHJ3YUE1cFpBMmJPR2QydXJMcE5mdFktMVBYTkFXRHd2V09TQVFRZFhYYXYwZWVYbGswa3NBSm5sLVczeW9XSXJLYVVPOTlfMXJLVWNLcnNOekF3S1ZXOU5pdVBQOS1n?oc=5",
+     "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
      "source": "Anadolu Ajansı",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Fed Rate Hike Could Raise the Cost of Holiday Card Debt",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1p6NDI3cFlmV0l2QXRfa0VzVFNJMTkyb2ZUNXBQWGJVaWl3UmtDU2FfSUwzeHVzUnFBR09CaEdaamstVGc1aGNOMXQ0OGw2NTU0Q1NqclNLUUJPZklwb2pVdFlxV1E4QWE4QVJYaTU5czVzNktEUWpYRFN4bE1zR1R4djZCTkpQVFh4d0w5NTV3RFU0aGlacDV3?oc=5",
+     "source": "ACA International",
      "date": "2026-12-28"
     },
     {
-     "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnRsTVFJQmx5V1pwY1gySlhnT0dzWmx3SnVpcmlZdkdxS181UEJQYV9sZWdoV1NIVzBqYVh1ZFJ1ZHkyWnhmNXg2QW5LLVJOdV8yRVdmSWxQelpiT3BOMk1nZjRxMnBES21NdFMwLWdWdGJBS0xqV1NwY1hrcFNrQ3IwcENHVFIwQnZvTG9hR1FJNUtYcnhESzlzWDRYSWU5SURObg?oc=5",
-     "source": "Morningstar",
+     "title": "Firm dollar and Fed rate hike bets pressure gold",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEFiRFdfUk9MSExNUWNXSzRNbUZaVWJUVUMzZkZtcnZ0Z0hJcGQwOXZaSVVGU1FZd095SGpvZ3JaZTVKZmtYMlgzd3Fnak9sVE5pV2otRS13WmtiekNkS0ZUOGFlUHRxeFhsYUl0RUJ4Z1RMWFc4U3g4VXlFUWEyRnpHdUFMU1RwYWp0a20xYzFVMHhL?oc=5",
+     "source": "Arab News",
      "date": "2026-12-28"
+    },
+    {
+     "title": "Will Trump Bomb the Federal Reserve?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFWVdsTk01UDlKU1pLVU4wQkI5VExUNkU1c2pRZzZMNktDbFJBMXZhUkZ5cm1KNGVaa0hFNnY2WkhxZGNlVTEwb0x5TjcxVkU3bVpUUTdtdElNYlh0V3h6Q0E4QmhjbnF5WjRxZWI2OGI1RW9ZU1VqdGV3?oc=5",
+     "source": "Paul Krugman | Substack",
+     "date": "2026-12-29"
     }
    ],
-   "newsSource": null
+   "newsSource": "GDELT"
   },
   {
    "id": "us_inflation",
    "label": "US inflation data",
-   "status": "quiet",
-   "spike": null,
-   "direction": "cooler inflation",
+   "status": "news_only",
+   "spike": 1.82,
+   "direction": "hotter inflation",
    "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
-     "source": "Forex.com",
-     "date": "2026-12-28"
+     "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQy0xNWxvU2F6dVJDazJmWmI4b1FyYjM5U215SmhWVG5LTDdPLUk3a0VNZ2J0VkhJSTNNenhyc2o1b21FRDduOS01SkhsbTVZbDRiSzNPSUtqUEZUM3JJQkZqWndpaXNuQ3BJMmxHdWhpYkxaajRjWlVMMEphbFE?oc=5",
+     "source": "The Guardian",
+     "date": "2026-12-29"
     },
     {
-     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-     "source": "CNBC",
-     "date": "2026-12-28"
+     "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5",
+     "source": "Bloomberg",
+     "date": "2026-12-29"
     },
     {
-     "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdOTmxDYl9qelFMMmtqRlNtSXlzQW8wVlNQTER2TlA2X1pTU2xnMXZhaHVYQmFYQzROVXBEVWoxQkFPbU9Vb0lPSGI4Q1gzd21zclMxcGZReDZTR1hPZnFBU2NweUN6SzhDTk1nRUZLLVYyc2JRWkxZWnVCNWJhQ21XcVFFQmVlRmpHMzVZVURmUF9FamZGblJVRHJwQW5ERWJ4N3pZRlBwQnPSAbABQVVfeXFMUElsWWFHOWpqX2g0UGhRWkk4czk4US1oYjZVaU5rWGFWa0dmcXNrVktCS2xNaVFoeE90ZXo0bEx0WmdTdGkxMURHVS11cjFLbXUzeUVwY3dYSFVPNEdzRllJMW1Xa05kd1BzQk84ODJtVFBKVzBUTnFOOE51UmFZdFVYblZfLU1yUFVzaWlpMjJaRjdnMENIVXV2LThrYWRjb09jMV9ldW1GM1FaMnplUVM?oc=5",
-     "source": "Al Jazeera",
-     "date": "2026-12-27"
+     "title": "Oil prices climb towards US$90 as inflation concerns linger heading into 2027",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXNCTnZlbGJlc1FvYzdaQnVZb0JhczNVbDBsd0tSOHd6TjhiUE1GYWQ3RVNFaWZ0RXJsd0VQZExKTmp0YXpPWXk1R2dIOXZjc2l4RUVGYWUxTTk0dzJ0WG8tc2xBSXlOcy1NV3VUNW5VWXpDa21SU19CMkw4aVU2cnln?oc=5",
+     "source": "Yahoo Finance Australia",
+     "date": "2026-12-29"
     },
     {
-     "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
-     "source": "Newsweek",
-     "date": "2026-12-28"
+     "title": "GBP/USD, DAX Forecast: Two trades to watch",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5",
+     "source": "www.stonex.com",
+     "date": "2026-12-29"
     }
    ],
-   "newsSource": null
+   "newsSource": "GDELT"
   },
   {
    "id": "us_fiscal",
    "label": "US budget and debt",
-   "status": "news_only",
-   "spike": 2.09,
+   "status": "quiet",
+   "spike": null,
    "direction": null,
    "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "Caregiving will add to Social Security’s funding woes as depopulation leave millions without family",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2F3dDVMNXJaX1VZeDhjRHV6d0V4eGI3R28tN1FIVzVnRnhnNGdPZUdwWFNtb0VIVmJhcm1BTTZFa21Db2pOckVlQ0NaNm5FNjdXMExnY3NhSkdtRzZSYUdyYWVLWWNXUlkzdDRYUE5raHExaWcyNFltYkxUMWVZTkhqWExBbUhDSHJwMzRKMC02elo0RXlyVTBCYXZ6RmllSkVaUDhNcXhXWDdxTlNMd241Qzd4eTli?oc=5",
-     "source": "Fortune",
-     "date": "2026-12-27"
-    },
-    {
-     "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVGN6bHdYUFJZZEFHcFE0NFlMUXFWdlFER1ZjY3l4M0p6OGJZRlJuaVJkNTAzSG1YXy1hMWtyN1VQZ3VqN1FHd3hqdi1seFJvMzN3V2JvT1lxaWxfN09pSEllUGhncGlpaWxUU0FfSnNPaG94Y1JLajdfaF8wbzdhZ21fa3hFQ1czRVRBN2xfTmVXNVlOdGtoc0NfdWRZRTVIZ0RqLUI4bGhxTlJ0TEtzbmhBMXZBQjdQeU5Bd240NllnV0t1bk03YURsU1BUUQ?oc=5",
-     "source": "PBS",
-     "date": "2026-12-26"
-    },
-    {
-     "title": "Belarus’s Foreign Trade Deficit in Goods and Services Falls by 18.4% in January-October",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1RNXVVYURFRnN5cFUzMVBaa3Zrd1hITEMtQ1FZUVUtRXNKdG5jLXZXZm1VbW4xblI3RHB6bWZlRU1sM2JjT3RLUTFDcjlvekdyTDJwOWg3eTFfSFdNYTVlVVpTaVhRMEtRcmlCemxzVnJyVHdFNWtkemhhbV9mNGNSTVdPd05TN2dReWVSRnF2dmoyQVh5QlFjZHlCT3RFRFhkMlpGenNYS29hNkxr0gG0AUFVX3lxTE5Sa3k1QVVKWXRmcnZiQ2dtejg3d0dEU3kwNjVoRzc5cTdfQThJVmNYeTlsOUphUUNFVTRvZXROWmZoY0hXMFduQ0RqbThCLU9aSUlLNWhOdW1LeS0zVmpTVU53M0gxY3dHNHdvZ09BZzlMTy1qUFMweFJOdVhhT2NSdXBjbjJ1MlE4dmV1aGIxYXBhaGJwMnR4VFpScU40TFFuTjV1RUw4UGszMGhiRnRFV1htcQ?oc=5",
-     "source": "REFORM.news",
+     "title": "The U.S. trade deficit hits a new record",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWFSc3hGVXZ1anlQMmFTUjJVUG9uYXhQY1RBWm51UkRwcVlZOEk2QXh4V1BVTDFPVlQyNjIxZ0xBVFZKTzYwWXVocEN6eC1ESmZWTnZOTkFoVE9VYmhRLWRDVnhGYk50NWFmMnR2V1E3OS16NGg2M2llRXJwNU5la1YzcEFlbHhOaS0zUg?oc=5",
+     "source": "Marketplace.org",
      "date": "2026-12-28"
     },
     {
-     "title": "‘Can’t make enough missiles’: Iran war sparks 10-year crunch threatening Australia’s ADF",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWc5WUNkNFZ4OU1UczFyUUo1RE84ZGVfS3ZYNElJckFkYlpsVS1XVlZSeTJPYjNzZzRGclEtVV9tQkdKZmliWV9rai1UaWxQbFVId3JlR3oxR0hvQktmc0NNZnhRb2VDVTZhM2h5WHdORTBMZm5INmhoaFFTTnU5cHVUNkRBYkRRY2s4dzNpcEd1M0t3NUo4ZDVfSTNpTnVlNC1pdzJfR1VCcjN6MG5PMV9yNWJoNlA3Q3J2ME1nSHo3VHJNY25oa0kxS2ZBSDZlZVduQXR1VENPQ3BacDhzRkpHbzM?oc=5",
-     "source": "The Australian",
+     "title": "US goods trade deficit hits a record on AI-led imports surge",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5",
+     "source": "Reuters",
      "date": "2026-12-28"
+    },
+    {
+     "title": "U.S. Goods Trade Deficit Balloons to Record High in November",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFFnRW9RaWw4YTFjb3dnc1g4QkVKYWFPenRLXzJSVkNMdlk3NU1NZjNLSkg1MlFxV1p5c1J2MWMwZTRJVDFqSXUxbHhBWDRnNWRqSFEzeTFBNnhSd045SGNHVm5HWnNINzZnVlhyZDE5VDRjZHpJRXJ3MTBoa2ZUVGxSeTlVNUR0Z1lfSGNqb2hkWlVL?oc=5",
+     "source": "Haver Analytics",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "US Goods Trade Deficit Hits Record $162.7 Billion in November 2026",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmtHZHhLWk9pWGRKOWJCc1FiT1BpSkFILUFCYUhfN3ZiMlhRb3I5dkFreXd4UWpEUlBySGZjOUtQWVZGcEdyNG1zQVBUVGpwbThORjZCVFAwM28wbXczMHJ6SkpHZ0o2d1BYd0xBYlV0MWNuYlRTbVdRaHhVY2p6N3ZJS1lzQjJrZUs3Zm84SlEzTmNkMFpWZnFNa1RvQQ?oc=5",
+     "source": "Global Trade Magazine",
+     "date": "2026-12-29"
     }
    ],
-   "newsSource": "GDELT"
+   "newsSource": null
   },
   {
    "id": "china_economy",
@@ -797,34 +799,32 @@
    "status": "quiet",
    "spike": null,
    "direction": "stronger support for China's economy",
-   "consistent": [
-    "usdcny"
-   ],
+   "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "China’s central bank warns investors over ‘irrational’ bond trading",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOXFUM1BTMkMxbTJTQ1RSOVBlTjVDcWhMMU14cVpZZFlGTW9lLVFvdjA1VU5Da29HSEQ3ZWttRjVfVkgzVGVEWjY2M3kzMzcyUnZ2Tm9LRzlGSVBGLXBpMVExWEJYajZIdjRNT2puN2dacE9fTWRlQUIzSHloTHpjRzh5alJTR2RLVUZ6d2JtODVWVkxlenVJMlU4UWc4UkRUR0J3eTlUeHQ4ZEcxSkljSk5SblFRNzlvWHNneTJGT1VaaDYxaXNIZkpQVDYyOGg5cm5jSU4xZmFMd9IB2gFBVV95cUxNOXFUM1BTMkMxbTJTQ1RSOVBlTjVDcWhMMU14cVpZZFlGTW9lLVFvdjA1VU5Da29HSEQ3ZWttRjVfVkgzVGVEWjY2M3kzMzcyUnZ2Tm9LRzlGSVBGLXBpMVExWEJYajZIdjRNT2puN2dacE9fTWRlQUIzSHloTHpjRzh5alJTR2RLVUZ6d2JtODVWVkxlenVJMlU4UWc4UkRUR0J3eTlUeHQ4ZEcxSkljSk5SblFRNzlvWHNneTJGT1VaaDYxaXNIZkpQVDYyOGg5cm5jSU4xZmFMdw?oc=5",
-     "source": "South China Morning Post",
-     "date": "2026-12-28"
+     "title": "PBOC sets USD/CNY reference rate at 6.7002 vs. 6.7017 previous",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRklJTXZ4ZzBVblZMbWEwN0ZZLWR3RElpLVlYdkQ1VzhJZlFjOTlaaEUzZ1NOWmlCaHE0eWhQNE10SGRLQTVtZEVzZC1YOVd0MGgtZWxOekl3MHAtNWFOUlpzdUdrZE9VdE9VX1lyLUlwTjB3eTk2ZVFnWFZtTXFlTmpZMVdtR3ZtYnZLWFpOYnBMSjBrQVBSWDNEUEdFcHVhLU5PcQ?oc=5",
+     "source": "FXStreet",
+     "date": "2026-12-29"
     },
     {
-     "title": "China Industrial Profit Growth Slows in November",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
-     "source": "WSJ",
-     "date": "2026-12-27"
+     "title": "“There Are Limits to Offloading Cars Overseas”: As Export Growth Slows Amid a Game of Chicken, Will China’s EV Industry See Faster Exits by Struggling Firms? -",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wZFR0NUFZTnEtVzByWHo2djQyNU9vUWxwSEg5bEZwWU9ZVGZOT1doSzR2Y3Q3YkF4UUVheHh0RnpTZUpJdW5abUhVYWNvN292YTZubXFKUQ?oc=5",
+     "source": "economy.ac",
+     "date": "2026-12-29"
     },
     {
-     "title": "China's industrial profit growth slows sharply in November; Jan-Nov FDI drops 4.6% Y/Y",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR19xRnhWekoyRkNJY1dFSVQ4T3lGTWg2eUludl9ucjgyaE1GSmh6SVZxTU1wNWFOYnY1MmZncUxfaldaelhZRHNXQnV2SjZBZ1Y1cEl5QmZfLW1oRERMR3FvbjQ0OWRTenQxVF9ZaUpXaDFHSWE3VnlSa1ZpaDBDMjh0Uktad21hcG9VWEdzS3R0ZlR5NHJIVnVIM0gyUnRRLXpMZUF2VzdvM2NmTHBCVklQdHVTQ1VGOS1zRTU5d0d5Tjg1Ti1vZW5CNW9iNDg4cDNBWTh2eEF1aHFwaVppaA?oc=5",
-     "source": "TradingView",
-     "date": "2026-12-28"
+     "title": "China's PBOC to keep policy accommodative, liquidity ample in 2027",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlA5NW1iZTFza2R2ZFhjME1nSFVSRjZQeGp1c3h3UzRrUHEzMF9XYm1EUGI3WnBhOVFPNFdvenB6cTZJNFg3M3U3VkJLazh0VmZjWHBYY2hqeHpYSEM1T005SzFlV2dGWkJ3RjZZWk56aHhDdUxIU09KbF8wNmVSbmRBem5KWTRwYzFZb016M050NTVremxobVJsOTJ4eFJzSGNtRjNBS3J1NXQ1cXIySQ?oc=5",
+     "source": "BigMint",
+     "date": "2026-12-29"
     },
     {
-     "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-27"
+     "title": "Deflation-Driven Low Costs, Not Subsidies, Power China's Export Machine",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FYQ2t5eUhQdVdnd2RLZkpqaXJXUDRTcHpKSTVoU3Roc3NLZEYycTV6dG1fZHVDWmd1QVdvSkpwWWRqUV8zejloU0hmc1hheVZqMndfcWdiZDV1X1RFam14RWFWWUtPWFNTb1FnMk9JN1JjNWIxYXF0TldBVGF0RUMyNWpnVWpqYk13TVluZjRfcmR3ZVJ6aA?oc=5",
+     "source": "Seoul Economic Daily",
+     "date": "2026-12-29"
     }
    ],
    "newsSource": null
@@ -832,35 +832,35 @@
   {
    "id": "europe",
    "label": "European politics and the ECB",
-   "status": "news_only",
-   "spike": 2.09,
-   "direction": "a firmer euro",
+   "status": "quiet",
+   "spike": 1.15,
+   "direction": "a weaker euro",
    "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "European shares inch up as energy gains offset chip concerns",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0VLZ1JtM0FnOEhkcEk1VGRBT1dDUWszMEZtcW9yMjBxLWgwem56VndiRlg0eXEzMV9vbkhKSW53THZrUF8weEtlZkNaRnNlTDdxbUstbE5oalFWRDNFTUVzeGFUSWRLamVQTDZDbnNyeGI0UTVNRkhkalZuM3EtNC1fVFBqeUQ0NXBhTi1B?oc=5",
-     "source": "The Mighty 790 KFGO",
-     "date": "2026-12-28"
+     "title": "Look Ahead 2027: Real estate approaching its ‘destination point,’ says DRC Savills IM’s Korat",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUVYemFYeDBRSVk4RTNHUmk3bFRUOXlEUXBfUlpyNVBLOVY2cEFLVVF5MUVXdGd1LUdTUWRnd21tY2h0OFJQSjR5YlF1QkxlbFBZSlBWc2hyNk1WeGtUWVZQTjMwa0cwUzNJMlJVeUYwa0xyMThmVTRqd1BmZVlqZmdwV2VLbFM4dGVxb0hCSUU4M0ZCdzdqa2RBM0tObm8yV0F6dk9wV0c5UDloamJsR01HRlEzaGhpMTBSSF9JdWJIV2NtVW5XbjNDM3JBMGc?oc=5",
+     "source": "PEI PERE",
+     "date": "2026-12-29"
     },
     {
-     "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5",
-     "source": "Financial Times",
-     "date": "2026-12-27"
+     "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHY5UnVlYWtNOW9zNFJ2bjNCWU5NSGR3LUVoSGZOOXN6QWFhVjNvcmt0ZDZES3NiTTA2OGp4TkZwTW9LMUVib0s5RFR1eWhxN201S1k1X3NDbEtUblZueTJLRmdqZ25lYk9wVDBxSmI4Y25vOFFlSEluTjllZVZZeUJTX0RUV2ZLenVkNk1Hc3pkdkV6R3lUTDZsbkhYR0hxRDJKcV9Vdy12azM3cUZnLVZ1b1ZOSE5ZZWUyTU9R?oc=5",
+     "source": "Forex.com",
+     "date": "2026-12-29"
     },
     {
-     "title": "FT: New European Central Bank Chief to Face Risk of EU Debt Crisis in February",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzFtRDk2Y2lxaGhTa3M3SjNmOEtFVzVoZlhCQi1ZQTdiamIxNzNSSmRjQkhGTXFURU5WY0FjT1lScTlTT2dzeXBEZWI4SWptNkhYM3NZbzZhdm1lM2tsMm9IQmN2VlY5b2VpVFNlZWNuUEJYdURFY05kY290dmZLRUZvTmxuS012WHgweDF0bXI1cnU4dFZWeEFydTNwSjFtMFY4UXZuSUFGbjNIS2ZUWDBUclJiUXZjTXZ4RA?oc=5",
-     "source": "اسلام تايمز",
-     "date": "2026-12-28"
+     "title": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTBVNmFma0JVckZGVXRXRWVHejlMYU9oTXF4bG12cG1NWFl6U3djbUUwTWU4MEpXYWRWcksxTnJGZ3FjZkVEdGU2cnJUVWZWOVZldXozYTBqakpsT1dhNlhzbGhXRjRGS3k5QUN5R19NdzRpRG5TekNSTXFqM2trdUxvYS1CYl9PSWVGV1ZWWGFNQnAwSGRuNkt2YndIcGVZaXluNnFZMA?oc=5",
+     "source": "Euronews.com",
+     "date": "2026-12-29"
     },
     {
-     "title": "Euro zone yields hold steady, all eyes on fallout from U.S. strikes on Cuba",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGd1SGc5T21nQzRoYkYyQlBkVzZfYWZySFFiWVBEc1NXc2x6X1lnR05IaW41c1VtcEl2V2t5U0laVTZVRGJocnRGQjZENkFFaGFEeERDbHdUR0VYV1d3WDhDc0txQ1g0OHVSSDh4dUl2OHBlSUVjNF9rUHRqTHd4QUptN1VBTHhhX3hob3BOMXZ2cWpmSVRQNGxCeEI3VGNSRnlTQjFXUFRRc0tvaWZXV3BJWEZpOGVfVkpVLU9UMkRaRkZCTUxjbEpjNDc1dFM2?oc=5",
-     "source": "BNN Bloomberg",
-     "date": "2026-12-28"
+     "title": "The ECB v France",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTNlN1FuU21uUEQtMER2TlJ0MnlLM2VhX2stYkhkMkxhcEpTNncwUUpNVFk5cmdNOXBtUVpKbGtnTXhKOGRzZkx6LTRkVTA1T3VrZEJzTDhKQ3NiTy16ZHBSeUdSa2hONFEwZFNkRlVGc29kX0IycFBSUzVTMUIta1Q3eDR4ckdzdGYzWFFsX2N3MWxBNkFR?oc=5",
+     "source": "The Economist",
+     "date": "2026-12-29"
     }
    ],
    "newsSource": "GDELT"
@@ -869,34 +869,34 @@
    "id": "crypto_policy",
    "label": "Crypto regulation and flows",
    "status": "quiet",
-   "spike": 0.94,
+   "spike": 1.16,
    "direction": "negative crypto news",
    "consistent": [],
    "against": [],
    "headlines": [
     {
-     "title": "Bitcoin Falls Amid Possible Profit-Taking, Limited Inflows -- Market Talk",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR3gtNjhxS0o2VUVIU25oalo0NzdWOEQtSnRQUVdFcWcwOGIyQmxPVEJGSi1zV0dwSm1TS3NYanVRSkxxeXZOUUpfX0s2NE81YlYzNVVuUGZzS255SUZZRlUzNkZJdU5mTWwzY1o5WW5NTjVaYS1MbXFYOWdEcTYyUDhoWHgwUHQxMWlhLTB5aWptVHJGNnVVNkJWTE5nODQ3b2V3VXlnTWtSR09KeEdtXzRmSQ?oc=5",
-     "source": "Moomoo",
-     "date": "2026-12-28"
+     "title": "SEC Rounds Out Crypto Custody Rule Push With Broker-Dealer Proposal",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVdnRmNFU2NWa0thY0pHRHVIX05KOUl0TFJiTDJzYUpIb08ydUNIdzkzcjdzbFNJOFRXSlRJb1BMRzEtM0ZxQmpnMUVuV3FBWVVwN2hPSzJ0U0NTbkpxTlF3Qk9MWTIwNDZrZ3RuYnVGb05yd2IxWi1pckhXeWoyeHVUZHFWTVFVQXN2Rm53UU0tTlRaTG5KNVpNenNRVzJCYWp3RHpKQTVkV2tQN1FzOExyMXEyRnU2QTBrOVQ4d0w5UXQ1bUNnUEwydThzSkg2Z08xX3hR?oc=5",
+     "source": "Legal 500",
+     "date": "2026-12-29"
     },
     {
-     "title": "BlackRock's Bitcoin ETF Short Interest Hits Record, Rises 55% in Two Weeks",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanRWR3lOR1NRMTgycEFmak5vYjdLQm0xUVhucW1ZR3pXcUFLcWxKaHpqZWJjaWUtaDlOM000TEw2dmUzdjhyZGZmQTUwdlFoR2duV3ZnU1JRb0lJcm1ua1NHbHNob1ktNFNxQ085dWVoVFlhRVpUTzh3RVVXSi1zRzVfblE3cGxsVnNHcXoyTWE0LVBLSXNDVS0yOEdrdWVpb19JaTR6OW9INXBaNC1vWVE4ZTFWVUhUNEVleFBHWm9EZ1BLUWFnUXQySzNKbUt5?oc=5",
-     "source": "TradingView",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFA5WC11Ql81Vmd6WUk1dFlSNmRxU3JYY3FIaWtUdWg2aC1qU2ZOTWwzWGRiSFVOZURsaHNOd2tOZGhERkEzQ3dDTVlsV2F5eE12b2d3SDBWa2tsektUSlp4dEFqaUhhWU5FanpOMlJNb0lEay0wbVNobFRsV3NuQ05uYVBaV0N1YmJQanp0U1p2N1BmUTdQc0Y5eXp2aUZveUNz?oc=5",
-     "source": "The Block",
-     "date": "2026-12-28"
-    },
-    {
-     "title": "Top ETF Gains: ETFs posting the highest gains today",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03MFM2SkJzaGZHdURDaFI4blJxZmpicURsWUw1eGZ4S1RiNndHdlNCT09ZbVcwRGVEazRqVnpLWkNoaHJZcGs2MjBPdnI2bG9lNDB0UFFmRWRJeVE?oc=5",
+     "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On?",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdZTElUclBWM3F4NFZPVFBXVFBRUFBUSnVIU2hWcEZzeXZ1WWZXXzhEajZvcjNjLWhoVko0dDlmYXlobGgzUndvQWVTell3UUVwY1BQY0gxdnZIcUV6TGMzMTY3TER3NTZ4MGEzN2ZPUm9UTkpQdjlRb2JCakR6M2tUZEM0elQ4cHRnclpFTUhOT2FWai0xMlBnaw?oc=5",
      "source": "Yahoo Finance",
-     "date": "2026-12-28"
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamh1RkFpOXJqNHFfTFFGUGRMVjRmdTFJU0hIaXVxUXdZN3FQLWNYWC1lelVfUk9MOEZTWktVTW91TnlWY0E4c3ZDS0V4OGw2Q0FEalF6OE14LVQtc1JqZkI1amVpWkdIY0QwN01QZ0kyelE0eVhoeVdjY01YbGRLN1FRWk5HZUdSbDA2Y2VHaVhkTXRPN1JyaXJwTi1EcVR6a0Y1dWUzVnVwVzl4TUpJOExkVWw5a3B0RjZpeEp6SGlWYUwtNUNFaQ?oc=5",
+     "source": "TradingView",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3BKbWR4bXZHNDdkbnc1eVpWS0FfeXVGNTYtaHJ2U1dhSnVDVHJkZ0h3aGlfMEo5QXp0U3hPOUw4ZjRBdmtsTUxjbUdrOTBUSDlvZFlXekNLQmlFc2dXaWdyYXBJeDFacnpLUjRNbnFlcl9uODBvVGllc1B4TWtjbjZyU24weXZWdG41THo0X3lBQnhmdi0tNE1NS3dnV0U4ejF0VkxtRXZPTDNfZUgxajJKT3RvN1lkQVE?oc=5",
+     "source": "Seeking Alpha",
+     "date": "2026-12-29"
     }
    ],
    "newsSource": "GDELT"
@@ -910,17 +910,17 @@
    "class": "equities",
    "page": "markets",
    "kind": "price",
-   "last": 112.6769,
-   "lastText": "112.68",
-   "d1": 0.56,
-   "d1Text": "+0.6%",
-   "w1Text": "+3.0%",
-   "m1Text": "+4.2%",
-   "z": 0.33,
+   "last": 112.4039,
+   "lastText": "112.40",
+   "d1": -0.242,
+   "d1Text": "−0.2%",
+   "w1Text": "+1.3%",
+   "m1Text": "+4.6%",
+   "z": -0.14,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "shariah": {
    "id": "shariah",
@@ -929,17 +929,17 @@
    "class": "equities",
    "page": "islamic",
    "kind": "price",
-   "last": 115.5027,
-   "lastText": "115.50",
-   "d1": 0.592,
-   "d1Text": "+0.6%",
-   "w1Text": "+3.0%",
-   "m1Text": "+4.7%",
-   "z": 0.33,
+   "last": 115.272,
+   "lastText": "115.27",
+   "d1": -0.2,
+   "d1Text": "−0.2%",
+   "w1Text": "+1.3%",
+   "m1Text": "+5.2%",
+   "z": -0.11,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "vix": {
    "id": "vix",
@@ -948,17 +948,17 @@
    "class": "equities",
    "page": "markets",
    "kind": "price",
-   "last": 15.68,
-   "lastText": "15.68",
-   "d1": -9.625,
-   "d1Text": "−9.6%",
-   "w1Text": "−34.0%",
-   "m1Text": "−40.5%",
-   "z": -0.75,
+   "last": 14.82,
+   "lastText": "14.82",
+   "d1": -5.485,
+   "d1Text": "−5.5%",
+   "w1Text": "−27.3%",
+   "m1Text": "−47.6%",
+   "z": -0.43,
    "size": "quiet",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "stale": false,
-   "lagNote": "latest data: Dec 23"
+   "lagNote": "latest data: Dec 24"
   },
   "us2y": {
    "id": "us2y",
@@ -971,13 +971,13 @@
    "lastText": "4.85%",
    "d1": -1.0,
    "d1Text": "−1 bp",
-   "w1Text": "+13 bp",
-   "m1Text": "+12 bp",
+   "w1Text": "+14 bp",
+   "m1Text": "−3 bp",
    "z": -0.16,
    "size": "quiet",
-   "asOf": "2026-12-22",
-   "stale": true,
-   "lagNote": "latest data: Dec 22"
+   "asOf": "2026-12-24",
+   "stale": false,
+   "lagNote": "latest data: Dec 24"
   },
   "us10y": {
    "id": "us10y",
@@ -986,17 +986,17 @@
    "class": "rates",
    "page": "markets",
    "kind": "yield",
-   "last": 5.02,
-   "lastText": "5.02%",
-   "d1": 4.0,
-   "d1Text": "+4 bp",
-   "w1Text": "+16 bp",
-   "m1Text": "−10 bp",
-   "z": 0.69,
+   "last": 5.04,
+   "lastText": "5.04%",
+   "d1": 1.0,
+   "d1Text": "+1 bp",
+   "w1Text": "+14 bp",
+   "m1Text": "−3 bp",
+   "z": 0.17,
    "size": "quiet",
-   "asOf": "2026-12-21",
-   "stale": true,
-   "lagNote": "latest data: Dec 21"
+   "asOf": "2026-12-24",
+   "stale": false,
+   "lagNote": "latest data: Dec 24"
   },
   "us30y": {
    "id": "us30y",
@@ -1005,17 +1005,17 @@
    "class": "rates",
    "page": "markets",
    "kind": "yield",
-   "last": 5.41,
-   "lastText": "5.41%",
-   "d1": 4.0,
-   "d1Text": "+4 bp",
-   "w1Text": "+15 bp",
-   "m1Text": "−6 bp",
-   "z": 0.77,
+   "last": 5.43,
+   "lastText": "5.43%",
+   "d1": 1.0,
+   "d1Text": "+1 bp",
+   "w1Text": "+13 bp",
+   "m1Text": "+2 bp",
+   "z": 0.2,
    "size": "quiet",
-   "asOf": "2026-12-21",
-   "stale": true,
-   "lagNote": "latest data: Dec 21"
+   "asOf": "2026-12-24",
+   "stale": false,
+   "lagNote": "latest data: Dec 24"
   },
   "brent": {
    "id": "brent",
@@ -1081,15 +1081,15 @@
    "class": "metals",
    "page": "metals",
    "kind": "price",
-   "last": 3646.7,
-   "lastText": "$3,647",
-   "d1": 0.0,
-   "d1Text": "0.00%",
-   "w1Text": "−1.8%",
-   "m1Text": "+2.2%",
-   "z": 0.0,
+   "last": 3602.5,
+   "lastText": "$3,602",
+   "d1": -0.017,
+   "d1Text": "−0.02%",
+   "w1Text": "−0.9%",
+   "m1Text": "−1.0%",
+   "z": -0.01,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   },
@@ -1100,15 +1100,15 @@
    "class": "metals",
    "page": "metals",
    "kind": "price",
-   "last": 42.753,
-   "lastText": "$42.75",
-   "d1": 0.0,
-   "d1Text": "0.00%",
-   "w1Text": "−1.7%",
-   "m1Text": "+4.9%",
-   "z": 0.0,
+   "last": 42.53,
+   "lastText": "$42.53",
+   "d1": 1.518,
+   "d1Text": "+1.5%",
+   "w1Text": "+1.4%",
+   "m1Text": "−1.5%",
+   "z": 0.5,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   },
@@ -1119,15 +1119,15 @@
    "class": "metals",
    "page": "metals",
    "kind": "price",
-   "last": 1378.4,
-   "lastText": "$1,378",
-   "d1": 0.0,
-   "d1Text": "0.00%",
-   "w1Text": "+3.8%",
-   "m1Text": "+10.4%",
-   "z": 0.0,
-   "size": "quiet",
-   "asOf": "2026-12-28",
+   "last": 1419.4,
+   "lastText": "$1,419",
+   "d1": 3.993,
+   "d1Text": "+4.0%",
+   "w1Text": "+7.8%",
+   "m1Text": "+8.0%",
+   "z": 1.67,
+   "size": "notable",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   },
@@ -1138,15 +1138,15 @@
    "class": "metals",
    "page": "metals",
    "kind": "price",
-   "last": 11843.0,
-   "lastText": "$11,843/t",
-   "d1": -0.126,
-   "d1Text": "−0.1%",
-   "w1Text": "+1.8%",
-   "m1Text": "−1.6%",
-   "z": -0.1,
+   "last": 11946.0,
+   "lastText": "$11,946/t",
+   "d1": 0.87,
+   "d1Text": "+0.9%",
+   "w1Text": "+0.4%",
+   "m1Text": "+2.1%",
+   "z": 0.7,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   },
@@ -1157,17 +1157,17 @@
    "class": "fx",
    "page": "crypto",
    "kind": "price",
-   "last": 1.0695,
-   "lastText": "1.0695",
-   "d1": 0.158,
-   "d1Text": "+0.2%",
-   "w1Text": "−0.1%",
-   "m1Text": "−2.2%",
-   "z": 0.48,
+   "last": 1.0677,
+   "lastText": "1.0677",
+   "d1": -0.168,
+   "d1Text": "−0.2%",
+   "w1Text": "−0.3%",
+   "m1Text": "−2.7%",
+   "z": -0.51,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "usdjpy": {
    "id": "usdjpy",
@@ -1176,17 +1176,17 @@
    "class": "fx",
    "page": "crypto",
    "kind": "price",
-   "last": 161.95,
-   "lastText": "161.95",
-   "d1": 0.117,
-   "d1Text": "+0.1%",
-   "w1Text": "+0.5%",
-   "m1Text": "+1.7%",
-   "z": 0.39,
-   "size": "quiet",
-   "asOf": "2026-12-24",
+   "last": 162.57,
+   "lastText": "162.57",
+   "d1": 0.383,
+   "d1Text": "+0.4%",
+   "w1Text": "+0.7%",
+   "m1Text": "+2.1%",
+   "z": 1.27,
+   "size": "notable",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "gbpusd": {
    "id": "gbpusd",
@@ -1195,17 +1195,17 @@
    "class": "fx",
    "page": "crypto",
    "kind": "price",
-   "last": 1.2775,
-   "lastText": "1.2775",
-   "d1": 0.101,
-   "d1Text": "+0.1%",
-   "w1Text": "+0.01%",
-   "m1Text": "−2.2%",
-   "z": 0.32,
+   "last": 1.2781,
+   "lastText": "1.2781",
+   "d1": 0.047,
+   "d1Text": "+0.05%",
+   "w1Text": "−0.1%",
+   "m1Text": "−2.5%",
+   "z": 0.15,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "usdchf": {
    "id": "usdchf",
@@ -1214,17 +1214,17 @@
    "class": "fx",
    "page": "crypto",
    "kind": "price",
-   "last": 0.8648,
-   "lastText": "0.8648",
-   "d1": -0.158,
-   "d1Text": "−0.2%",
+   "last": 0.8651,
+   "lastText": "0.8651",
+   "d1": 0.038,
+   "d1Text": "+0.04%",
    "w1Text": "−0.4%",
-   "m1Text": "+4.1%",
-   "z": -0.4,
+   "m1Text": "+3.7%",
+   "z": 0.1,
    "size": "quiet",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "usdcny": {
    "id": "usdcny",
@@ -1233,17 +1233,17 @@
    "class": "fx",
    "page": "crypto",
    "kind": "price",
-   "last": 6.6791,
-   "lastText": "6.6791",
-   "d1": -0.357,
-   "d1Text": "−0.4%",
-   "w1Text": "−0.4%",
-   "m1Text": "+0.1%",
-   "z": -3.61,
-   "size": "sharp",
-   "asOf": "2026-12-24",
+   "last": 6.6831,
+   "lastText": "6.6831",
+   "d1": 0.06,
+   "d1Text": "+0.1%",
+   "w1Text": "−0.3%",
+   "m1Text": "+0.3%",
+   "z": 0.55,
+   "size": "quiet",
+   "asOf": "2026-12-28",
    "stale": false,
-   "lagNote": "latest data: Dec 24"
+   "lagNote": null
   },
   "btc": {
    "id": "btc",
@@ -1252,15 +1252,15 @@
    "class": "crypto",
    "page": "crypto",
    "kind": "price",
-   "last": 48297.65,
-   "lastText": "$48,298",
-   "d1": -2.039,
+   "last": 48275.3151,
+   "lastText": "$48,275",
+   "d1": -1.954,
    "d1Text": "−2.0%",
-   "w1Text": "+0.6%",
-   "m1Text": "+4.1%",
-   "z": -0.54,
+   "w1Text": "+2.7%",
+   "m1Text": "+1.8%",
+   "z": -0.52,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   },
@@ -1271,15 +1271,15 @@
    "class": "crypto",
    "page": "crypto",
    "kind": "price",
-   "last": 1536.1879,
-   "lastText": "$1,536",
-   "d1": -2.651,
-   "d1Text": "−2.7%",
-   "w1Text": "−0.7%",
+   "last": 1548.9958,
+   "lastText": "$1,549",
+   "d1": -1.811,
+   "d1Text": "−1.8%",
+   "w1Text": "+1.6%",
    "m1Text": "+7.3%",
-   "z": -0.7,
+   "z": -0.49,
    "size": "quiet",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "stale": false,
    "lagNote": null
   }
@@ -1287,213 +1287,213 @@
  "news": [
   {
    "theme": "Middle East tensions",
-   "title": "IDF at Odds With Defense Minister Lieberman Over Push for Israel Missile Force",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWHcwSFMwbnVORkVkMF80TU5CMV9FdWhKUFR3MHA1bGxHVVQtNHJpRUdweS01a0ozWk1nbXhRNk5xNXNLRTd3b0J6S1JVblFtOExKbUl0VEZSOHlnam9QRl94T2dOY2xYNGg1VENBcU1fNU9GQmx4WWJORzRheTNrV3l0T2xMWVdWV2p5cU94RW92ZGVnNUczVjRRbEZvX3JtRDE0UlhwOU51ZTkxMy10T21XV2FiYjV0MGJnY19lci1jNjA1YkU0WnVMYVgtQ1J3UXJfUktBTFRwcjRtZTVHSkwyQnMzNEcyaWZNQnJ2enZIUE81WllvSzJSaTNRbU9OM0pFTnF6VldRVWxwZ0VOUEFzYzJNV1dnb05ZZ2lnTE5zWXFV?oc=5",
-   "source": "Haaretz",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Middle East tensions",
-   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Middle East tensions",
-   "title": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JTjdLSE1rMlNfV29rUTh0bmZ3WklMTmFsVmVaeGtoM2c0QjdmTDYwbVJNdFVkd1JlWmhOWm9KaU1CRXVxaTVmcFBGOW9OYm1kazRKdFBVNWtFdm81cFhjZ0JXQ1NhTWZRalR2UmlUNDN6S2ltZmtOb9IBfkFVX3lxTE9iUGlSbl9fLVFCeEdnSUNyY01uX3RzdV9lekEzY25WTnkxWVNxRUl3bFFaZXl3Rm1TMHNvaGpKbWxQVERPR1F6OUdpVjNGam1nUGwtbkYtQjFFT0xZTENJckx2cER6a3BWejBhV0J4Znl0WHRRWmhrYkdzbXVodw?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Russia–Ukraine war",
-   "title": "Russian Offensive Campaign Assessment, December 27, 2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDhOSFFYaER4eFZIa1BsRmFLNGRrM1M3aWZEalQ5aEwydDNfNHNKSE5BTzhKUGxGelQ2OEtxRGwyUDZfTS14MGVBZWxEYzBnNUg3cFF6U1Y1Q25BRi1qUE9Pd0pGd05aX2ZRZFJjUU1pOVI1OWJQT0FwdEN1TlgtY0JTOC1lQTdTeUtvVFVkMmN4ZUJ6OXFiQXFObnJ3NG9lVGFobjEtd00yaVFM?oc=5",
-   "source": "Institute for the Study of War",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Russia–Ukraine war",
-   "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Russia–Ukraine war",
-   "title": "Russia rejects permanent ceasefire in Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ELUVyZy1oUjIyWXhKOW1LUU9XS1J0WWNTeEcyZVdvNXJzWnBneFZxV3pyS1Bvbk96TFRMT1NTMEJEY2lJQW43OVFVdXROTlZCLVg4N1FPVkw?oc=5",
-   "source": "chinadailyhk",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "US–China trade and tariffs",
-   "title": "The Real Story Behind the Nvidia Chip Scandal",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlNVaS1PTEp3djdPa1lna3VkS19iR0RQMElWb21WTDZldEtmQ2NlQ3N6eDlXbkRGN2FXQUNZVm8ycGZ0SW5mTmUzZzFWMkFPNERvcW1OUC0yUVZ6XzdxbmNLckRvbFFtdTBsSTVWQmJTRmVCTmp4cG9vRl95T3dtSHduSHJsTFV3eWlj?oc=5",
-   "source": "Washington Monthly",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "US–China trade and tariffs",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-   "source": "BBC",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "US–China trade and tariffs",
-   "title": "Trump calls Taiwan part of China, refuses to sign chip export controls bill",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjU2XzlrQUdyTkF6Nnh1eW5fdDRWSDBKajQtejlxM2dwWTRGa202eU5CVzM2SVB4ajMzdW8yWGxuRmVralZCbHFueThkSE5QOVJ1UVViUV9TR0FGSy1KM0VKcVVvdjVXc18tdmNBbEVRSFZmMjd5V255aHN5aVBRUEluOHQ2ZnFoQk8tUUp0WWxVa0JPeEpMYUZKQnZtc0ZpSUZGbENnLWxMcFV6OF80Q1cxZm5PRktK?oc=5",
-   "source": "Türkiye Today",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Taiwan Strait",
-   "title": "Trump calls Taiwan part of China in social media post",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Taiwan Strait",
-   "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Taiwan Strait",
-   "title": "Taiwan Rejects Trump’s Claim That Island Is Part of China",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "Taiwan Strait",
-   "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1FQNGtFOXpFaFQ3ZWFQTjNFM0lKd1RrMVdCcVdpdWtUU3A2dWFCWmV4M0RJNUk5cWlnZzBkekRRU1hYSTBmcVFFSEtVNzA4WTNBSGRpbkJ1WHdSMmVXMk9PZUlSclFXOXJ1R0RCZl9yUGVTbkFzeWlLTXRXOHFUNFdDeE5ULW9ybzN2U01zTFlUa3NVWWJWM19QWWk2aFNWSzhURkpvTjJUUEVwaFZXSVV3Q0bSAboBQVVfeXFMTUZhZDcyZmcyMC0wZTZvMXY4bE9CR05IMUpvTTRZTkswcHc3YkhOVmRmaXVGNXYzel9RWTdEZ1RFbk9EMVhVQ2swWEFrQWxuWnA4VWM3MTNxaEhwQ2xoNkJ0TjczMWZzYVRSQXFlZGJVamw3X1ZVOUdZS2doLWxhM0J0Qmw5MGxkaE56cl9KRmM3S3hLenlZQVh5Z040M1NOaks3em1NeGstb29tOE01UXdsblR2aXF5aU13?oc=5",
+   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1c?oc=5",
    "source": "Al Jazeera",
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
-   "theme": "OPEC+ supply decisions",
-   "title": "OPEC Monthly Oil Market Report, December 2026",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnpfbFoxZ0w5SlhyNTlwbEU5eF9mZlRBdi02TlJTN3NEdV9LMXR0UzZkeHB3aHQwNmJDM1NMbTV4cUxyVmVfd085YjhQZWV0b09uOHlNYzkySDVrdFJDRXZpUlhDamUySWpMZHpuVmt2OFRSNHJVU0RWeko2dmF4eHIwYlN6ZWVGT0hyb2RB?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-28"
+   "theme": "Middle East tensions",
+   "title": "Iran Rejects U.S. Direct Talks Offer Unless Sanctions and Naval Blockade End",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQU0tjTVBuWXdxTGE4eGxyaGcwWEQ3MjFDaXRGSG5pWEtiWk85YzMzZ2EyaVJoN1ZGZDl1djRVUHpfcmRkVlUtVlRkSVFnQnc5NTh1U2JBVWpUS3N5dEVCUDllaEJNSFhFNUpqZDdrNVFZU1UtT2FBbnBuUTQ0eWZ1WUgtOHJ2OUIweFdWUlBjZTItbVBFRGdqeXZoTXBZTHplOG1JdmRpQmpCeGt3NzRTdzEySDJsVzRLaVFvRkQ0QXljT2NkaUVaOE03V2VPQ2pnNG9ZdFhZeEpEOWpicXdNUkxOZFVyS1FqeXhIbEJsREtocnAtOFAwWW5pRkdYekUxblVBMS16bngtSWZt?oc=5",
+   "source": "Haaretz",
+   "date": "2026-12-29"
   },
   {
-   "theme": "OPEC+ supply decisions",
-   "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXgwMURDMkU1QjZFZWtSWHJiT3VlWkV0Y2VzUlppOTZtRFJkSHpkalVMVlZ1d1lISGJSM1M4ZXRmMVJqdkJraUR0LXM4VHNoY1JwSXU4cVNYSXBGZDhtczBuSmZ5M05NUzRxS0I0M2xGQ3pHOEtUUjdsZFEyTW1wd0ozVm1HNW5mcnF6SUVEVHFycGZKY19HZnl5ajFienJiay1DQ2szS19HQUlfSlZZatIBtgFBVV95cUxQTmpuckt2Qk5Ua1hEeFlhQ3BYdElCblVJQ3hHT3RUblBGT0lCSVJZSHJ1OWE1Q2FpNHQ4eUE0NXFfMlpzQThsXzJpNUQ0Ujg2WVZDSW9uU3c4RHBLamJGX2JKRVFNTF92ZUZ2SDZTTDZxRVc0TmEwSWpWRUZZMWVkSEtiYVFOWWo1YjR4c0NjT0wwNHZOeUtTRWhnTFU3dTFWbWQxaHRQaEdnSEVaOG1hUWlBVG5SUQ?oc=5",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "date": "2026-12-28"
+   "theme": "Middle East tensions",
+   "title": "Iran Update, December 28, 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3RPV00waTVMY1NtLS1IYzNWWmtrR1BMWExqX2JjUTRRSmhtQWwwSFdibHBTcTdBOU42czA1RG4xaHRSQ3NXQ3ZERDhsdG5ldnZoX25tRzdDS2Q4MTdNSENGVVppMF9sNzNBOTVMNzYyc245NHg3T0NTS0NJMGFhaERsT0xtQQ?oc=5",
+   "source": "Institute for the Study of War",
+   "date": "2026-12-29"
   },
   {
-   "theme": "OPEC+ supply decisions",
-   "title": "OPEC chief to attend Baghdad Energy Investment Forum",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN09fZEY0V3FLTVJsalB4VXc1RXAzRFFXSUlCbUxBT0cxWkVpRHZzRzNPT3lDMDByMEI1aTVoSjUtckhON1NQa2JtaElmSEJ5b3YzdjdCSUo2QlI1ekhnMGVraG9PRHRTYlFXUE16cVpRUlhQYzdPMHhSZHc3ZTJxcGZQaDh3NklfelBJSw?oc=5",
-   "source": "IraqiNews",
-   "date": "2026-12-28"
+   "theme": "Middle East tensions",
+   "title": "Will Washington Strike Iran Again?",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wQ0xxUURqUlRwanp0VkYyY2pybTZMVVhGbEd5ay1QWkNRNVozZjBTOVlTYVo5ZHBrRV9qUFlRd0RNZmFaaTcyamNVOUFPdklFMXVKbDEwSlNDUzNremY5dTNfZFk1d3VGVTg2amlfMEhPQV9ITWdV?oc=5",
+   "source": "Middle East Forum",
+   "date": "2026-12-29"
   },
   {
-   "theme": "Federal Reserve policy",
-   "title": "Firm dollar, Fed rate hike bets keep gold under pressure",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-28"
+   "theme": "Russia–Ukraine war",
+   "title": "Steel under attack: how russia is trying to break Ukraine’s economy – The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXVtZGZDVnpXck12TjV3Y2toV0M3NW1GYXJlekFaWVppRF9VUjI5TXZKc2t1Ymh6bUtTcWZMeXUwQnBHR2l4SmNja0J5aHlfeXFzLU1WLU14dE9ia1pTOXBhbmxKWndUTXppUldRWDNxQkM1a3ZVZmlxSVBpSjNKTVo3eTF0U1hHeHU2VkJVUG5ST08zT29uaFFid3ZublVJLUpfN0tzSkZteEkzVnMwR1NYUXFaWTNjRnFzbXpFM3hfMDNUUlFr?oc=5",
+   "source": "Metinvest Holding",
+   "date": "2026-12-29"
   },
   {
-   "theme": "Federal Reserve policy",
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+   "theme": "US–China trade and tariffs",
+   "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdm40YnU2UlJCcGhDRTRJTm5MX2JmRlVsT1BPdElRd1BRR0V4NEZmXzJiaS0wSmEzQ1ZHOHJYUlMwdkVDQm1MaDB6ak1VRVZSNFpmVUx3TUlKbkxyTk1GamZ4OXJsRjMwckJqeGljaG5TRTRVa3R6TUxsNTVqazFhTkVRUQ?oc=5",
+   "source": "NPR",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US–China trade and tariffs",
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
    "source": "CNBC",
-   "date": "2026-12-28"
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US–China trade and tariffs",
+   "title": "China 2027 Tariff Adjustments and What They Mean for Inudustry",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdjhNQ0p2TE1WRG9OcXZ0Nl9DYzBMVktEbmpUZ3B3TnF3Y1AzeUFheFZyY3dvNlBuazhBWXNqRUVhX0p2NUtFVWo0ZW9wTl9WSG5LYlVYN2NzbDN0X3ZvSTNvYV9DSXdRU0VzcC1URGR0QmYybDBicmlJSDN0OFEwNnV4Qnd6MW44cV92UHpFZ1pKeklPSXRvbjUwOGppWUVKbjBNcVJjc3Y5ME9KMmNHVGY0SGRxaDRWR0JCVVhWWEZqZ0c1Y3c?oc=5",
+   "source": "China Briefing",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US–China trade and tariffs",
+   "title": "Trump, Xi Jinping, and the Fight over U.S. Chip Export Controls",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkVfTng0Tk0yZjRUZ2tMd0cxMzIzdlNfcTBLMmI1QXJiNm41eDluRHBhNS1lZVhzXzJvcFNnbkVOdEd2NDFULXN6cVo4cE5KS0ZZM2RwV3RjT21jNHEyZ1hMa083ZVRIV1FwZ3lEYXVRYVhhQkl6eXl0dDVsOXdMRUJIdDg5TWc3QURuWFhxYVEwb00?oc=5",
+   "source": "National Review",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "Taiwan Strait",
+   "title": "Analysis: Do Trump’s Cuba strikes send a message to China on Taiwan?",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIYjRVa1JZZXZyS1ZKWk5HRWQ3akYxdkN3cGpDM29TOVdVSkhjbXJFaVAtT0pabVhWVmV5Y0pzN0Z5ME8tUEFBd00zTUxEYm1kNW1pSWxpZ1NOZUZzeDRpaVJFSFh5a1A0SUc1WkxkdnlaTm05RGNDbA?oc=5",
+   "source": "CNN",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "Taiwan Strait",
+   "title": "Taiwan admonishes Trump for reference to island as part of China",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmNfSzBzbHM4TnB1WHdpdHFyYkFqSzNlRFVRdy1UdWpfdVdjVFgxVXdHeE9OMmxXYVktUnQwT0kyQ0dlcWJ5RWx1NFpnOHBQQ0pUOVlXejhQOHh6b3NzWlJ2ZDlxVlNwQXlIYk5DZlJXYllWMm5qWm5MVXZZWnZuNVBVTS00czZwV1lYaWVNOHgwRUVUWkpNckNiT0Fqbm1Fb0I1M0twUWd3QmlsR2RJOHFhVUE?oc=5",
+   "source": "The Washington Post",
+   "date": "2026-12-29"
   },
   {
    "theme": "Federal Reserve policy",
-   "title": "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSV9UZGE4ZW85T2pKVmFld1lIcTVJSGNJakc4azUxZzB4WHdMUVlsVVJuS0E1XzdNUG5HekZZYkhlNV90Mi1LZXVzdG15aUF3U3NKcHJ3YUE1cFpBMmJPR2QydXJMcE5mdFktMVBYTkFXRHd2V09TQVFRZFhYYXYwZWVYbGswa3NBSm5sLVczeW9XSXJLYVVPOTlfMXJLVWNLcnNOekF3S1ZXOU5pdVBQOS1n?oc=5",
+   "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
    "source": "Anadolu Ajansı",
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
    "theme": "Federal Reserve policy",
-   "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnRsTVFJQmx5V1pwY1gySlhnT0dzWmx3SnVpcmlZdkdxS181UEJQYV9sZWdoV1NIVzBqYVh1ZFJ1ZHkyWnhmNXg2QW5LLVJOdV8yRVdmSWxQelpiT3BOMk1nZjRxMnBES21NdFMwLWdWdGJBS0xqV1NwY1hrcFNrQ3IwcENHVFIwQnZvTG9hR1FJNUtYcnhESzlzWDRYSWU5SURObg?oc=5",
-   "source": "Morningstar",
-   "date": "2026-12-28"
+   "title": "Will Trump Bomb the Federal Reserve?",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFWVdsTk01UDlKU1pLVU4wQkI5VExUNkU1c2pRZzZMNktDbFJBMXZhUkZ5cm1KNGVaa0hFNnY2WkhxZGNlVTEwb0x5TjcxVkU3bVpUUTdtdElNYlh0V3h6Q0E4QmhjbnF5WjRxZWI2OGI1RW9ZU1VqdGV3?oc=5",
+   "source": "Paul Krugman | Substack",
+   "date": "2026-12-29"
   },
   {
    "theme": "US inflation data",
-   "title": "US Dollar Fatigue Builds Ahead of CPI, AUD/USD and USD/CHF Signal a Turn",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJJTEJIMEpwdXRDQzBoSFdUNFVJTXJzbndpeEQ5ZDZsYjZ3YldCdnVxWUFMYVpEVlZqakxKcFdkSzdzVm9EclVVbzRKdlkyOGY5UjhMclBsMk5INVJwZ2MyQ3poRUw2Nk5zS2RvaTYwcnVCZE15N2Nxb3hWUlB0UzRKNlNCN0NIRkNqN3c3QVRFRUdSVDVQUU9IZTd6ZXZqSXZuSWF3OEFiUjQ1THdMaTBSb2VlNWhJNVE?oc=5",
+   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQy0xNWxvU2F6dVJDazJmWmI4b1FyYjM5U215SmhWVG5LTDdPLUk3a0VNZ2J0VkhJSTNNenhyc2o1b21FRDduOS01SkhsbTVZbDRiSzNPSUtqUEZUM3JJQkZqWndpaXNuQ3BJMmxHdWhpYkxaajRjWlVMMEphbFE?oc=5",
+   "source": "The Guardian",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US inflation data",
+   "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US inflation data",
+   "title": "Oil prices climb towards US$90 as inflation concerns linger heading into 2027",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNXNCTnZlbGJlc1FvYzdaQnVZb0JhczNVbDBsd0tSOHd6TjhiUE1GYWQ3RVNFaWZ0RXJsd0VQZExKTmp0YXpPWXk1R2dIOXZjc2l4RUVGYWUxTTk0dzJ0WG8tc2xBSXlOcy1NV3VUNW5VWXpDa21SU19CMkw4aVU2cnln?oc=5",
+   "source": "Yahoo Finance Australia",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US inflation data",
+   "title": "GBP/USD, DAX Forecast: Two trades to watch",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5",
+   "source": "www.stonex.com",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "US budget and debt",
+   "title": "US Goods Trade Deficit Hits Record $162.7 Billion in November 2026",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmtHZHhLWk9pWGRKOWJCc1FiT1BpSkFILUFCYUhfN3ZiMlhRb3I5dkFreXd4UWpEUlBySGZjOUtQWVZGcEdyNG1zQVBUVGpwbThORjZCVFAwM28wbXczMHJ6SkpHZ0o2d1BYd0xBYlV0MWNuYlRTbVdRaHhVY2p6N3ZJS1lzQjJrZUs3Zm84SlEzTmNkMFpWZnFNa1RvQQ?oc=5",
+   "source": "Global Trade Magazine",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "China economy and stimulus",
+   "title": "PBOC sets USD/CNY reference rate at 6.7002 vs. 6.7017 previous",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRklJTXZ4ZzBVblZMbWEwN0ZZLWR3RElpLVlYdkQ1VzhJZlFjOTlaaEUzZ1NOWmlCaHE0eWhQNE10SGRLQTVtZEVzZC1YOVd0MGgtZWxOekl3MHAtNWFOUlpzdUdrZE9VdE9VX1lyLUlwTjB3eTk2ZVFnWFZtTXFlTmpZMVdtR3ZtYnZLWFpOYnBMSjBrQVBSWDNEUEdFcHVhLU5PcQ?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "China economy and stimulus",
+   "title": "“There Are Limits to Offloading Cars Overseas”: As Export Growth Slows Amid a Game of Chicken, Will China’s EV Industry See Faster Exits by Struggling Firms? -",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wZFR0NUFZTnEtVzByWHo2djQyNU9vUWxwSEg5bEZwWU9ZVGZOT1doSzR2Y3Q3YkF4UUVheHh0RnpTZUpJdW5abUhVYWNvN292YTZubXFKUQ?oc=5",
+   "source": "economy.ac",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "China economy and stimulus",
+   "title": "China's PBOC to keep policy accommodative, liquidity ample in 2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWlA5NW1iZTFza2R2ZFhjME1nSFVSRjZQeGp1c3h3UzRrUHEzMF9XYm1EUGI3WnBhOVFPNFdvenB6cTZJNFg3M3U3VkJLazh0VmZjWHBYY2hqeHpYSEM1T005SzFlV2dGWkJ3RjZZWk56aHhDdUxIU09KbF8wNmVSbmRBem5KWTRwYzFZb016M050NTVremxobVJsOTJ4eFJzSGNtRjNBS3J1NXQ1cXIySQ?oc=5",
+   "source": "BigMint",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "China economy and stimulus",
+   "title": "Deflation-Driven Low Costs, Not Subsidies, Power China's Export Machine",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FYQ2t5eUhQdVdnd2RLZkpqaXJXUDRTcHpKSTVoU3Roc3NLZEYycTV6dG1fZHVDWmd1QVdvSkpwWWRqUV8zejloU0hmc1hheVZqMndfcWdiZDV1X1RFam14RWFWWUtPWFNTb1FnMk9JN1JjNWIxYXF0TldBVGF0RUMyNWpnVWpqYk13TVluZjRfcmR3ZVJ6aA?oc=5",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "European politics and the ECB",
+   "title": "Look Ahead 2027: Real estate approaching its ‘destination point,’ says DRC Savills IM’s Korat",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNUVYemFYeDBRSVk4RTNHUmk3bFRUOXlEUXBfUlpyNVBLOVY2cEFLVVF5MUVXdGd1LUdTUWRnd21tY2h0OFJQSjR5YlF1QkxlbFBZSlBWc2hyNk1WeGtUWVZQTjMwa0cwUzNJMlJVeUYwa0xyMThmVTRqd1BmZVlqZmdwV2VLbFM4dGVxb0hCSUU4M0ZCdzdqa2RBM0tObm8yV0F6dk9wV0c5UDloamJsR01HRlEzaGhpMTBSSF9JdWJIV2NtVW5XbjNDM3JBMGc?oc=5",
+   "source": "PEI PERE",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "European politics and the ECB",
+   "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHY5UnVlYWtNOW9zNFJ2bjNCWU5NSGR3LUVoSGZOOXN6QWFhVjNvcmt0ZDZES3NiTTA2OGp4TkZwTW9LMUVib0s5RFR1eWhxN201S1k1X3NDbEtUblZueTJLRmdqZ25lYk9wVDBxSmI4Y25vOFFlSEluTjllZVZZeUJTX0RUV2ZLenVkNk1Hc3pkdkV6R3lUTDZsbkhYR0hxRDJKcV9Vdy12azM3cUZnLVZ1b1ZOSE5ZZWUyTU9R?oc=5",
    "source": "Forex.com",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "US inflation data",
-   "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
-   "source": "Newsweek",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "US budget and debt",
-   "title": "Belarus’s Foreign Trade Deficit in Goods and Services Falls by 18.4% in January-October",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1RNXVVYURFRnN5cFUzMVBaa3Zrd1hITEMtQ1FZUVUtRXNKdG5jLXZXZm1VbW4xblI3RHB6bWZlRU1sM2JjT3RLUTFDcjlvekdyTDJwOWg3eTFfSFdNYTVlVVpTaVhRMEtRcmlCemxzVnJyVHdFNWtkemhhbV9mNGNSTVdPd05TN2dReWVSRnF2dmoyQVh5QlFjZHlCT3RFRFhkMlpGenNYS29hNkxr0gG0AUFVX3lxTE5Sa3k1QVVKWXRmcnZiQ2dtejg3d0dEU3kwNjVoRzc5cTdfQThJVmNYeTlsOUphUUNFVTRvZXROWmZoY0hXMFduQ0RqbThCLU9aSUlLNWhOdW1LeS0zVmpTVU53M0gxY3dHNHdvZ09BZzlMTy1qUFMweFJOdVhhT2NSdXBjbjJ1MlE4dmV1aGIxYXBhaGJwMnR4VFpScU40TFFuTjV1RUw4UGszMGhiRnRFV1htcQ?oc=5",
-   "source": "REFORM.news",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "US budget and debt",
-   "title": "‘Can’t make enough missiles’: Iran war sparks 10-year crunch threatening Australia’s ADF",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWc5WUNkNFZ4OU1UczFyUUo1RE84ZGVfS3ZYNElJckFkYlpsVS1XVlZSeTJPYjNzZzRGclEtVV9tQkdKZmliWV9rai1UaWxQbFVId3JlR3oxR0hvQktmc0NNZnhRb2VDVTZhM2h5WHdORTBMZm5INmhoaFFTTnU5cHVUNkRBYkRRY2s4dzNpcEd1M0t3NUo4ZDVfSTNpTnVlNC1pdzJfR1VCcjN6MG5PMV9yNWJoNlA3Q3J2ME1nSHo3VHJNY25oa0kxS2ZBSDZlZVduQXR1VENPQ3BacDhzRkpHbzM?oc=5",
-   "source": "The Australian",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "China economy and stimulus",
-   "title": "China’s central bank warns investors over ‘irrational’ bond trading",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOXFUM1BTMkMxbTJTQ1RSOVBlTjVDcWhMMU14cVpZZFlGTW9lLVFvdjA1VU5Da29HSEQ3ZWttRjVfVkgzVGVEWjY2M3kzMzcyUnZ2Tm9LRzlGSVBGLXBpMVExWEJYajZIdjRNT2puN2dacE9fTWRlQUIzSHloTHpjRzh5alJTR2RLVUZ6d2JtODVWVkxlenVJMlU4UWc4UkRUR0J3eTlUeHQ4ZEcxSkljSk5SblFRNzlvWHNneTJGT1VaaDYxaXNIZkpQVDYyOGg5cm5jSU4xZmFMd9IB2gFBVV95cUxNOXFUM1BTMkMxbTJTQ1RSOVBlTjVDcWhMMU14cVpZZFlGTW9lLVFvdjA1VU5Da29HSEQ3ZWttRjVfVkgzVGVEWjY2M3kzMzcyUnZ2Tm9LRzlGSVBGLXBpMVExWEJYajZIdjRNT2puN2dacE9fTWRlQUIzSHloTHpjRzh5alJTR2RLVUZ6d2JtODVWVkxlenVJMlU4UWc4UkRUR0J3eTlUeHQ4ZEcxSkljSk5SblFRNzlvWHNneTJGT1VaaDYxaXNIZkpQVDYyOGg5cm5jSU4xZmFMdw?oc=5",
-   "source": "South China Morning Post",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "China economy and stimulus",
-   "title": "China's industrial profit growth slows sharply in November; Jan-Nov FDI drops 4.6% Y/Y",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR19xRnhWekoyRkNJY1dFSVQ4T3lGTWg2eUludl9ucjgyaE1GSmh6SVZxTU1wNWFOYnY1MmZncUxfaldaelhZRHNXQnV2SjZBZ1Y1cEl5QmZfLW1oRERMR3FvbjQ0OWRTenQxVF9ZaUpXaDFHSWE3VnlSa1ZpaDBDMjh0Uktad21hcG9VWEdzS3R0ZlR5NHJIVnVIM0gyUnRRLXpMZUF2VzdvM2NmTHBCVklQdHVTQ1VGOS1zRTU5d0d5Tjg1Ti1vZW5CNW9iNDg4cDNBWTh2eEF1aHFwaVppaA?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   {
    "theme": "European politics and the ECB",
-   "title": "European shares inch up as energy gains offset chip concerns",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0VLZ1JtM0FnOEhkcEk1VGRBT1dDUWszMEZtcW9yMjBxLWgwem56VndiRlg0eXEzMV9vbkhKSW53THZrUF8weEtlZkNaRnNlTDdxbUstbE5oalFWRDNFTUVzeGFUSWRLamVQTDZDbnNyeGI0UTVNRkhkalZuM3EtNC1fVFBqeUQ0NXBhTi1B?oc=5",
-   "source": "The Mighty 790 KFGO",
-   "date": "2026-12-28"
+   "title": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTBVNmFma0JVckZGVXRXRWVHejlMYU9oTXF4bG12cG1NWFl6U3djbUUwTWU4MEpXYWRWcksxTnJGZ3FjZkVEdGU2cnJUVWZWOVZldXozYTBqakpsT1dhNlhzbGhXRjRGS3k5QUN5R19NdzRpRG5TekNSTXFqM2trdUxvYS1CYl9PSWVGV1ZWWGFNQnAwSGRuNkt2YndIcGVZaXluNnFZMA?oc=5",
+   "source": "Euronews.com",
+   "date": "2026-12-29"
   },
   {
    "theme": "European politics and the ECB",
-   "title": "FT: New European Central Bank Chief to Face Risk of EU Debt Crisis in February",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzFtRDk2Y2lxaGhTa3M3SjNmOEtFVzVoZlhCQi1ZQTdiamIxNzNSSmRjQkhGTXFURU5WY0FjT1lScTlTT2dzeXBEZWI4SWptNkhYM3NZbzZhdm1lM2tsMm9IQmN2VlY5b2VpVFNlZWNuUEJYdURFY05kY290dmZLRUZvTmxuS012WHgweDF0bXI1cnU4dFZWeEFydTNwSjFtMFY4UXZuSUFGbjNIS2ZUWDBUclJiUXZjTXZ4RA?oc=5",
-   "source": "اسلام تايمز",
-   "date": "2026-12-28"
-  },
-  {
-   "theme": "European politics and the ECB",
-   "title": "Euro zone yields hold steady, all eyes on fallout from U.S. strikes on Cuba",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGd1SGc5T21nQzRoYkYyQlBkVzZfYWZySFFiWVBEc1NXc2x6X1lnR05IaW41c1VtcEl2V2t5U0laVTZVRGJocnRGQjZENkFFaGFEeERDbHdUR0VYV1d3WDhDc0txQ1g0OHVSSDh4dUl2OHBlSUVjNF9rUHRqTHd4QUptN1VBTHhhX3hob3BOMXZ2cWpmSVRQNGxCeEI3VGNSRnlTQjFXUFRRc0tvaWZXV3BJWEZpOGVfVkpVLU9UMkRaRkZCTUxjbEpjNDc1dFM2?oc=5",
-   "source": "BNN Bloomberg",
-   "date": "2026-12-28"
+   "title": "The ECB v France",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTNlN1FuU21uUEQtMER2TlJ0MnlLM2VhX2stYkhkMkxhcEpTNncwUUpNVFk5cmdNOXBtUVpKbGtnTXhKOGRzZkx6LTRkVTA1T3VrZEJzTDhKQ3NiTy16ZHBSeUdSa2hONFEwZFNkRlVGc29kX0IycFBSUzVTMUIta1Q3eDR4ckdzdGYzWFFsX2N3MWxBNkFR?oc=5",
+   "source": "The Economist",
+   "date": "2026-12-29"
   },
   {
    "theme": "Crypto regulation and flows",
-   "title": "Bitcoin Falls Amid Possible Profit-Taking, Limited Inflows -- Market Talk",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR3gtNjhxS0o2VUVIU25oalo0NzdWOEQtSnRQUVdFcWcwOGIyQmxPVEJGSi1zV0dwSm1TS3NYanVRSkxxeXZOUUpfX0s2NE81YlYzNVVuUGZzS255SUZZRlUzNkZJdU5mTWwzY1o5WW5NTjVaYS1MbXFYOWdEcTYyUDhoWHgwUHQxMWlhLTB5aWptVHJGNnVVNkJWTE5nODQ3b2V3VXlnTWtSR09KeEdtXzRmSQ?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-28"
+   "title": "SEC Rounds Out Crypto Custody Rule Push With Broker-Dealer Proposal",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVdnRmNFU2NWa0thY0pHRHVIX05KOUl0TFJiTDJzYUpIb08ydUNIdzkzcjdzbFNJOFRXSlRJb1BMRzEtM0ZxQmpnMUVuV3FBWVVwN2hPSzJ0U0NTbkpxTlF3Qk9MWTIwNDZrZ3RuYnVGb05yd2IxWi1pckhXeWoyeHVUZHFWTVFVQXN2Rm53UU0tTlRaTG5KNVpNenNRVzJCYWp3RHpKQTVkV2tQN1FzOExyMXEyRnU2QTBrOVQ4d0w5UXQ1bUNnUEwydThzSkg2Z08xX3hR?oc=5",
+   "source": "Legal 500",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "Crypto regulation and flows",
+   "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On?",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdZTElUclBWM3F4NFZPVFBXVFBRUFBUSnVIU2hWcEZzeXZ1WWZXXzhEajZvcjNjLWhoVko0dDlmYXlobGgzUndvQWVTell3UUVwY1BQY0gxdnZIcUV6TGMzMTY3TER3NTZ4MGEzN2ZPUm9UTkpQdjlRb2JCakR6M2tUZEM0elQ4cHRnclpFTUhOT2FWai0xMlBnaw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "Crypto regulation and flows",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamh1RkFpOXJqNHFfTFFGUGRMVjRmdTFJU0hIaXVxUXdZN3FQLWNYWC1lelVfUk9MOEZTWktVTW91TnlWY0E4c3ZDS0V4OGw2Q0FEalF6OE14LVQtc1JqZkI1amVpWkdIY0QwN01QZ0kyelE0eVhoeVdjY01YbGRLN1FRWk5HZUdSbDA2Y2VHaVhkTXRPN1JyaXJwTi1EcVR6a0Y1dWUzVnVwVzl4TUpJOExkVWw5a3B0RjZpeEp6SGlWYUwtNUNFaQ?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-29"
+  },
+  {
+   "theme": "Crypto regulation and flows",
+   "title": "Grayscale Bitcoin Mini Trust: Crypto Winter Is For Accumulating (Rating Upgrade)",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3BKbWR4bXZHNDdkbnc1eVpWS0FfeXVGNTYtaHJ2U1dhSnVDVHJkZ0h3aGlfMEo5QXp0U3hPOUw4ZjRBdmtsTUxjbUdrOTBUSDlvZFlXekNLQmlFc2dXaWdyYXBJeDFacnpLUjRNbnFlcl9uODBvVGllc1B4TWtjbjZyU24weXZWdG41THo0X3lBQnhmdi0tNE1NS3dnV0U4ejF0VkxtRXZPTDNfZUgxajJKT3RvN1lkQVE?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-29"
   }
  ],
  "pages": {
@@ -1513,49 +1513,47 @@
   "Hard Assets Worker (metals) …",
   "Currencies (ECB via Frankfurter) …",
   "Crypto (CoinGecko) …",
-  "  https://api.coingecko.com/api/v3/global -> HTTP 429",
-  "  us_eq     112.7  d1=+0.56  z=+0.33",
-  "  shariah   115.5  d1=+0.59  z=+0.33",
-  "  vix       15.68  d1=-9.63  z=-0.75",
-  "  us2y      4.85  d1=-1.00  z=-0.16  STALE",
-  "  us10y     5.02  d1=+4.00  z=+0.69  STALE",
-  "  us30y     5.41  d1=+4.00  z=+0.77  STALE",
+  "  us_eq     112.4  d1=-0.24  z=-0.14",
+  "  shariah   115.3  d1=-0.20  z=-0.11",
+  "  vix       14.82  d1=-5.48  z=-0.43",
+  "  us2y      4.85  d1=-1.00  z=-0.16",
+  "  us10y     5.04  d1=+1.00  z=+0.17",
+  "  us30y     5.43  d1=+1.00  z=+0.20",
   "  brent     93.05  d1=+1.13  z=+0.24  STALE",
   "  wti       86.64  d1=+2.57  z=+0.83  STALE",
   "  natgas    2.7  d1=-9.70  z=-1.68  STALE",
-  "  gold      3647  d1=+0.00  z=+0.00",
-  "  silver    42.75  d1=+0.00  z=+0.00",
-  "  platinum  1378  d1=+0.00  z=+0.00",
-  "  copper    1.184e+04  d1=-0.13  z=-0.10",
-  "  eurusd    1.069  d1=+0.16  z=+0.48",
-  "  usdjpy    161.9  d1=+0.12  z=+0.39",
-  "  gbpusd    1.277  d1=+0.10  z=+0.32",
-  "  usdchf    0.8648  d1=-0.16  z=-0.40",
-  "  usdcny    6.679  d1=-0.36  z=-3.61",
-  "  btc       4.83e+04  d1=-2.04  z=-0.54",
-  "  eth       1536  d1=-2.65  z=-0.70",
+  "  gold      3602  d1=-0.02  z=-0.01",
+  "  silver    42.53  d1=+1.52  z=+0.50",
+  "  platinum  1419  d1=+3.99  z=+1.67",
+  "  copper    1.195e+04  d1=+0.87  z=+0.70",
+  "  eurusd    1.068  d1=-0.17  z=-0.51",
+  "  usdjpy    162.6  d1=+0.38  z=+1.27",
+  "  gbpusd    1.278  d1=+0.05  z=+0.15",
+  "  usdchf    0.8651  d1=+0.04  z=+0.10",
+  "  usdcny    6.683  d1=+0.06  z=+0.55",
+  "  btc       4.828e+04  d1=-1.95  z=-0.52",
+  "  eth       1549  d1=-1.81  z=-0.49",
   "Corporate Monitor, Market Outlook, Estate Index, Energy Terminal …",
-  "Regime: Quiet session (0.17)",
+  "Regime: Quiet session (0.35)",
   "Geopolitics and themes (news x markets) …",
-  "  middle_east     spike=2.37  news_only  +[] -[]",
-  "  russia_ukraine  spike=1.81  news_only  +[] -[]",
+  "  middle_east     spike=3.23  news_only  +[] -['usdjpy']",
+  "  russia_ukraine  spike=2.53  news_only  +[] -[]",
+  "  us_china        spike=1.97  news_only  +[] -[]",
   "  GDELT: no answer for this theme",
-  "  us_china        spike=None  quiet  +[] -['usdcny']",
-  "  taiwan          spike=3.17  news_only  +[] -[]",
+  "  taiwan          spike=None  quiet  +[] -['usdjpy']",
   "  GDELT: no answer for this theme",
   "  opec            spike=None  quiet  +[] -[]",
+  "  fed             spike=0.73  quiet  +[] -[]",
+  "  us_inflation    spike=1.82  news_only  +[] -[]",
   "  GDELT: no answer for this theme",
-  "  fed             spike=None  quiet  +[] -[]",
-  "  GDELT: no answer for this theme",
-  "  us_inflation    spike=None  quiet  +[] -[]",
-  "  us_fiscal       spike=2.09  news_only  +[] -[]",
-  "  china_economy   spike=None  quiet  +['usdcny'] -[]",
-  "  europe          spike=2.09  news_only  +[] -[]",
-  "  crypto_policy   spike=0.94  quiet  +[] -[]",
-  "Lead: mover · USD/CNY",
-  "  writer: gemini-3-flash-preview draft rejected (3 issues): the article has 4 internal links; use two or three; lead 1 has 9 figures; max 4; headline repeats a recent headline ('against chinese'): write a new construction",
-  "  writer: gemini-3-flash-preview draft rejected (2 issues): lead 1 has 6 figures; max 4; headline repeats a recent headline ('dollar softens'): write a new construction",
-  "  writer: gemini-3-flash-preview draft rejected (1 issues): headline must start with the main mover: Dollar",
-  "  writer: gemini-flash-latest draft rejected (3 issues): lead 1 has 7 figures; max 4; lead 2 has 4 figures; max 3; lead 3 has 3 figures; max 2"
+  "  us_fiscal       spike=None  quiet  +[] -[]",
+  "  china_economy   spike=None  quiet  +[] -[]",
+  "  europe          spike=1.15  quiet  +[] -[]",
+  "  crypto_policy   spike=1.16  quiet  +[] -[]",
+  "Lead: mover · Platinum",
+  "  writer: gemini-3-flash-preview draft rejected (4 issues): lead 1 has 7 figures; max 4; lead 2 has 5 figures; max 3; lead 3 has 4 figures; max 2; standfirst reuses wording from a recent edition: rewrite it",
+  "  writer: gemini-3-flash-preview draft rejected (2 issues): the article has 4 internal links; use two or three; lead 3 has 3 figures; max 2",
+  "  writer: gemini-3-flash-preview draft rejected (1 issues): lead 3 has 3 figures; max 2",
+  "  writer: publishing the best Gemini · gemini-3-flash-preview draft (style issues only)"
  ]
 }
