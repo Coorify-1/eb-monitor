@@ -1,6 +1,6 @@
 # EB Islamic Investment — run check
 
-Run 2027-01-01T05:37:15+00:00 (market close 2026-12-31), 364 s
+Run 2027-01-02T05:41:51+00:00 (market close 2026-12-31), 619 s
 
 Screen: 827 companies, {'Halal': 432, 'Watch': 52, 'Not halal': 178, 'Excluded': 150, 'No data': 15}, halal share 59.6%
 
@@ -67,7 +67,7 @@ Top weights: AAPL 8.0%, GOOGL 6.9%, MSFT 6.78%, NVDA 6.49%, AMZN 5.83%, SPCX 4.1
 - List ID: 622 as of 2026-05-21, sectors [['Consumer discretionary', 110], ['Consumer staples', 91], ['Basic materials', 81], ['Energy', 63]], banks 6
 - List AE: 53 as of 2026-06-30, sectors [['DFM', 48], ['Nasdaq Dubai', 5]], banks 12
 - Rates: 510 days, latest {'date': '2026-12-31', 'overnight': 2.76, '1_week': 2.84, '1_month': None, '3_month': 4}, OPR 2.75
-- News: 8 (fresh: True)
+- News: 8 (fresh: False)
   - [Markets] Maybank Islamic expands digital platform to support Malaysia halal trade - Shafaqna English (en.shafaqna.com)
   - [Sukuk] Government pays off Tk 50bn Sukuk , its first Islamic bond , after five years (bdnews24.com)
   - [Takaful] How AIA PUBLIC Takaful puts mutual aid into practice (freemalaysiatoday.com)
